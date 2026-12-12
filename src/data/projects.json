@@ -80175,5 +80175,268 @@
     "pushedAt": "2026-11-24T09:03:01Z",
     "lastSyncedAt": "2026-12-09T03:39:02.770Z",
     "archived": false
+  },
+  {
+    "id": "slavabars:decision-cascade",
+    "name": "decision-cascade",
+    "author": "slavabars",
+    "url": "https://github.com/slavabars/decision-cascade",
+    "repoId": 1416658094,
+    "category": "SDK & Decision Frameworks",
+    "catalogKind": "integration",
+    "jevRelation": "implemented",
+    "reviewBasis": "implementation-material",
+    "plainSummary": "本地决策引擎，实现 /v1/systemone 接口，支持反馈与 few-shot 风险模型，含 systemd 服务单元。",
+    "plainSummaryEn": "Local decision engine implementing /v1/systemone with feedback and few-shot risk models, plus a systemd unit.",
+    "jevDecisionPoint": "本地决策引擎，实现 /v1/systemone 接口，支持反馈与 few-shot 风险模型，含 systemd 服务单元。",
+    "jevDecisionPointEn": "Local decision engine implementing /v1/systemone with feedback and few-shot risk models, plus a systemd unit.",
+    "highlightBenefit": "材料已绑定固定版本；收录不代表独立运行或性能验证。",
+    "highlightBenefitEn": "References are pinned to a fixed revision; inclusion is not independent runtime or performance verification.",
+    "tags": [
+      "multilanguage-sdk",
+      "typed-decisions"
+    ],
+    "summarySource": "ai-material-review",
+    "stars": 24,
+    "forks": 2,
+    "openIssues": 0,
+    "license": {
+      "status": "identified",
+      "spdx": "Apache-2.0",
+      "name": "Apache License 2.0",
+      "url": "https://api.github.com/licenses/apache-2.0"
+    },
+    "licenseStatus": "declared",
+    "createdAt": "2026-10-13T07:46:57Z",
+    "lastCommitAt": "2026-12-06T19:09:14Z",
+    "headSha": "e65e160688ab18d1300dc6266cb2553305481fdd",
+    "metadataFetchedAt": "2026-12-12T16:52:13.324Z",
+    "metadataStatus": "ok",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/8806252?v=4",
+    "verificationStatus": "material-reviewed",
+    "runtimeVerified": false,
+    "discoveredAt": "2026-12-12T16:52:13.324Z",
+    "claimStatus": "模型依据固定版本材料判断生态类型与 Jev 关联；未经本站独立运行、安全或性能验证。",
+    "claimStatusEn": "A model assessed the ecosystem role and Jev relationship from pinned materials; runtime, security and performance are not independently verified.",
+    "evidence": [
+      {
+        "url": "https://github.com/slavabars/decision-cascade/blob/e65e160688ab18d1300dc6266cb2553305481fdd/examples/cascade/client_fallback.py",
+        "note": "固定版本的相关材料"
+      },
+      {
+        "url": "https://github.com/slavabars/decision-cascade/blob/e65e160688ab18d1300dc6266cb2553305481fdd/api/sdk/client.py",
+        "note": "固定版本的相关材料"
+      },
+      {
+        "url": "https://github.com/slavabars/decision-cascade/blob/e65e160688ab18d1300dc6266cb2553305481fdd/api/server/service.py",
+        "note": "固定版本的相关材料"
+      },
+      {
+        "url": "https://github.com/slavabars/decision-cascade/blob/e65e160688ab18d1300dc6266cb2553305481fdd/deploy/systemd/decision-api%40.service",
+        "note": "固定版本的相关材料"
+      }
+    ],
+    "sourceVerification": {
+      "method": "ai-material-review-v2",
+      "sha": "e65e160688ab18d1300dc6266cb2553305481fdd",
+      "files": [
+        {
+          "targetId": "R1",
+          "repoId": 1416658094,
+          "commit": "e65e160688ab18d1300dc6266cb2553305481fdd",
+          "path": "examples/cascade/client_fallback.py",
+          "url": "https://github.com/slavabars/decision-cascade/blob/e65e160688ab18d1300dc6266cb2553305481fdd/examples/cascade/client_fallback.py",
+          "hash": "a0abb1a835f3a7b8691d3bf4c64ce0511c79aaa441d1f3b7c257f542b532b6c4",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 2765
+          },
+          "sourcePartial": false,
+          "originalBytes": 2765
+        },
+        {
+          "targetId": "R1",
+          "repoId": 1416658094,
+          "commit": "e65e160688ab18d1300dc6266cb2553305481fdd",
+          "path": "api/sdk/client.py",
+          "url": "https://github.com/slavabars/decision-cascade/blob/e65e160688ab18d1300dc6266cb2553305481fdd/api/sdk/client.py",
+          "hash": "4414d6717b22ab79ddcccadd7f17c476561c778f2d77ef59a4accb10671b68e3",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 9881
+          },
+          "sourcePartial": false,
+          "originalBytes": 9881
+        },
+        {
+          "targetId": "R1",
+          "repoId": 1416658094,
+          "commit": "e65e160688ab18d1300dc6266cb2553305481fdd",
+          "path": "api/server/service.py",
+          "url": "https://github.com/slavabars/decision-cascade/blob/e65e160688ab18d1300dc6266cb2553305481fdd/api/server/service.py",
+          "hash": "67ddd118bd4b0daa8e2797878689a9c42bc5ac9c3a0f792f820882cb504408a8",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 53821
+          },
+          "sourcePartial": false,
+          "originalBytes": 53821
+        },
+        {
+          "targetId": "R1",
+          "repoId": 1416658094,
+          "commit": "e65e160688ab18d1300dc6266cb2553305481fdd",
+          "path": "deploy/systemd/decision-api@.service",
+          "url": "https://github.com/slavabars/decision-cascade/blob/e65e160688ab18d1300dc6266cb2553305481fdd/deploy/systemd/decision-api%40.service",
+          "hash": "87464f92cf66fbcfe5762bddc31695fcbb61544035560d292650f6a9bf030049",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 2426
+          },
+          "sourcePartial": false,
+          "originalBytes": 2426
+        }
+      ],
+      "materials": [
+        {
+          "targetId": "R1",
+          "repoId": 1416658094,
+          "commit": "e65e160688ab18d1300dc6266cb2553305481fdd",
+          "path": "examples/cascade/client_fallback.py",
+          "form": "source",
+          "span": {
+            "startByte": 1249,
+            "endByte": 1377
+          },
+          "spanSha256": "9c6abc622c8e867359b67b0410e3ca4418ef4a60f3390557c9ec18f144d4fa97",
+          "partial": true,
+          "id": "M96d49cb6b8e6e2ec",
+          "url": "https://github.com/slavabars/decision-cascade/blob/e65e160688ab18d1300dc6266cb2553305481fdd/examples/cascade/client_fallback.py",
+          "sourceSha256": "a0abb1a835f3a7b8691d3bf4c64ce0511c79aaa441d1f3b7c257f542b532b6c4",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 2765
+          },
+          "sourcePartial": false,
+          "originalBytes": 2765
+        },
+        {
+          "targetId": "R1",
+          "repoId": 1416658094,
+          "commit": "e65e160688ab18d1300dc6266cb2553305481fdd",
+          "path": "api/sdk/client.py",
+          "form": "source",
+          "span": {
+            "startByte": 6734,
+            "endByte": 7851
+          },
+          "spanSha256": "0677d7c829c91cfa0ea5c663fa83f023d07bc625e1f0ad3a27097e62a8e09889",
+          "partial": false,
+          "id": "M92e55149353cb9de",
+          "url": "https://github.com/slavabars/decision-cascade/blob/e65e160688ab18d1300dc6266cb2553305481fdd/api/sdk/client.py",
+          "sourceSha256": "4414d6717b22ab79ddcccadd7f17c476561c778f2d77ef59a4accb10671b68e3",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 9881
+          },
+          "sourcePartial": false,
+          "originalBytes": 9881
+        },
+        {
+          "targetId": "R1",
+          "repoId": 1416658094,
+          "commit": "e65e160688ab18d1300dc6266cb2553305481fdd",
+          "path": "api/server/service.py",
+          "form": "source",
+          "span": {
+            "startByte": 25350,
+            "endByte": 25606
+          },
+          "spanSha256": "be3b0251a8ba5fe2c26336b9049d8c2f3a80504c22d117a83f8edb57df4c3831",
+          "partial": true,
+          "id": "M7983c7e42bd4c3db",
+          "url": "https://github.com/slavabars/decision-cascade/blob/e65e160688ab18d1300dc6266cb2553305481fdd/api/server/service.py",
+          "sourceSha256": "67ddd118bd4b0daa8e2797878689a9c42bc5ac9c3a0f792f820882cb504408a8",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 53821
+          },
+          "sourcePartial": false,
+          "originalBytes": 53821
+        },
+        {
+          "targetId": "R1",
+          "repoId": 1416658094,
+          "commit": "e65e160688ab18d1300dc6266cb2553305481fdd",
+          "path": "deploy/systemd/decision-api@.service",
+          "form": "source",
+          "span": {
+            "startByte": 0,
+            "endByte": 75
+          },
+          "spanSha256": "48115877c8841a1acceb9cefed42d7579b6a2cc441b8b25c35a79ab86d32dee1",
+          "partial": false,
+          "id": "M719899e3416b1c9c",
+          "url": "https://github.com/slavabars/decision-cascade/blob/e65e160688ab18d1300dc6266cb2553305481fdd/deploy/systemd/decision-api%40.service",
+          "sourceSha256": "87464f92cf66fbcfe5762bddc31695fcbb61544035560d292650f6a9bf030049",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 2426
+          },
+          "sourcePartial": false,
+          "originalBytes": 2426
+        }
+      ],
+      "reviewRevision": "4f567912dc3385d04ff73d0f3205de3e82d8b3689334a141cb91810d9c04fa0b",
+      "model": {
+        "requested": "deepseek-flash",
+        "response": "deepseek-flash",
+        "systemFingerprint": "bc19ba97cbe016479903222bb1578db6"
+      },
+      "decision": "admit",
+      "catalogKind": "integration",
+      "jevRelation": "implemented",
+      "reviewBasis": "implementation-material",
+      "claims": [
+        {
+          "type": "purpose",
+          "text": "Local Apache-2.0 decision engine serving the /v1/systemone request shape with typed Noul/Choice/Score decisions.",
+          "support": [
+            "M96d49cb6b8e6e2ec"
+          ]
+        },
+        {
+          "type": "mechanism",
+          "text": "Client posts state and questions to /v1/systemone and parses structured decisions; supports feedback via /v1/feedback for few-shot risk models.",
+          "support": [
+            "M96d49cb6b8e6e2ec",
+            "M92e55149353cb9de"
+          ]
+        },
+        {
+          "type": "mechanism",
+          "text": "Uses neighbor examples from pre-trained packs for risk modeling.",
+          "support": [
+            "M7983c7e42bd4c3db"
+          ]
+        },
+        {
+          "type": "contribution",
+          "text": "Ships a systemd unit for running the API as a service.",
+          "support": [
+            "M719899e3416b1c9c"
+          ]
+        }
+      ],
+      "conflicts": []
+    },
+    "ingestion": {
+      "repository": "logicrw/awesome-jev-projects",
+      "issueNumber": 138,
+      "issueBodySha256": "78609656d30179ee30eab3047558996d3240086443e6289b4f5efaba76c2a28e",
+      "issueTitleSha256": "708db6d2f677f535697610db1cedab5e8e519a1e28c7159f6e24603e5b5b27d3",
+      "reviewRevision": "4f567912dc3385d04ff73d0f3205de3e82d8b3689334a141cb91810d9c04fa0b",
+      "issueUrl": "https://github.com/logicrw/awesome-jev-projects/issues/138"
+    }
   }
 ]

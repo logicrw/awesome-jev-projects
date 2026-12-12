@@ -4,7 +4,7 @@ A community catalog for TypeSafe Jev and System-1 Agent architectures, including
 
 Website: https://logicrw.github.io/awesome-jev-projects/
 Repository: https://github.com/logicrw/awesome-jev-projects
-Catalog entries: 870
+Catalog entries: 871
 
 ## Install the Agent Skill
 
@@ -11963,7 +11963,7 @@ An end-to-end runtime perception and verification framework for coding agents th
 - Jev decision: The harness driver translates UI state evaluation into Jev typed decisions, selecting the next action and verifying expected runtime outcomes.
 - Purpose: Replaces blind assumptions with closed-loop verification in running environments using low-latency Jev judgments.
 - Review scope: Source-level integration of Jev API driver constants and harness dispatch verified at pinned commit; full test suite was not run.
-- License: Custom license
+- License: Apache-2.0
 - Details: https://logicrw.github.io/awesome-jev-projects/en/projects/reticlehq/reticle/
 - Source evidence: https://github.com/reticlehq/reticle/blob/178e5c0701e839af6af04ce599784d58e6b10d36/core/src/wire/constants/constants.ts
 - Source evidence: https://github.com/reticlehq/reticle/blob/178e5c0701e839af6af04ce599784d58e6b10d36/README.md
@@ -12248,3 +12248,22 @@ Python CLI and browser exercise that calls Jev /v1/systemone to check whether re
 - Source evidence: https://github.com/bbrainfuckk/qorx-jev-source-check/blob/3dca974974fd7ad014fabb8ad6e306f86c4bf6e2/jev_check.py
 - Source evidence: https://github.com/bbrainfuckk/qorx-jev-source-check/blob/3dca974974fd7ad014fabb8ad6e306f86c4bf6e2/build_preview.py
 - Source evidence: https://github.com/bbrainfuckk/qorx-jev-source-check/blob/3dca974974fd7ad014fabb8ad6e306f86c4bf6e2/app.js
+
+## decision-cascade
+
+Local decision engine implementing /v1/systemone with feedback and few-shot risk models, plus a systemd unit.
+
+- Repository: https://github.com/slavabars/decision-cascade
+- Category: SDK & Decision Frameworks
+- Jev decision: Local decision engine implementing /v1/systemone with feedback and few-shot risk models, plus a systemd unit.
+- Purpose: References are pinned to a fixed revision; inclusion is not independent runtime or performance verification.
+- Review scope: A model assessed the ecosystem role and Jev relationship from pinned materials; runtime, security and performance are not independently verified.
+- License: Apache-2.0
+- Entry type: Integration
+- Jev relationship: Jev implementation
+- Review basis: Implementation material
+- Details: https://logicrw.github.io/awesome-jev-projects/en/projects/slavabars/decision-cascade/
+- Source evidence: https://github.com/slavabars/decision-cascade/blob/e65e160688ab18d1300dc6266cb2553305481fdd/examples/cascade/client_fallback.py
+- Source evidence: https://github.com/slavabars/decision-cascade/blob/e65e160688ab18d1300dc6266cb2553305481fdd/api/sdk/client.py
+- Source evidence: https://github.com/slavabars/decision-cascade/blob/e65e160688ab18d1300dc6266cb2553305481fdd/api/server/service.py
+- Source evidence: https://github.com/slavabars/decision-cascade/blob/e65e160688ab18d1300dc6266cb2553305481fdd/deploy/systemd/decision-api%40.service
