@@ -1,0 +1,1 @@
+{"reservationId":"2026-12-12:68135ee533f0943c1496f68d4bfb80eac8fe6d43cdb90e0752770e764a8f4830","runId":"49030833826","runAttempt":1,"status":"reserved","baseLedger":{"version":2,"caseId":"74333a67cb82bd2d4c98ecce4415d078777c2921e9eaab889b08c276f56bf056","limitTokens":16000,"chargedTokens":0,"httpAttempts":0,"semanticRounds":0},"grantTokens":16000,"ledger":null}
