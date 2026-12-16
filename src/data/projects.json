@@ -24821,7 +24821,7 @@
     "updatedAt": "2026-09-27T22:49:21Z",
     "pushedAt": "2026-09-27T22:49:19Z",
     "lastCommitAt": "2026-09-27T22:49:16Z",
-    "lastSyncedAt": "2026-12-09T20:25:09.293Z",
+    "lastSyncedAt": "2026-12-16T16:58:42.883Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/50637199?v=4",
     "language": "TypeScript",
     "topics": [],
@@ -24834,7 +24834,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:25:09.293Z",
+    "metadataFetchedAt": "2026-12-16T16:58:42.883Z",
     "evidence": [
       {
         "url": "https://github.com/baronunread/leanest/blob/dfb8c6b83e5b362d8258ee64835e15b5766e08d2/README.md",
@@ -24927,7 +24927,7 @@
     "updatedAt": "2026-11-13T01:38:35Z",
     "pushedAt": "2026-10-18T01:49:03Z",
     "lastCommitAt": "2026-10-18T01:44:04Z",
-    "lastSyncedAt": "2026-12-09T20:25:15.321Z",
+    "lastSyncedAt": "2026-12-16T16:58:48.938Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/289292190?v=4",
     "language": "TypeScript",
     "topics": [],
@@ -24940,7 +24940,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:25:15.321Z",
+    "metadataFetchedAt": "2026-12-16T16:58:48.938Z",
     "evidence": [
       {
         "url": "https://github.com/iammrduncan/typesafe-ai-benchmark/blob/cf348cd291bb538ad9fa902334649ef5dd937e92/packages/demos/lib/jev.ts",
@@ -25021,7 +25021,7 @@
     "updatedAt": "2026-10-12T22:46:45Z",
     "pushedAt": "2026-10-12T22:46:41Z",
     "lastCommitAt": "2026-10-12T22:46:33Z",
-    "lastSyncedAt": "2026-12-09T20:25:18.284Z",
+    "lastSyncedAt": "2026-12-16T16:58:51.866Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/2675660?v=4",
     "language": "Haskell",
     "topics": [],
@@ -25034,7 +25034,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:25:18.284Z",
+    "metadataFetchedAt": "2026-12-16T16:58:51.866Z",
     "evidence": [
       {
         "url": "https://github.com/inanna-malick/jev-dsl/blob/f16f1363b4d389d6e34f9d695fbd254ca0735f2e/README.md",
@@ -25105,7 +25105,7 @@
     "repoId": 1373666659,
     "stars": 4,
     "forks": 0,
-    "openIssues": 14,
+    "openIssues": 15,
     "license": {
       "status": "identified",
       "spdx": "MIT",
@@ -25116,7 +25116,7 @@
     "updatedAt": "2026-10-16T15:22:27Z",
     "pushedAt": "2026-11-26T00:25:32Z",
     "lastCommitAt": "2026-09-29T14:22:32Z",
-    "lastSyncedAt": "2026-12-09T20:25:21.312Z",
+    "lastSyncedAt": "2026-12-16T16:58:55.011Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/8853023?v=4",
     "language": "Go",
     "topics": [
@@ -25138,7 +25138,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:25:21.312Z",
+    "metadataFetchedAt": "2026-12-16T16:58:55.011Z",
     "evidence": [
       {
         "url": "https://github.com/zhirschtritt/typesafe-go/blob/a4062e525d1ad23aa739d3454247bcec52486a57/client.go#L18",
@@ -25226,7 +25226,7 @@
     "updatedAt": "2026-12-01T22:25:49Z",
     "pushedAt": "2026-11-13T01:12:02Z",
     "lastCommitAt": "2026-11-13T01:11:19Z",
-    "lastSyncedAt": "2026-12-09T20:25:24.309Z",
+    "lastSyncedAt": "2026-12-16T16:58:58.156Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/77361240?v=4",
     "language": "TypeScript",
     "topics": [
@@ -25250,7 +25250,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:25:24.309Z",
+    "metadataFetchedAt": "2026-12-16T16:58:58.156Z",
     "evidence": [
       {
         "url": "https://github.com/qkal/Canny/blob/74bc3487370ae6d61cef69c5642cce504a8579cb/README.md",
@@ -25342,7 +25342,7 @@
     "updatedAt": "2026-11-14T23:55:52Z",
     "pushedAt": "2026-09-17T17:08:19Z",
     "lastCommitAt": "2026-09-17T17:06:32Z",
-    "lastSyncedAt": "2026-12-09T20:25:27.233Z",
+    "lastSyncedAt": "2026-12-16T16:59:00.931Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/28016517?v=4",
     "language": "Rust",
     "topics": [],
@@ -25355,7 +25355,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:25:27.233Z",
+    "metadataFetchedAt": "2026-12-16T16:59:00.931Z",
     "evidence": [
       {
         "url": "https://github.com/devanshbatham/commit-miner/blob/977617ebce07c56b965253a68577b1d92b93fdf1/src/jev.rs",
@@ -25436,7 +25436,7 @@
     "updatedAt": "2026-12-01T11:40:55Z",
     "pushedAt": "2026-09-18T15:10:29Z",
     "lastCommitAt": "2026-09-18T15:10:26Z",
-    "lastSyncedAt": "2026-12-09T20:25:30.271Z",
+    "lastSyncedAt": "2026-12-16T16:59:03.953Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/1990736?v=4",
     "language": "TypeScript",
     "topics": [],
@@ -25452,7 +25452,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:25:30.271Z",
+    "metadataFetchedAt": "2026-12-16T16:59:03.953Z",
     "evidence": [
       {
         "url": "https://github.com/ilkerulusoy/pi-jev-compact/blob/7d54b2e9a437fcf445c7f50aa49d673dbd863176/src/core/jev.ts#L3",
@@ -25539,7 +25539,7 @@
     "updatedAt": "2026-09-18T17:12:09Z",
     "pushedAt": "2026-09-18T16:10:42Z",
     "lastCommitAt": "2026-09-18T16:10:40Z",
-    "lastSyncedAt": "2026-12-09T20:25:33.311Z",
+    "lastSyncedAt": "2026-12-16T16:59:06.905Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/69063372?v=4",
     "language": "TypeScript",
     "topics": [
@@ -25560,7 +25560,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:25:33.311Z",
+    "metadataFetchedAt": "2026-12-16T16:59:06.905Z",
     "evidence": [
       {
         "url": "https://github.com/kevinpita/pi-jev-context/blob/640ffa74c376fe8e487e4fec3e75de741f5b53e1/README.md",
@@ -25640,7 +25640,7 @@
     "metricContext": "",
     "repo": "colliber/duckdb-jev",
     "repoId": 1374428835,
-    "stars": 35,
+    "stars": 34,
     "forks": 1,
     "openIssues": 2,
     "license": {
@@ -25650,10 +25650,10 @@
       "url": "https://api.github.com/licenses/mit"
     },
     "createdAt": "2026-09-17T12:48:22Z",
-    "updatedAt": "2026-11-14T10:38:59Z",
+    "updatedAt": "2026-12-15T20:08:28Z",
     "pushedAt": "2026-09-18T08:40:46Z",
     "lastCommitAt": "2026-09-18T08:40:39Z",
-    "lastSyncedAt": "2026-12-09T20:25:36.280Z",
+    "lastSyncedAt": "2026-12-16T16:59:10.156Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/262973864?v=4",
     "language": "C++",
     "topics": [],
@@ -25666,7 +25666,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:25:36.280Z",
+    "metadataFetchedAt": "2026-12-16T16:59:10.156Z",
     "evidence": [
       {
         "url": "https://github.com/colliber/duckdb-jev/blob/fad67eb4a1def91fcf1efbc96bdf5e6e11208644/src/jev_client.cpp",
@@ -25865,7 +25865,7 @@
     "updatedAt": "2026-09-30T12:38:09Z",
     "pushedAt": "2026-09-19T23:34:05Z",
     "lastCommitAt": "2026-09-19T23:34:05Z",
-    "lastSyncedAt": "2026-12-09T20:25:39.263Z",
+    "lastSyncedAt": "2026-12-16T16:59:12.902Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/80263867?v=4",
     "language": "JavaScript",
     "topics": [
@@ -25889,7 +25889,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:25:39.263Z",
+    "metadataFetchedAt": "2026-12-16T16:59:12.902Z",
     "evidence": [
       {
         "url": "https://github.com/EugeneBoondock/jevsql/blob/e0b42f3b4312189f0b9c3996818675c714f126e7/src/client.mjs#L5",
@@ -25976,7 +25976,7 @@
     "updatedAt": "2026-10-20T17:51:00Z",
     "pushedAt": "2026-09-23T15:59:14Z",
     "lastCommitAt": "2026-09-23T15:59:05Z",
-    "lastSyncedAt": "2026-12-09T20:25:42.248Z",
+    "lastSyncedAt": "2026-12-16T16:59:15.865Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/107216827?v=4",
     "language": "TypeScript",
     "topics": [],
@@ -25989,7 +25989,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:25:42.248Z",
+    "metadataFetchedAt": "2026-12-16T16:59:15.865Z",
     "evidence": [
       {
         "url": "https://github.com/n3ndor/n8n-nodes-typesafe-jev/blob/22ae978a36149982fe14b8556eb0bab0250c2450/README.md",
@@ -26069,7 +26069,7 @@
     "metricContext": "",
     "repo": "kyotofin/tax-doc-classifier",
     "repoId": 1376004275,
-    "stars": 522,
+    "stars": 524,
     "forks": 70,
     "openIssues": 1,
     "license": {
@@ -26079,10 +26079,10 @@
       "url": "https://api.github.com/licenses/apache-2.0"
     },
     "createdAt": "2026-09-18T14:40:45Z",
-    "updatedAt": "2026-12-08T20:47:03Z",
+    "updatedAt": "2026-12-16T16:35:41Z",
     "pushedAt": "2026-09-29T16:53:59Z",
     "lastCommitAt": "2026-09-20T10:34:44Z",
-    "lastSyncedAt": "2026-12-09T20:25:45.239Z",
+    "lastSyncedAt": "2026-12-16T16:59:18.915Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/291348760?v=4",
     "language": "TypeScript",
     "topics": [],
@@ -26095,7 +26095,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:25:45.239Z",
+    "metadataFetchedAt": "2026-12-16T16:59:18.915Z",
     "evidence": [
       {
         "url": "https://github.com/kyotofin/tax-doc-classifier/blob/6afcf701395466d7c936ec8178daf017b9d96b0c/src/backend.ts",
@@ -26177,7 +26177,7 @@
     "updatedAt": "2026-12-08T10:14:44Z",
     "pushedAt": "2026-09-21T03:40:06Z",
     "lastCommitAt": "2026-09-20T02:00:47Z",
-    "lastSyncedAt": "2026-12-09T20:25:48.232Z",
+    "lastSyncedAt": "2026-12-16T16:59:21.862Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/1857282?v=4",
     "language": "TypeScript",
     "topics": [],
@@ -26190,7 +26190,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:25:48.232Z",
+    "metadataFetchedAt": "2026-12-16T16:59:21.862Z",
     "evidence": [
       {
         "url": "https://github.com/dabit3/jev-experiments/blob/ed07e87c24822b9258dfd95c63e3d5f436d95b1a/README.md",
@@ -26277,10 +26277,10 @@
       "spdx": null
     },
     "createdAt": "2026-09-18T18:10:42Z",
-    "updatedAt": "2026-11-29T20:08:20Z",
+    "updatedAt": "2026-12-10T03:48:46Z",
     "pushedAt": "2026-09-18T19:13:25Z",
     "lastCommitAt": "2026-09-18T19:13:24Z",
-    "lastSyncedAt": "2026-12-09T20:25:51.296Z",
+    "lastSyncedAt": "2026-12-16T16:59:24.994Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/141457985?v=4",
     "language": "TypeScript",
     "topics": [],
@@ -26296,7 +26296,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:25:51.296Z",
+    "metadataFetchedAt": "2026-12-16T16:59:24.994Z",
     "evidence": [
       {
         "url": "https://github.com/Skyvern-AI/jevscape/blob/8fe4d37349fc6a8d03ac1c918302eef254bb56c3/agents/jev/jev-client.ts#L3",
@@ -26382,7 +26382,7 @@
     "repoId": 1374307251,
     "stars": 283,
     "forks": 34,
-    "openIssues": 1,
+    "openIssues": 2,
     "license": {
       "status": "identified",
       "spdx": "MIT",
@@ -26393,7 +26393,7 @@
     "updatedAt": "2026-12-08T20:47:03Z",
     "pushedAt": "2026-11-04T22:47:42Z",
     "lastCommitAt": "2026-11-04T22:47:40Z",
-    "lastSyncedAt": "2026-12-09T20:25:54.314Z",
+    "lastSyncedAt": "2026-12-16T16:59:27.883Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/5638815?v=4",
     "language": "TypeScript",
     "topics": [],
@@ -26406,7 +26406,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:25:54.314Z",
+    "metadataFetchedAt": "2026-12-16T16:59:27.883Z",
     "evidence": [
       {
         "url": "https://github.com/monteduro/killmyidea/blob/bc853421f2eb6f17da435621896dd6cd881a051c/README.md",
@@ -26497,7 +26497,7 @@
     "metricContext": "",
     "repo": "RafalWilinski/vibecheck",
     "repoId": 1376005621,
-    "stars": 51,
+    "stars": 50,
     "forks": 4,
     "openIssues": 0,
     "license": {
@@ -26505,10 +26505,10 @@
       "spdx": null
     },
     "createdAt": "2026-09-18T14:41:49Z",
-    "updatedAt": "2026-12-05T10:42:59Z",
+    "updatedAt": "2026-12-13T00:12:34Z",
     "pushedAt": "2026-09-20T16:24:38Z",
     "lastCommitAt": "2026-09-20T16:24:38Z",
-    "lastSyncedAt": "2026-12-09T20:25:57.402Z",
+    "lastSyncedAt": "2026-12-16T16:59:30.921Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/3391616?v=4",
     "language": "JavaScript",
     "topics": [],
@@ -26521,7 +26521,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:25:57.402Z",
+    "metadataFetchedAt": "2026-12-16T16:59:30.921Z",
     "evidence": [
       {
         "url": "https://github.com/RafalWilinski/vibecheck/blob/badf9dad5deecababd8afe43a574a5ea6d376711/background.js",
@@ -26602,7 +26602,7 @@
     "updatedAt": "2026-11-05T00:38:01Z",
     "pushedAt": "2026-09-17T05:49:08Z",
     "lastCommitAt": "2026-09-17T05:06:01Z",
-    "lastSyncedAt": "2026-12-09T20:26:00.293Z",
+    "lastSyncedAt": "2026-12-16T16:59:33.870Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/93304526?v=4",
     "language": "Python",
     "topics": [],
@@ -26615,7 +26615,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:26:00.293Z",
+    "metadataFetchedAt": "2026-12-16T16:59:33.870Z",
     "evidence": [
       {
         "url": "https://github.com/RINNECODER/jev-behavior-study/blob/e4a1d7ec691a91f33d3b5879a780e6f27328f173/README.md",
@@ -26695,7 +26695,7 @@
     "updatedAt": "2026-10-31T18:37:16Z",
     "pushedAt": "2026-10-09T00:24:13Z",
     "lastCommitAt": "2026-09-23T18:03:52Z",
-    "lastSyncedAt": "2026-12-09T20:26:03.260Z",
+    "lastSyncedAt": "2026-12-16T16:59:36.912Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/20231779?v=4",
     "language": "Python",
     "topics": [],
@@ -26711,7 +26711,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:26:03.260Z",
+    "metadataFetchedAt": "2026-12-16T16:59:36.912Z",
     "evidence": [
       {
         "url": "https://github.com/4esv/jev-eval/blob/dcfd6db29dfee2a107ff6e018176c6577002f887/evaljev/runners.py#L15",
@@ -26797,7 +26797,7 @@
     "createdAt": "2026-09-17T19:31:31Z",
     "lastCommitAt": "2026-09-23T09:16:20Z",
     "headSha": "0a8963f91f5a77e64e56ac6b34f14f6c6a79d8c3",
-    "metadataFetchedAt": "2026-12-09T20:26:09.392Z",
+    "metadataFetchedAt": "2026-12-16T16:59:42.891Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/69023709?v=4",
     "verificationStatus": "source-verified",
@@ -26910,7 +26910,7 @@
     "sourceReviewedAt": "2026-09-19T06:53:39.508919+00:00",
     "archived": false,
     "sourcePath": "src/jev.ts",
-    "lastSyncedAt": "2026-12-09T20:26:09.392Z"
+    "lastSyncedAt": "2026-12-16T16:59:42.891Z"
   },
   {
     "id": "valentynkit:jev-commit",
@@ -26960,7 +26960,7 @@
     "createdAt": "2026-09-18T20:11:08Z",
     "lastCommitAt": "2026-09-19T07:47:00Z",
     "headSha": "e2bd64adfb820d5a11ea23ea71a2e7e243c305fb",
-    "metadataFetchedAt": "2026-12-09T20:26:12.378Z",
+    "metadataFetchedAt": "2026-12-16T16:59:45.931Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/35431524?v=4",
     "verificationStatus": "integration-detected",
@@ -27006,7 +27006,7 @@
     "highlightBenefitKo": "커밋 메시지 대조를 임계값 있는 확률로 만들어 모델 평문을 읽지 않아도 된다. API가 실패해도 커밋은 통과한다.",
     "updatedAt": "2026-11-01T04:26:54Z",
     "pushedAt": "2026-10-09T09:55:03Z",
-    "lastSyncedAt": "2026-12-09T20:26:12.378Z",
+    "lastSyncedAt": "2026-12-16T16:59:45.931Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -27058,7 +27058,7 @@
     "createdAt": "2026-09-18T20:11:17Z",
     "lastCommitAt": "2026-09-20T09:06:41Z",
     "headSha": "467968eb7a1c1b174c523299f9ab8159c9999016",
-    "metadataFetchedAt": "2026-12-09T20:26:15.217Z",
+    "metadataFetchedAt": "2026-12-16T16:59:48.861Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/35431524?v=4",
     "verificationStatus": "integration-detected",
@@ -27113,7 +27113,7 @@
     "highlightBenefitKo": "통과한 검사가 있으면 요청을 보내지 않는다. 오류 시에는 통과시켜 훅이 세션을 멈추지 않게 한다.",
     "updatedAt": "2026-11-17T01:10:22Z",
     "pushedAt": "2026-10-09T09:54:54Z",
-    "lastSyncedAt": "2026-12-09T20:26:15.217Z",
+    "lastSyncedAt": "2026-12-16T16:59:48.861Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -27168,7 +27168,7 @@
     "createdAt": "2026-09-18T20:11:23Z",
     "lastCommitAt": "2026-09-19T07:52:26Z",
     "headSha": "04b836c959d115595cd6d34760f0337370aa0cc4",
-    "metadataFetchedAt": "2026-12-09T20:26:18.240Z",
+    "metadataFetchedAt": "2026-12-16T16:59:51.948Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/35431524?v=4",
     "verificationStatus": "integration-detected",
@@ -27223,7 +27223,7 @@
     "highlightBenefitKo": "정규식이 아니라 질문으로 SQL을 이어 붙이는 같은 언어 간 모양을 찾고, 기존 quickfix 편집 흐름에 올린다.",
     "updatedAt": "2026-10-09T09:51:08Z",
     "pushedAt": "2026-10-09T09:55:11Z",
-    "lastSyncedAt": "2026-12-09T20:26:18.240Z",
+    "lastSyncedAt": "2026-12-16T16:59:51.948Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -27263,7 +27263,7 @@
         "source": "issue"
       }
     },
-    "stars": 10,
+    "stars": 9,
     "forks": 1,
     "openIssues": 1,
     "license": {
@@ -27275,7 +27275,7 @@
     "createdAt": "2026-09-18T20:16:28Z",
     "lastCommitAt": "2026-09-19T09:38:56Z",
     "headSha": "ecef2a7293e4ec1919809ab2a1e792a9ab7927ec",
-    "metadataFetchedAt": "2026-12-09T20:26:21.210Z",
+    "metadataFetchedAt": "2026-12-16T16:59:54.877Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/35431524?v=4",
     "verificationStatus": "integration-detected",
@@ -27319,9 +27319,9 @@
     "jevDecisionPointKo": "자막 구간마다 Choice 하나. content, sponsor, intro, outro, self_promo, recap, other. 그리고 건너뛰는 것은 PAINTED 다섯 종류(sponsor, self_promo, intro, outro, recap) 중 임계값 이상인 구간이다. content와 other는 건너뛰지 않는다.",
     "highlightBenefitJa": "SponsorBlock の人手打点を待たない。字幕がなければ判断もスキップもしない。",
     "highlightBenefitKo": "SponsorBlock 사람 표시를 기다리지 않는다. 자막이 없으면 판단도 건너뛰기도 하지 않는다.",
-    "updatedAt": "2026-11-19T03:23:06Z",
+    "updatedAt": "2026-12-15T17:06:06Z",
     "pushedAt": "2026-10-09T09:55:20Z",
-    "lastSyncedAt": "2026-12-09T20:26:21.210Z",
+    "lastSyncedAt": "2026-12-16T16:59:54.877Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -27376,7 +27376,7 @@
     "createdAt": "2026-09-18T20:11:29Z",
     "lastCommitAt": "2026-09-19T09:30:51Z",
     "headSha": "e73b03e45ca210005618cbd85b608bc90b1e7f7b",
-    "metadataFetchedAt": "2026-12-09T20:26:24.258Z",
+    "metadataFetchedAt": "2026-12-16T16:59:57.875Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/35431524?v=4",
     "verificationStatus": "integration-detected",
@@ -27422,7 +27422,7 @@
     "highlightBenefitKo": "모델은 닫힌 집합 선택만 하고 판 전체를 계획하지 않는다. 실패해도 스크립트보다 느슨해지지 않는다.",
     "updatedAt": "2026-11-28T12:13:02Z",
     "pushedAt": "2026-10-09T09:55:28Z",
-    "lastSyncedAt": "2026-12-09T20:26:24.258Z",
+    "lastSyncedAt": "2026-12-16T16:59:57.875Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -27451,7 +27451,7 @@
     "metricContext": "X 回复内容治理",
     "repo": "bugkiwi/elons-job",
     "repoId": 1375432241,
-    "stars": 23,
+    "stars": 24,
     "forks": 2,
     "openIssues": 0,
     "license": {
@@ -27475,7 +27475,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "source-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:26:27.282Z",
+    "metadataFetchedAt": "2026-12-16T17:00:00.870Z",
     "evidence": [
       {
         "url": "https://github.com/bugkiwi/elons-job/blob/be01f869871fcda5841fb77df3df6e46abbda493/README.md",
@@ -27506,8 +27506,8 @@
         }
       ]
     },
-    "updatedAt": "2026-11-22T16:18:17Z",
-    "lastSyncedAt": "2026-12-09T20:26:27.282Z",
+    "updatedAt": "2026-12-13T13:24:56Z",
+    "lastSyncedAt": "2026-12-16T17:00:00.870Z",
     "licenseStatus": "declared"
   },
   {
@@ -27557,7 +27557,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:26:30.290Z",
+    "metadataFetchedAt": "2026-12-16T17:00:03.907Z",
     "evidence": [
       {
         "url": "https://github.com/bugkiwi/turing-jail/blob/629ff1b5617800d851811ce4379845f5ac59f729/README.md",
@@ -27586,7 +27586,7 @@
         }
       ]
     },
-    "lastSyncedAt": "2026-12-09T20:26:30.290Z",
+    "lastSyncedAt": "2026-12-16T17:00:03.907Z",
     "licenseStatus": "unconfirmed"
   },
   {
@@ -27613,7 +27613,7 @@
     "metricContext": "",
     "repo": "typesafe-ai/typesafe-sdk-python",
     "repoId": 1357590729,
-    "stars": 322,
+    "stars": 323,
     "forks": 58,
     "openIssues": 6,
     "license": {
@@ -27623,10 +27623,10 @@
       "url": "https://api.github.com/licenses/mit"
     },
     "createdAt": "2026-09-04T21:01:31Z",
-    "updatedAt": "2026-12-07T20:58:38Z",
+    "updatedAt": "2026-12-16T06:45:36Z",
     "pushedAt": "2026-11-25T10:49:56Z",
     "lastCommitAt": "2026-11-25T10:49:48Z",
-    "lastSyncedAt": "2026-12-09T20:26:33.286Z",
+    "lastSyncedAt": "2026-12-16T17:00:07.707Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/171090879?v=4",
     "language": "Python",
     "topics": [],
@@ -27642,7 +27642,7 @@
     "runtimeVerified": false,
     "metadataStatus": "ok",
     "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-12-09T20:26:33.286Z",
+    "metadataFetchedAt": "2026-12-16T17:00:07.707Z",
     "evidence": [
       {
         "url": "https://github.com/typesafe-ai/typesafe-sdk-python/blob/2ce5c65f13646cab6e6f782328194c9d85f3300a/src/typesafe_sdk/_core/client/sync/client.py#L206-L221",
@@ -27826,8 +27826,8 @@
     "updatedAt": "2026-10-01T14:39:07Z",
     "pushedAt": "2026-09-20T13:47:58Z",
     "lastCommitAt": "2026-09-20T13:47:21Z",
-    "lastSyncedAt": "2026-12-09T20:26:36.280Z",
-    "metadataFetchedAt": "2026-12-09T20:26:36.280Z",
+    "lastSyncedAt": "2026-12-16T17:00:11.601Z",
+    "metadataFetchedAt": "2026-12-16T17:00:11.601Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/179504272?v=4",
     "language": "TypeScript",
@@ -28085,8 +28085,8 @@
     "updatedAt": "2026-11-22T21:38:43Z",
     "pushedAt": "2026-09-18T13:15:21Z",
     "lastCommitAt": "2026-09-18T13:14:21Z",
-    "lastSyncedAt": "2026-12-09T20:26:39.230Z",
-    "metadataFetchedAt": "2026-12-09T20:26:39.230Z",
+    "lastSyncedAt": "2026-12-16T17:00:15.237Z",
+    "metadataFetchedAt": "2026-12-16T17:00:15.237Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/185824?v=4",
     "language": "Python",
@@ -28296,7 +28296,7 @@
     "summarySource": "human-reviewed",
     "stars": 12,
     "forks": 2,
-    "openIssues": 9,
+    "openIssues": 7,
     "license": {
       "status": "identified",
       "spdx": "MIT",
@@ -28306,10 +28306,10 @@
     "licenseStatus": "declared",
     "createdAt": "2026-09-16T19:18:00Z",
     "updatedAt": "2026-10-29T04:58:21Z",
-    "pushedAt": "2026-12-07T06:38:23Z",
+    "pushedAt": "2026-12-14T06:36:06Z",
     "lastCommitAt": "2026-11-16T18:44:56Z",
-    "lastSyncedAt": "2026-12-09T20:26:42.335Z",
-    "metadataFetchedAt": "2026-12-09T20:26:42.335Z",
+    "lastSyncedAt": "2026-12-16T17:00:19.064Z",
+    "metadataFetchedAt": "2026-12-16T17:00:19.064Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/8198978?v=4",
     "language": "C#",
@@ -28418,8 +28418,8 @@
     "updatedAt": "2026-11-02T20:34:53Z",
     "pushedAt": "2026-11-02T20:34:49Z",
     "lastCommitAt": "2026-11-02T20:34:47Z",
-    "lastSyncedAt": "2026-12-09T20:26:45.313Z",
-    "metadataFetchedAt": "2026-12-09T20:26:45.313Z",
+    "lastSyncedAt": "2026-12-16T17:00:23.026Z",
+    "metadataFetchedAt": "2026-12-16T17:00:23.026Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/65043?v=4",
     "language": "Scala",
@@ -28520,8 +28520,8 @@
     "updatedAt": "2026-09-30T12:37:28Z",
     "pushedAt": "2026-09-16T20:55:50Z",
     "lastCommitAt": "2026-09-16T20:55:50Z",
-    "lastSyncedAt": "2026-12-09T20:26:48.234Z",
-    "metadataFetchedAt": "2026-12-09T20:26:48.234Z",
+    "lastSyncedAt": "2026-12-16T17:00:26.653Z",
+    "metadataFetchedAt": "2026-12-16T17:00:26.653Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/19553316?v=4",
     "language": "Ruby",
@@ -28741,8 +28741,8 @@
     "updatedAt": "2026-12-03T12:43:50Z",
     "pushedAt": "2026-11-15T23:24:15Z",
     "lastCommitAt": "2026-11-15T23:24:14Z",
-    "lastSyncedAt": "2026-12-09T20:26:51.313Z",
-    "metadataFetchedAt": "2026-12-09T20:26:51.313Z",
+    "lastSyncedAt": "2026-12-16T17:00:30.249Z",
+    "metadataFetchedAt": "2026-12-16T17:00:30.249Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/20188639?v=4",
     "language": "Python",
@@ -28856,7 +28856,7 @@
       "typed-decisions"
     ],
     "summarySource": "human-reviewed",
-    "stars": 28,
+    "stars": 29,
     "forks": 9,
     "openIssues": 8,
     "license": {
@@ -28867,11 +28867,11 @@
     },
     "licenseStatus": "declared",
     "createdAt": "2026-09-16T16:20:23Z",
-    "updatedAt": "2026-11-24T14:53:58Z",
+    "updatedAt": "2026-12-13T00:06:36Z",
     "pushedAt": "2026-12-08T08:43:30Z",
     "lastCommitAt": "2026-10-28T09:59:12Z",
-    "lastSyncedAt": "2026-12-09T20:26:54.315Z",
-    "metadataFetchedAt": "2026-12-09T20:26:54.315Z",
+    "lastSyncedAt": "2026-12-16T17:00:37.832Z",
+    "metadataFetchedAt": "2026-12-16T17:00:37.832Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/331025984?v=4",
     "language": "TypeScript",
@@ -28971,8 +28971,8 @@
     "updatedAt": "2026-11-24T14:54:38Z",
     "pushedAt": "2026-10-01T11:12:41Z",
     "lastCommitAt": "2026-10-01T11:12:41Z",
-    "lastSyncedAt": "2026-12-09T20:26:57.280Z",
-    "metadataFetchedAt": "2026-12-09T20:26:57.280Z",
+    "lastSyncedAt": "2026-12-16T17:00:41.197Z",
+    "metadataFetchedAt": "2026-12-16T17:00:41.197Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/20417640?v=4",
     "language": "Python",
@@ -29070,8 +29070,8 @@
     "updatedAt": "2026-11-27T13:12:38Z",
     "pushedAt": "2026-09-18T08:11:11Z",
     "lastCommitAt": "2026-09-18T08:10:57Z",
-    "lastSyncedAt": "2026-12-09T20:27:00.263Z",
-    "metadataFetchedAt": "2026-12-09T20:27:00.263Z",
+    "lastSyncedAt": "2026-12-16T17:00:45.165Z",
+    "metadataFetchedAt": "2026-12-16T17:00:45.165Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/1185253?v=4",
     "language": "TypeScript",
@@ -29171,8 +29171,8 @@
     "updatedAt": "2026-11-15T11:41:06Z",
     "pushedAt": "2026-09-23T21:48:54Z",
     "lastCommitAt": "2026-09-23T21:43:19Z",
-    "lastSyncedAt": "2026-12-09T20:27:03.200Z",
-    "metadataFetchedAt": "2026-12-09T20:27:03.200Z",
+    "lastSyncedAt": "2026-12-16T17:00:48.046Z",
+    "metadataFetchedAt": "2026-12-16T17:00:48.046Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/46541492?v=4",
     "language": "TypeScript",
@@ -29262,7 +29262,7 @@
       "coding-agents"
     ],
     "summarySource": "curated",
-    "stars": 679,
+    "stars": 688,
     "forks": 104,
     "openIssues": 55,
     "license": {
@@ -29273,11 +29273,11 @@
     },
     "licenseStatus": "declared",
     "createdAt": "2026-09-16T20:39:22Z",
-    "updatedAt": "2026-12-07T15:03:50Z",
+    "updatedAt": "2026-12-12T03:11:07Z",
     "pushedAt": "2026-09-19T10:28:26Z",
     "lastCommitAt": "2026-09-19T08:37:38Z",
-    "lastSyncedAt": "2026-12-09T20:27:06.291Z",
-    "metadataFetchedAt": "2026-12-09T20:27:06.291Z",
+    "lastSyncedAt": "2026-12-16T17:00:51.363Z",
+    "metadataFetchedAt": "2026-12-16T17:00:51.363Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/75370041?v=4",
     "language": "JavaScript",
@@ -29433,8 +29433,8 @@
     "updatedAt": "2026-11-21T00:46:58Z",
     "pushedAt": "2026-11-20T08:24:37Z",
     "lastCommitAt": "2026-09-18T21:12:53Z",
-    "lastSyncedAt": "2026-12-09T20:27:09.309Z",
-    "metadataFetchedAt": "2026-12-09T20:27:09.309Z",
+    "lastSyncedAt": "2026-12-16T17:00:54.841Z",
+    "metadataFetchedAt": "2026-12-16T17:00:54.841Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/122654?v=4",
     "language": "TypeScript",
@@ -29522,7 +29522,7 @@
     "summarySource": "human-reviewed",
     "stars": 13,
     "forks": 0,
-    "openIssues": 1,
+    "openIssues": 2,
     "license": {
       "status": "identified",
       "spdx": "MIT",
@@ -29534,8 +29534,8 @@
     "updatedAt": "2026-11-26T21:18:29Z",
     "pushedAt": "2026-09-19T01:03:55Z",
     "lastCommitAt": "2026-09-19T01:03:52Z",
-    "lastSyncedAt": "2026-12-09T20:27:12.290Z",
-    "metadataFetchedAt": "2026-12-09T20:27:12.290Z",
+    "lastSyncedAt": "2026-12-16T17:00:58.076Z",
+    "metadataFetchedAt": "2026-12-16T17:00:58.076Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/207195840?v=4",
     "language": "TypeScript",
@@ -29641,8 +29641,8 @@
     "updatedAt": "2026-11-10T07:08:47Z",
     "pushedAt": "2026-09-18T02:46:36Z",
     "lastCommitAt": "2026-09-18T02:46:28Z",
-    "lastSyncedAt": "2026-12-09T20:27:15.260Z",
-    "metadataFetchedAt": "2026-12-09T20:27:15.260Z",
+    "lastSyncedAt": "2026-12-16T17:01:01.125Z",
+    "metadataFetchedAt": "2026-12-16T17:01:01.125Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/205107042?v=4",
     "language": "TypeScript",
@@ -29748,10 +29748,10 @@
     "licenseStatus": "declared",
     "createdAt": "2026-09-17T20:26:56Z",
     "updatedAt": "2026-09-30T12:38:06Z",
-    "pushedAt": "2026-12-07T19:56:53Z",
+    "pushedAt": "2026-12-15T02:15:15Z",
     "lastCommitAt": "2026-09-18T05:36:33Z",
-    "lastSyncedAt": "2026-12-09T20:27:18.297Z",
-    "metadataFetchedAt": "2026-12-09T20:27:18.297Z",
+    "lastSyncedAt": "2026-12-16T17:01:05.133Z",
+    "metadataFetchedAt": "2026-12-16T17:01:05.133Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/61371035?v=4",
     "language": "TypeScript",
@@ -29862,8 +29862,8 @@
     "updatedAt": "2026-10-18T20:38:20Z",
     "pushedAt": "2026-12-01T09:32:14Z",
     "lastCommitAt": "2026-09-17T14:39:00Z",
-    "lastSyncedAt": "2026-12-09T20:27:21.289Z",
-    "metadataFetchedAt": "2026-12-09T20:27:21.289Z",
+    "lastSyncedAt": "2026-12-16T17:01:08.419Z",
+    "metadataFetchedAt": "2026-12-16T17:01:08.419Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/45264458?v=4",
     "language": "TypeScript",
@@ -29971,8 +29971,8 @@
     "updatedAt": "2026-10-13T18:25:39Z",
     "pushedAt": "2026-09-17T09:43:08Z",
     "lastCommitAt": "2026-09-17T09:42:33Z",
-    "lastSyncedAt": "2026-12-09T20:27:24.248Z",
-    "metadataFetchedAt": "2026-12-09T20:27:24.248Z",
+    "lastSyncedAt": "2026-12-16T17:01:16.256Z",
+    "metadataFetchedAt": "2026-12-16T17:01:16.256Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/35128?v=4",
     "language": "TypeScript",
@@ -30072,8 +30072,8 @@
     "updatedAt": "2026-10-12T13:28:07Z",
     "pushedAt": "2026-12-01T10:54:16Z",
     "lastCommitAt": "2026-10-12T13:27:59Z",
-    "lastSyncedAt": "2026-12-09T20:27:27.269Z",
-    "metadataFetchedAt": "2026-12-09T20:27:27.269Z",
+    "lastSyncedAt": "2026-12-16T17:01:19.806Z",
+    "metadataFetchedAt": "2026-12-16T17:01:19.806Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/18901032?v=4",
     "language": "TypeScript",
@@ -30179,8 +30179,8 @@
     "updatedAt": "2026-12-08T23:02:31Z",
     "pushedAt": "2026-09-18T03:38:10Z",
     "lastCommitAt": "2026-09-18T03:38:05Z",
-    "lastSyncedAt": "2026-12-09T20:27:30.281Z",
-    "metadataFetchedAt": "2026-12-09T20:27:30.281Z",
+    "lastSyncedAt": "2026-12-16T17:01:23.256Z",
+    "metadataFetchedAt": "2026-12-16T17:01:23.256Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/4214509?v=4",
     "language": "JavaScript",
@@ -30266,9 +30266,9 @@
       "typed-decisions"
     ],
     "summarySource": "human-reviewed",
-    "stars": 10615,
-    "forks": 743,
-    "openIssues": 48,
+    "stars": 10832,
+    "forks": 761,
+    "openIssues": 50,
     "license": {
       "status": "identified",
       "spdx": "Apache-2.0",
@@ -30277,17 +30277,17 @@
     },
     "licenseStatus": "declared",
     "createdAt": "2026-09-17T20:49:39Z",
-    "updatedAt": "2026-12-09T20:09:13Z",
-    "pushedAt": "2026-12-09T19:32:26Z",
-    "lastCommitAt": "2026-12-09T14:11:30Z",
-    "lastSyncedAt": "2026-12-09T20:27:33.232Z",
-    "metadataFetchedAt": "2026-12-09T20:27:33.232Z",
+    "updatedAt": "2026-12-16T16:48:39Z",
+    "pushedAt": "2026-12-13T14:03:43Z",
+    "lastCommitAt": "2026-12-13T14:03:43Z",
+    "lastSyncedAt": "2026-12-16T17:01:26.571Z",
+    "metadataFetchedAt": "2026-12-16T17:01:26.571Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/4060187?v=4",
     "language": "Python",
     "topics": [],
     "archived": false,
-    "headSha": "8a7112ba714dabcf36c3ea76c31088f55c023ac6",
+    "headSha": "3293aa87b21a121ea36939f684e740e9d1de9cc6",
     "sourceUrl": "https://github.com/jaredpalmer/kev/blob/cc954f2f66d86943688fdbfa07b6db18f82ed065/kev/jev.py#L1-L122",
     "sourcePath": "kev/jev.py",
     "evidenceLines": [
@@ -30369,7 +30369,7 @@
     ],
     "summarySource": "human-reviewed",
     "stars": 2636,
-    "forks": 268,
+    "forks": 269,
     "openIssues": 9,
     "license": {
       "status": "identified",
@@ -30379,11 +30379,11 @@
     },
     "licenseStatus": "declared",
     "createdAt": "2026-09-17T16:08:30Z",
-    "updatedAt": "2026-12-09T20:21:43Z",
+    "updatedAt": "2026-12-16T15:21:26Z",
     "pushedAt": "2026-10-16T01:00:52Z",
     "lastCommitAt": "2026-10-16T01:00:50Z",
-    "lastSyncedAt": "2026-12-09T20:27:36.215Z",
-    "metadataFetchedAt": "2026-12-09T20:27:36.215Z",
+    "lastSyncedAt": "2026-12-16T17:01:30.422Z",
+    "metadataFetchedAt": "2026-12-16T17:01:30.422Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/48460209?v=4",
     "language": "Python",
@@ -30483,9 +30483,9 @@
       "typed-decisions"
     ],
     "summarySource": "human-reviewed",
-    "stars": 665,
-    "forks": 75,
-    "openIssues": 2,
+    "stars": 666,
+    "forks": 76,
+    "openIssues": 4,
     "license": {
       "status": "identified",
       "spdx": "Apache-2.0",
@@ -30494,11 +30494,11 @@
     },
     "licenseStatus": "unconfirmed",
     "createdAt": "2026-09-18T09:52:15Z",
-    "updatedAt": "2026-12-09T01:37:37Z",
+    "updatedAt": "2026-12-10T13:55:27Z",
     "pushedAt": "2026-11-11T15:05:44Z",
     "lastCommitAt": "2026-11-11T15:05:44Z",
-    "lastSyncedAt": "2026-12-09T20:27:39.220Z",
-    "metadataFetchedAt": "2026-12-09T20:27:39.220Z",
+    "lastSyncedAt": "2026-12-16T17:01:33.419Z",
+    "metadataFetchedAt": "2026-12-16T17:01:33.419Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/172633431?v=4",
     "language": "Python",
@@ -30612,8 +30612,8 @@
     "updatedAt": "2026-10-05T20:32:49Z",
     "pushedAt": "2026-10-05T21:09:16Z",
     "lastCommitAt": "2026-10-05T20:32:44Z",
-    "lastSyncedAt": "2026-12-09T20:27:42.273Z",
-    "metadataFetchedAt": "2026-12-09T20:27:42.273Z",
+    "lastSyncedAt": "2026-12-16T17:01:36.245Z",
+    "metadataFetchedAt": "2026-12-16T17:01:36.245Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/66559814?v=4",
     "language": "Python",
@@ -30708,7 +30708,7 @@
       "coding-agents"
     ],
     "summarySource": "human-reviewed",
-    "stars": 111,
+    "stars": 113,
     "forks": 13,
     "openIssues": 2,
     "license": {
@@ -30717,11 +30717,11 @@
     },
     "licenseStatus": "unconfirmed",
     "createdAt": "2026-09-17T05:13:21Z",
-    "updatedAt": "2026-12-08T00:47:37Z",
+    "updatedAt": "2026-12-14T12:21:05Z",
     "pushedAt": "2026-09-17T11:07:31Z",
     "lastCommitAt": "2026-09-17T11:07:29Z",
-    "lastSyncedAt": "2026-12-10T13:58:06.199Z",
-    "metadataFetchedAt": "2026-12-10T13:58:06.199Z",
+    "lastSyncedAt": "2026-12-16T17:01:39.191Z",
+    "metadataFetchedAt": "2026-12-16T17:01:39.191Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/17963870?v=4",
     "language": "HTML",
@@ -30822,8 +30822,8 @@
     "updatedAt": "2026-11-17T06:55:31Z",
     "pushedAt": "2026-09-18T09:00:15Z",
     "lastCommitAt": "2026-09-18T08:59:59Z",
-    "lastSyncedAt": "2026-12-10T13:58:09.188Z",
-    "metadataFetchedAt": "2026-12-10T13:58:09.188Z",
+    "lastSyncedAt": "2026-12-16T17:01:42.326Z",
+    "metadataFetchedAt": "2026-12-16T17:01:42.326Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/24306647?v=4",
     "language": "Python",
@@ -31021,7 +31021,7 @@
     "createdAt": "2024-05-03T16:47:23Z",
     "lastCommitAt": "2026-09-19T17:21:10Z",
     "headSha": "3f2bb118326ae228545c95642b0ef33ad893fd3a",
-    "metadataFetchedAt": "2026-12-10T13:58:12.225Z",
+    "metadataFetchedAt": "2026-12-16T17:01:45.378Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/295237610?v=4",
     "verificationStatus": "integration-detected",
@@ -31067,7 +31067,7 @@
     "highlightBenefitKo": "닫힌 집합 판단을 기존 Polars 배치 열에 붙여, 채팅 완성을 한 번 더 돌리지 않아도 된다.",
     "updatedAt": "2026-09-19T17:21:14Z",
     "pushedAt": "2026-10-05T11:55:12Z",
-    "lastSyncedAt": "2026-12-10T13:58:12.225Z",
+    "lastSyncedAt": "2026-12-16T17:01:45.378Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -31117,7 +31117,7 @@
     "createdAt": "2026-09-18T21:24:11Z",
     "lastCommitAt": "2026-10-01T07:58:19Z",
     "headSha": "d5c24de556ade0f0a9c7a4c6ebb9dab305e4209e",
-    "metadataFetchedAt": "2026-12-10T13:58:18.143Z",
+    "metadataFetchedAt": "2026-12-16T17:01:51.322Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/61305850?v=4",
     "verificationStatus": "integration-detected",
@@ -31172,7 +31172,7 @@
     "highlightBenefitKo": "사용자 자신의 탭에서 돌고 스크린샷은 찍지 않는다. 동작, 대상 요소, 입력 문장을 나눠 볼 수 있다.",
     "updatedAt": "2026-11-19T18:29:29Z",
     "pushedAt": "2026-10-01T07:58:21Z",
-    "lastSyncedAt": "2026-12-10T13:58:18.143Z",
+    "lastSyncedAt": "2026-12-16T17:01:51.322Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -31207,7 +31207,7 @@
     "createdAt": "2026-09-18T14:48:02Z",
     "lastCommitAt": "2026-09-20T16:42:13Z",
     "headSha": "d73be4603e6ab118e092f32decef9954a0c7341a",
-    "metadataFetchedAt": "2026-12-10T13:58:21.213Z",
+    "metadataFetchedAt": "2026-12-16T17:01:54.270Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/217369131?v=4",
     "verificationStatus": "integration-detected",
@@ -31248,7 +31248,7 @@
     "highlightBenefitKo": "휴리스틱 특징을 임계값 있는 구조화 판단으로 만들고 백신 평문으로 쓰지 않는다. 이 사이트는 실행하거나 방어 효과를 검증하지 않았다.",
     "updatedAt": "2026-09-20T16:42:33Z",
     "pushedAt": "2026-09-20T16:42:30Z",
-    "lastSyncedAt": "2026-12-10T13:58:21.213Z",
+    "lastSyncedAt": "2026-12-16T17:01:54.270Z",
     "archived": false
   },
   {
@@ -31288,9 +31288,9 @@
     "licenseStatus": "declared",
     "createdAt": "2026-09-19T13:57:58Z",
     "updatedAt": "2026-11-11T18:57:15Z",
-    "pushedAt": "2026-12-09T22:54:39Z",
-    "lastCommitAt": "2026-12-09T22:54:37Z",
-    "metadataFetchedAt": "2026-12-10T13:58:24.272Z",
+    "pushedAt": "2026-12-15T17:41:53Z",
+    "lastCommitAt": "2026-12-15T17:41:51Z",
+    "metadataFetchedAt": "2026-12-16T17:01:57.432Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/260753136?v=4",
     "language": "TypeScript",
     "topics": [
@@ -31304,7 +31304,7 @@
       "typescript"
     ],
     "archived": false,
-    "headSha": "0153e8d272c16061ae98aa9d76153b20bab490b6",
+    "headSha": "5fab1f2c24bcb8d0016bb029dbf8f005b5b9dd68",
     "sourceUrl": "https://github.com/coo-quack/jev-pii-checker/blob/6ad02cdc0d7ca563897ce9eff881b7a7b017d426/src/judge.ts",
     "sourcePath": "src/judge.ts",
     "evidenceLines": [],
@@ -31361,7 +31361,7 @@
     },
     "sourceReviewedAt": "2026-09-19T15:50:00.000Z",
     "pinned": false,
-    "lastSyncedAt": "2026-12-10T13:58:24.272Z"
+    "lastSyncedAt": "2026-12-16T17:01:57.432Z"
   },
   {
     "id": "fazalaali:jev-robotics-demo",
@@ -31402,7 +31402,7 @@
     "updatedAt": "2026-11-11T09:51:42Z",
     "pushedAt": "2026-09-19T15:09:24Z",
     "lastCommitAt": "2026-09-19T15:08:10Z",
-    "metadataFetchedAt": "2026-12-10T13:58:27.170Z",
+    "metadataFetchedAt": "2026-12-16T17:02:00.212Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/37760883?v=4",
     "language": "Python",
     "topics": [],
@@ -31454,7 +31454,7 @@
     },
     "sourceReviewedAt": "2026-09-19T15:50:00.000Z",
     "pinned": false,
-    "lastSyncedAt": "2026-12-10T13:58:27.170Z"
+    "lastSyncedAt": "2026-12-16T17:02:00.212Z"
   },
   {
     "id": "uehaj:jev-semgrep",
@@ -31494,7 +31494,7 @@
     "updatedAt": "2026-11-13T10:18:27Z",
     "pushedAt": "2026-11-11T06:12:41Z",
     "lastCommitAt": "2026-11-06T16:32:49Z",
-    "metadataFetchedAt": "2026-12-10T13:58:33.253Z",
+    "metadataFetchedAt": "2026-12-16T17:02:06.413Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/59012?v=4",
     "language": "JavaScript",
     "topics": [],
@@ -31556,7 +31556,7 @@
     },
     "sourceReviewedAt": "2026-09-19T15:50:00.000Z",
     "pinned": false,
-    "lastSyncedAt": "2026-12-10T13:58:33.253Z"
+    "lastSyncedAt": "2026-12-16T17:02:06.413Z"
   },
   {
     "id": "ddnim:jev-tweet-radar",
@@ -31597,7 +31597,7 @@
     "updatedAt": "2026-11-09T04:16:05Z",
     "pushedAt": "2026-10-01T09:24:51Z",
     "lastCommitAt": "2026-10-01T09:24:49Z",
-    "metadataFetchedAt": "2026-12-10T13:58:36.216Z",
+    "metadataFetchedAt": "2026-12-16T17:02:09.753Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/5253392?v=4",
     "language": "JavaScript",
     "topics": [],
@@ -31649,7 +31649,7 @@
     },
     "sourceReviewedAt": "2026-09-19T15:50:00.000Z",
     "pinned": false,
-    "lastSyncedAt": "2026-12-10T13:58:36.216Z"
+    "lastSyncedAt": "2026-12-16T17:02:09.753Z"
   },
   {
     "id": "thestral12:pr-sieve",
@@ -31690,7 +31690,7 @@
     "updatedAt": "2026-09-18T17:27:03Z",
     "pushedAt": "2026-09-18T17:26:24Z",
     "lastCommitAt": "2026-09-18T16:56:20Z",
-    "metadataFetchedAt": "2026-12-10T13:58:39.187Z",
+    "metadataFetchedAt": "2026-12-16T17:02:13.287Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/183735965?v=4",
     "language": "TypeScript",
     "topics": [],
@@ -31742,7 +31742,7 @@
     },
     "sourceReviewedAt": "2026-09-19T15:50:00.000Z",
     "pinned": false,
-    "lastSyncedAt": "2026-12-10T13:58:39.187Z"
+    "lastSyncedAt": "2026-12-16T17:02:13.287Z"
   },
   {
     "id": "nitoba:questions",
@@ -31782,7 +31782,7 @@
     "updatedAt": "2026-10-20T14:28:53Z",
     "pushedAt": "2026-10-20T14:29:39Z",
     "lastCommitAt": "2026-10-20T14:28:44Z",
-    "metadataFetchedAt": "2026-12-10T13:58:42.174Z",
+    "metadataFetchedAt": "2026-12-16T17:02:16.272Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/38570443?v=4",
     "language": "TypeScript",
     "topics": [],
@@ -31844,7 +31844,7 @@
     },
     "sourceReviewedAt": "2026-09-19T15:50:00.000Z",
     "pinned": false,
-    "lastSyncedAt": "2026-12-10T13:58:42.174Z"
+    "lastSyncedAt": "2026-12-16T17:02:16.272Z"
   },
   {
     "id": "kentcdodds:kody",
@@ -31871,9 +31871,9 @@
       "mcp-integrations",
       "classification-ranking"
     ],
-    "stars": 1069,
-    "forks": 106,
-    "openIssues": 27,
+    "stars": 1078,
+    "forks": 107,
+    "openIssues": 20,
     "license": {
       "status": "custom",
       "spdx": null,
@@ -31881,10 +31881,10 @@
     },
     "licenseStatus": "custom",
     "createdAt": "2026-03-18T23:30:18Z",
-    "updatedAt": "2026-12-08T21:55:09Z",
-    "pushedAt": "2026-12-10T13:57:40Z",
-    "lastCommitAt": "2026-12-10T12:36:17Z",
-    "metadataFetchedAt": "2026-12-10T13:58:51.184Z",
+    "updatedAt": "2026-12-16T00:51:08Z",
+    "pushedAt": "2026-12-16T16:59:33Z",
+    "lastCommitAt": "2026-12-16T16:59:30Z",
+    "metadataFetchedAt": "2026-12-16T17:02:25.229Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/344017445?v=4",
     "language": "TypeScript",
     "topics": [
@@ -31896,7 +31896,7 @@
       "personal-assistant"
     ],
     "archived": false,
-    "headSha": "31613afc6d434ec85de657740732ca13b20e9d02",
+    "headSha": "79a618551b008478496ac29f00669459920d6d49",
     "sourceUrl": "https://github.com/kentcdodds/kody/blob/ed9275186dc817530dd2289e62c208ac3809391f/packages/worker/src/mcp/tools/search-jev-rerank.ts",
     "sourcePath": "packages/worker/src/mcp/tools/search-jev-rerank.ts",
     "evidenceLines": [],
@@ -31943,7 +31943,7 @@
     },
     "sourceReviewedAt": "2026-09-19T15:50:00.000Z",
     "pinned": false,
-    "lastSyncedAt": "2026-12-10T13:58:51.184Z"
+    "lastSyncedAt": "2026-12-16T17:02:25.229Z"
   },
   {
     "id": "jandalhuysen:jev-clash-royale-test",
@@ -31981,7 +31981,7 @@
     "updatedAt": "2026-09-22T13:02:06Z",
     "pushedAt": "2026-09-19T11:10:57Z",
     "lastCommitAt": "2026-09-19T11:10:48Z",
-    "metadataFetchedAt": "2026-12-10T13:58:54.206Z",
+    "metadataFetchedAt": "2026-12-16T17:02:28.335Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/58688790?v=4",
     "language": "JavaScript",
     "topics": [],
@@ -32033,7 +32033,7 @@
     },
     "sourceReviewedAt": "2026-09-19T16:30:00.000Z",
     "pinned": false,
-    "lastSyncedAt": "2026-12-10T13:58:54.206Z"
+    "lastSyncedAt": "2026-12-16T17:02:28.335Z"
   },
   {
     "id": "jaewgwon:jevis",
@@ -32073,7 +32073,7 @@
     "updatedAt": "2026-10-05T12:09:24Z",
     "pushedAt": "2026-09-19T09:55:39Z",
     "lastCommitAt": "2026-09-19T09:00:06Z",
-    "metadataFetchedAt": "2026-12-10T13:58:57.176Z",
+    "metadataFetchedAt": "2026-12-16T17:02:31.337Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/40692132?v=4",
     "language": "Dart",
     "topics": [
@@ -32141,7 +32141,7 @@
     },
     "sourceReviewedAt": "2026-09-19T16:30:00.000Z",
     "pinned": false,
-    "lastSyncedAt": "2026-12-10T13:58:57.176Z"
+    "lastSyncedAt": "2026-12-16T17:02:31.337Z"
   },
   {
     "id": "hnegishi:typesafe-ai-ruby",
@@ -32181,7 +32181,7 @@
     "updatedAt": "2026-10-18T13:08:16Z",
     "pushedAt": "2026-10-18T13:09:42Z",
     "lastCommitAt": "2026-10-18T13:08:07Z",
-    "metadataFetchedAt": "2026-12-10T13:59:00.166Z",
+    "metadataFetchedAt": "2026-12-16T17:02:34.258Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/30515665?v=4",
     "language": "Ruby",
     "topics": [],
@@ -32253,7 +32253,7 @@
     },
     "sourceReviewedAt": "2026-09-19T16:30:00.000Z",
     "pinned": false,
-    "lastSyncedAt": "2026-12-10T13:59:00.166Z"
+    "lastSyncedAt": "2026-12-16T17:02:34.258Z"
   },
   {
     "id": "kuldeepsinh19:jev-decision-gateway",
@@ -32292,14 +32292,14 @@
     "licenseStatus": "declared",
     "createdAt": "2026-09-19T03:51:46Z",
     "updatedAt": "2026-12-01T04:12:53Z",
-    "pushedAt": "2026-11-26T03:07:07Z",
-    "lastCommitAt": "2026-11-26T03:06:49Z",
-    "metadataFetchedAt": "2026-12-10T13:59:03.225Z",
+    "pushedAt": "2026-12-11T03:47:44Z",
+    "lastCommitAt": "2026-12-09T04:12:18Z",
+    "metadataFetchedAt": "2026-12-16T17:02:37.376Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/125124603?v=4",
     "language": "TypeScript",
     "topics": [],
     "archived": false,
-    "headSha": "1da4fb364010408bdbcf4b4e3b5b95e2d474eefc",
+    "headSha": "bfd2b0d1a9c9b2f5ba51381d7f799e44790c4379",
     "sourceUrl": "https://github.com/kuldeepsinh19/jev-decision-gateway/blob/67111792e840e150239d12337a1d939be68be0e6/packages/core/src/jev/adapter.ts",
     "sourcePath": "packages/core/src/jev/adapter.ts",
     "evidenceLines": [],
@@ -32366,7 +32366,7 @@
     },
     "sourceReviewedAt": "2026-09-19T16:30:00.000Z",
     "pinned": false,
-    "lastSyncedAt": "2026-12-10T13:59:03.225Z"
+    "lastSyncedAt": "2026-12-16T17:02:37.376Z"
   },
   {
     "id": "thruwire:foreman",
@@ -32393,7 +32393,7 @@
       "typed-decisions",
       "cli-git-gates"
     ],
-    "stars": 856,
+    "stars": 862,
     "forks": 73,
     "openIssues": 10,
     "license": {
@@ -32404,10 +32404,10 @@
     },
     "licenseStatus": "declared",
     "createdAt": "2026-09-17T11:46:13Z",
-    "updatedAt": "2026-12-09T15:56:34Z",
+    "updatedAt": "2026-12-15T09:54:41Z",
     "pushedAt": "2026-10-15T12:59:56Z",
     "lastCommitAt": "2026-10-15T12:58:59Z",
-    "metadataFetchedAt": "2026-12-10T13:59:06.233Z",
+    "metadataFetchedAt": "2026-12-16T17:02:40.244Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/214398454?v=4",
     "language": "Python",
     "topics": [],
@@ -32469,7 +32469,7 @@
     },
     "sourceReviewedAt": "2026-09-19T16:30:00.000Z",
     "pinned": false,
-    "lastSyncedAt": "2026-12-10T13:59:06.233Z"
+    "lastSyncedAt": "2026-12-16T17:02:40.244Z"
   },
   {
     "id": "stas4000:jev-clerk",
@@ -32509,7 +32509,7 @@
     "updatedAt": "2026-10-19T16:29:40Z",
     "pushedAt": "2026-09-19T14:50:01Z",
     "lastCommitAt": "2026-09-19T14:49:54Z",
-    "metadataFetchedAt": "2026-12-10T13:59:09.220Z",
+    "metadataFetchedAt": "2026-12-16T17:02:43.274Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/16101773?v=4",
     "language": "Python",
     "topics": [],
@@ -32571,7 +32571,7 @@
     },
     "sourceReviewedAt": "2026-09-19T16:30:00.000Z",
     "pinned": false,
-    "lastSyncedAt": "2026-12-10T13:59:09.220Z"
+    "lastSyncedAt": "2026-12-16T17:02:43.274Z"
   },
   {
     "id": "florian-hoenicke:jev-gpt",
@@ -32609,7 +32609,7 @@
     "updatedAt": "2026-11-27T15:46:21Z",
     "pushedAt": "2026-09-19T15:17:09Z",
     "lastCommitAt": "2026-09-19T15:17:02Z",
-    "metadataFetchedAt": "2026-12-10T13:59:12.220Z",
+    "metadataFetchedAt": "2026-12-16T17:02:46.240Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/11627845?v=4",
     "language": "Python",
     "topics": [],
@@ -32661,7 +32661,7 @@
     },
     "sourceReviewedAt": "2026-09-19T16:30:00.000Z",
     "pinned": false,
-    "lastSyncedAt": "2026-12-10T13:59:12.220Z"
+    "lastSyncedAt": "2026-12-16T17:02:46.240Z"
   },
   {
     "id": "dotnetvibecoderz:vibe_sdk",
@@ -32701,7 +32701,7 @@
     "updatedAt": "2026-10-29T16:49:10Z",
     "pushedAt": "2026-10-29T16:49:10Z",
     "lastCommitAt": "2026-10-29T16:42:17Z",
-    "metadataFetchedAt": "2026-12-10T13:59:15.285Z",
+    "metadataFetchedAt": "2026-12-16T17:02:49.399Z",
     "avatarUrl": "https://avatars.githubusercontent.com/u/257091371?v=4",
     "language": "C#",
     "topics": [],
@@ -32763,7 +32763,7 @@
     },
     "sourceReviewedAt": "2026-09-19T16:30:00.000Z",
     "pinned": false,
-    "lastSyncedAt": "2026-12-10T13:59:15.285Z"
+    "lastSyncedAt": "2026-12-16T17:02:49.399Z"
   },
   {
     "id": "harshwasan:pi-jev-sentinel",
@@ -32814,9 +32814,9 @@
       "url": "https://api.github.com/licenses/mit"
     },
     "createdAt": "2026-09-19T16:40:22Z",
-    "lastCommitAt": "2026-09-20T21:42:46Z",
-    "headSha": "4ae67df78c95a6c9c5b9d872c76ba5123c2028b0",
-    "metadataFetchedAt": "2026-12-10T13:59:21.159Z",
+    "lastCommitAt": "2026-12-15T22:12:15Z",
+    "headSha": "9da58de9abcf645f9c9228902fc89fa01519d752",
+    "metadataFetchedAt": "2026-12-16T17:02:55.253Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/37144188?v=4",
     "verificationStatus": "integration-detected",
@@ -32855,8 +32855,8 @@
       "issueUrl": "https://github.com/logicrw/awesome-jev-projects/issues/24"
     },
     "updatedAt": "2026-10-29T20:24:11Z",
-    "pushedAt": "2026-09-20T21:42:49Z",
-    "lastSyncedAt": "2026-12-10T13:59:21.159Z",
+    "pushedAt": "2026-12-15T22:12:18Z",
+    "lastSyncedAt": "2026-12-16T17:02:55.253Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -32898,9 +32898,9 @@
         "source": "issue"
       }
     },
-    "stars": 87,
+    "stars": 89,
     "forks": 14,
-    "openIssues": 7,
+    "openIssues": 8,
     "license": {
       "status": "identified",
       "spdx": "MIT",
@@ -32910,7 +32910,7 @@
     "createdAt": "2026-09-19T10:13:56Z",
     "lastCommitAt": "2026-09-22T10:37:01Z",
     "headSha": "541c86caabf1eeb0af929256649d460f2708cb42",
-    "metadataFetchedAt": "2026-12-10T13:59:24.169Z",
+    "metadataFetchedAt": "2026-12-16T17:02:58.235Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/61344989?v=4",
     "verificationStatus": "integration-detected",
@@ -32957,9 +32957,9 @@
       "issueBodySha256": "02cdb69e9ca3909d1c5ec92c6ca2a4cfa82fd50c1bf3953502a6928d8822ba37",
       "issueUrl": "https://github.com/logicrw/awesome-jev-projects/issues/25"
     },
-    "updatedAt": "2026-12-03T21:53:36Z",
+    "updatedAt": "2026-12-12T15:50:45Z",
     "pushedAt": "2026-09-22T10:37:02Z",
-    "lastSyncedAt": "2026-12-10T13:59:24.169Z",
+    "lastSyncedAt": "2026-12-16T17:02:58.235Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -33012,7 +33012,7 @@
     "createdAt": "2026-09-19T11:47:09Z",
     "lastCommitAt": "2026-11-20T08:10:30Z",
     "headSha": "379342c44359bb3c177a807a1311bbfd293ceaa2",
-    "metadataFetchedAt": "2026-12-10T13:59:27.314Z",
+    "metadataFetchedAt": "2026-12-16T17:03:01.478Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/307085583?v=4",
     "verificationStatus": "integration-detected",
@@ -33061,7 +33061,7 @@
     },
     "updatedAt": "2026-11-02T10:23:34Z",
     "pushedAt": "2026-11-20T08:10:30Z",
-    "lastSyncedAt": "2026-12-10T13:59:27.314Z",
+    "lastSyncedAt": "2026-12-16T17:03:01.478Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -33117,7 +33117,7 @@
     "createdAt": "2026-09-19T15:42:25Z",
     "lastCommitAt": "2026-09-19T21:15:09Z",
     "headSha": "f37c440b84aaa09e0c2de5f441f19a32f8711781",
-    "metadataFetchedAt": "2026-12-10T13:59:30.192Z",
+    "metadataFetchedAt": "2026-12-16T17:03:04.323Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/234730463?v=4",
     "verificationStatus": "integration-detected",
@@ -33166,7 +33166,7 @@
     },
     "updatedAt": "2026-09-19T21:15:14Z",
     "pushedAt": "2026-09-19T21:15:11Z",
-    "lastSyncedAt": "2026-12-10T13:59:30.192Z",
+    "lastSyncedAt": "2026-12-16T17:03:04.323Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -33202,7 +33202,7 @@
     "createdAt": "2026-09-19T20:10:31Z",
     "lastCommitAt": "2026-10-14T22:47:30Z",
     "headSha": "e1d75da354032b1cd1019f26fef317b284cbe6f3",
-    "metadataFetchedAt": "2026-12-10T13:59:33.221Z",
+    "metadataFetchedAt": "2026-12-16T17:03:07.325Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/1295961?v=4",
     "verificationStatus": "integration-detected",
@@ -33251,7 +33251,7 @@
     },
     "updatedAt": "2026-10-14T22:48:01Z",
     "pushedAt": "2026-10-14T22:47:57Z",
-    "lastSyncedAt": "2026-12-10T13:59:33.221Z",
+    "lastSyncedAt": "2026-12-16T17:03:07.325Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -33287,7 +33287,7 @@
     "createdAt": "2026-09-20T01:25:20Z",
     "lastCommitAt": "2026-10-13T02:38:25Z",
     "headSha": "6431714c5df685d81b51dc4582fcaa7987dfa411",
-    "metadataFetchedAt": "2026-12-10T13:59:36.183Z",
+    "metadataFetchedAt": "2026-12-16T17:03:10.256Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/18278604?v=4",
     "verificationStatus": "integration-detected",
@@ -33327,7 +33327,7 @@
     },
     "updatedAt": "2026-10-13T02:40:35Z",
     "pushedAt": "2026-10-13T02:40:32Z",
-    "lastSyncedAt": "2026-12-10T13:59:36.183Z",
+    "lastSyncedAt": "2026-12-16T17:03:10.256Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -33352,7 +33352,7 @@
     "claimStatus": "优先保留投稿者与仓库原文，缺失语言自动补充；自动检查仅确认 Jev 集成证据，未经本站运行或性能复测。",
     "claimStatusEn": "Author and repository text is preserved where clear; missing languages are enriched automatically. Checks establish source-level Jev integration, not runtime, safety, or performance validation.",
     "plainSummaryEn": "Jev-powered Instagram, TikTok, and LinkedIn research: typed routing, real browser evidence, streamed post cards, video capture, and cited socai reports.",
-    "stars": 245,
+    "stars": 248,
     "forks": 44,
     "openIssues": 14,
     "license": {
@@ -33364,7 +33364,7 @@
     "createdAt": "2026-09-18T18:48:15Z",
     "lastCommitAt": "2026-11-08T03:53:14Z",
     "headSha": "024e96f0d8bb0ba43a9233ac30e2f803dbecee2d",
-    "metadataFetchedAt": "2026-12-10T13:59:39.255Z",
+    "metadataFetchedAt": "2026-12-16T17:03:13.325Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/291013799?v=4",
     "verificationStatus": "integration-detected",
@@ -33465,9 +33465,9 @@
       "issueBodySha256": "e1782734d4194ba57680e854606099b84130ece8968af75b6f2178137c62b5b3",
       "issueUrl": "https://github.com/logicrw/awesome-jev-projects/issues/30"
     },
-    "updatedAt": "2026-12-10T04:09:24Z",
+    "updatedAt": "2026-12-16T02:51:33Z",
     "pushedAt": "2026-12-01T20:38:55Z",
-    "lastSyncedAt": "2026-12-10T13:59:39.255Z",
+    "lastSyncedAt": "2026-12-16T17:03:13.325Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -33504,7 +33504,7 @@
     "createdAt": "2026-09-19T18:45:40Z",
     "lastCommitAt": "2026-09-21T07:46:28Z",
     "headSha": "3bdad985b225aeccc39fbe5863c6eea2e81c515a",
-    "metadataFetchedAt": "2026-12-10T13:59:42.189Z",
+    "metadataFetchedAt": "2026-12-16T17:03:16.726Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/42308062?v=4",
     "verificationStatus": "integration-detected",
@@ -33553,7 +33553,7 @@
     },
     "updatedAt": "2026-11-07T09:05:22Z",
     "pushedAt": "2026-09-21T07:46:34Z",
-    "lastSyncedAt": "2026-12-10T13:59:42.189Z",
+    "lastSyncedAt": "2026-12-16T17:03:16.726Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -33590,7 +33590,7 @@
     "createdAt": "2026-09-18T06:25:36Z",
     "lastCommitAt": "2026-09-21T16:43:03Z",
     "headSha": "622dd952c3db2769a7a32d1a13cc89db04bba95e",
-    "metadataFetchedAt": "2026-12-10T13:59:45.173Z",
+    "metadataFetchedAt": "2026-12-16T17:03:19.310Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/66517906?v=4",
     "verificationStatus": "integration-detected",
@@ -33702,7 +33702,7 @@
     },
     "updatedAt": "2026-12-05T00:05:36Z",
     "pushedAt": "2026-09-21T16:43:16Z",
-    "lastSyncedAt": "2026-12-10T13:59:45.173Z",
+    "lastSyncedAt": "2026-12-16T17:03:19.310Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -33738,7 +33738,7 @@
     "createdAt": "2026-09-17T10:57:10Z",
     "lastCommitAt": "2026-09-17T11:15:56Z",
     "headSha": "72313d3c88f8dbff40a11ffe69656ff9843ea78e",
-    "metadataFetchedAt": "2026-12-10T13:59:48.176Z",
+    "metadataFetchedAt": "2026-12-16T17:03:22.283Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/390304?v=4",
     "verificationStatus": "integration-detected",
@@ -33772,7 +33772,7 @@
     },
     "updatedAt": "2026-10-31T07:20:16Z",
     "pushedAt": "2026-09-17T11:16:03Z",
-    "lastSyncedAt": "2026-12-10T13:59:48.176Z",
+    "lastSyncedAt": "2026-12-16T17:03:22.283Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -33808,7 +33808,7 @@
     "createdAt": "2026-09-17T05:38:34Z",
     "lastCommitAt": "2026-09-17T06:02:19Z",
     "headSha": "aaa72d582a831420dfd23a788e3bc948c798c248",
-    "metadataFetchedAt": "2026-12-10T13:59:51.275Z",
+    "metadataFetchedAt": "2026-12-16T17:03:25.317Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/15270674?v=4",
     "verificationStatus": "integration-detected",
@@ -33842,7 +33842,7 @@
     },
     "updatedAt": "2026-11-08T23:46:53Z",
     "pushedAt": "2026-09-17T06:07:39Z",
-    "lastSyncedAt": "2026-12-10T13:59:51.275Z",
+    "lastSyncedAt": "2026-12-16T17:03:25.317Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -33877,7 +33877,7 @@
     "createdAt": "2026-09-16T17:42:36Z",
     "lastCommitAt": "2026-09-18T03:20:46Z",
     "headSha": "dab97616d1b5ef2ae80d277076d14b8886eac009",
-    "metadataFetchedAt": "2026-12-10T13:59:54.195Z",
+    "metadataFetchedAt": "2026-12-16T17:03:28.342Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/716386?v=4",
     "verificationStatus": "integration-detected",
@@ -33911,7 +33911,7 @@
     },
     "updatedAt": "2026-11-28T12:13:00Z",
     "pushedAt": "2026-09-18T03:20:51Z",
-    "lastSyncedAt": "2026-12-10T13:59:54.195Z",
+    "lastSyncedAt": "2026-12-16T17:03:28.342Z",
     "archived": false,
     "licenseStatus": "custom"
   },
@@ -33947,7 +33947,7 @@
     "createdAt": "2026-09-17T06:00:48Z",
     "lastCommitAt": "2026-09-17T06:00:27Z",
     "headSha": "d83ef1199fabcb2922030a27e0db3e27f6cd759c",
-    "metadataFetchedAt": "2026-12-10T13:59:57.231Z",
+    "metadataFetchedAt": "2026-12-16T17:03:31.232Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/41486636?v=4",
     "verificationStatus": "integration-detected",
@@ -34008,7 +34008,7 @@
     },
     "updatedAt": "2026-11-10T02:12:59Z",
     "pushedAt": "2026-09-17T06:01:06Z",
-    "lastSyncedAt": "2026-12-10T13:59:57.231Z",
+    "lastSyncedAt": "2026-12-16T17:03:31.232Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -34032,7 +34032,7 @@
     "claimStatus": "经由公共仓库代码审查确认真实 Jev 可执行集成证据；决策机制提取自实际源码，未经本站性能跑分测试。",
     "claimStatusEn": "Verified with code-level Jev executable integration evidence; decision mechanisms extracted from source.",
     "plainSummaryEn": "An open-source LLM router built on LiteLLM and Jev: dynamically routes requests based on task complexity and context.",
-    "stars": 15,
+    "stars": 16,
     "forks": 1,
     "openIssues": 1,
     "license": {
@@ -34044,7 +34044,7 @@
     "createdAt": "2026-09-17T01:51:32Z",
     "lastCommitAt": "2026-09-17T01:51:29Z",
     "headSha": "583f0a1d1e0534cda3b6bbfa4b19aa1ec25d73a7",
-    "metadataFetchedAt": "2026-12-10T14:00:00.188Z",
+    "metadataFetchedAt": "2026-12-16T17:03:34.449Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/186116915?v=4",
     "verificationStatus": "integration-detected",
@@ -34094,9 +34094,9 @@
         }
       ]
     },
-    "updatedAt": "2026-11-01T20:56:16Z",
+    "updatedAt": "2026-12-16T13:26:40Z",
     "pushedAt": "2026-09-17T01:51:36Z",
-    "lastSyncedAt": "2026-12-10T14:00:00.188Z",
+    "lastSyncedAt": "2026-12-16T17:03:34.449Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -34130,7 +34130,7 @@
     "createdAt": "2026-09-17T11:15:02Z",
     "lastCommitAt": "2026-09-18T06:50:34Z",
     "headSha": "fc707416f00a6891b6a03458cc5c6de598fe47b2",
-    "metadataFetchedAt": "2026-12-10T14:00:03.270Z",
+    "metadataFetchedAt": "2026-12-16T17:03:37.293Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/828439?v=4",
     "verificationStatus": "integration-detected",
@@ -34164,7 +34164,7 @@
     },
     "updatedAt": "2026-09-30T12:37:56Z",
     "pushedAt": "2026-09-18T06:50:40Z",
-    "lastSyncedAt": "2026-12-10T14:00:03.270Z",
+    "lastSyncedAt": "2026-12-16T17:03:37.293Z",
     "archived": false,
     "licenseStatus": "unconfirmed"
   },
@@ -34188,7 +34188,7 @@
     "claimStatus": "经由公共仓库代码审查确认真实 Jev 可执行集成证据；决策机制提取自实际源码，未经本站性能跑分测试。",
     "claimStatusEn": "Verified with code-level Jev executable integration evidence; decision mechanisms extracted from source.",
     "plainSummaryEn": "A Stop hook guardrail for coding agents: prevents premature completion by judging plain-language rules via Jev.",
-    "stars": 7,
+    "stars": 8,
     "forks": 1,
     "openIssues": 2,
     "license": {
@@ -34200,7 +34200,7 @@
     "createdAt": "2026-09-17T06:37:04Z",
     "lastCommitAt": "2026-09-17T07:53:36Z",
     "headSha": "7a841b006900cb48df74ad68167dbed17afc504f",
-    "metadataFetchedAt": "2026-12-10T14:00:06.228Z",
+    "metadataFetchedAt": "2026-12-16T17:03:40.320Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/58355348?v=4",
     "verificationStatus": "integration-detected",
@@ -34232,9 +34232,9 @@
         }
       ]
     },
-    "updatedAt": "2026-11-01T09:33:47Z",
+    "updatedAt": "2026-12-16T00:19:39Z",
     "pushedAt": "2026-09-17T07:53:53Z",
-    "lastSyncedAt": "2026-12-10T14:00:06.228Z",
+    "lastSyncedAt": "2026-12-16T17:03:40.320Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -34258,7 +34258,7 @@
     "claimStatus": "经由公共仓库代码审查确认真实 Jev 可执行集成证据；决策机制提取自实际源码，未经本站性能跑分测试。",
     "claimStatusEn": "Verified with code-level Jev executable integration evidence; decision mechanisms extracted from source.",
     "plainSummaryEn": "Automatic model router for Pi coding assistant: integrates Jev via Vercel AI Gateway to dispatch tasks efficiently.",
-    "stars": 18,
+    "stars": 19,
     "forks": 2,
     "openIssues": 2,
     "license": {
@@ -34270,7 +34270,7 @@
     "createdAt": "2026-09-17T09:24:10Z",
     "lastCommitAt": "2026-09-21T22:08:25Z",
     "headSha": "b068a9b1102939d42114eec6b62ee1308a5364d8",
-    "metadataFetchedAt": "2026-12-10T14:00:09.199Z",
+    "metadataFetchedAt": "2026-12-16T17:03:43.226Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/630925?v=4",
     "verificationStatus": "integration-detected",
@@ -34311,9 +34311,9 @@
         }
       ]
     },
-    "updatedAt": "2026-11-25T05:26:54Z",
+    "updatedAt": "2026-12-16T13:28:21Z",
     "pushedAt": "2026-09-22T09:59:13Z",
-    "lastSyncedAt": "2026-12-10T14:00:09.199Z",
+    "lastSyncedAt": "2026-12-16T17:03:43.226Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -34348,7 +34348,7 @@
     "createdAt": "2026-09-17T03:21:12Z",
     "lastCommitAt": "2026-09-17T04:04:56Z",
     "headSha": "17e66fcd6ecfbb4c3083f748af510bf59cda985f",
-    "metadataFetchedAt": "2026-12-10T14:00:12.253Z",
+    "metadataFetchedAt": "2026-12-16T17:03:46.297Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/253618205?v=4",
     "verificationStatus": "integration-detected",
@@ -34382,7 +34382,7 @@
     },
     "updatedAt": "2026-09-30T12:37:46Z",
     "pushedAt": "2026-09-17T04:04:57Z",
-    "lastSyncedAt": "2026-12-10T14:00:12.253Z",
+    "lastSyncedAt": "2026-12-16T17:03:46.297Z",
     "archived": false,
     "licenseStatus": "custom"
   },
@@ -34416,7 +34416,7 @@
     "createdAt": "2026-09-07T07:53:41Z",
     "lastCommitAt": "2026-09-23T03:43:06Z",
     "headSha": "ac75f4bd6957b2c2170d0139f31b76aa6f29c784",
-    "metadataFetchedAt": "2026-12-10T14:00:15.222Z",
+    "metadataFetchedAt": "2026-12-16T17:03:49.266Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/15545195?v=4",
     "verificationStatus": "integration-detected",
@@ -34459,7 +34459,7 @@
     },
     "updatedAt": "2026-11-09T02:56:55Z",
     "pushedAt": "2026-09-23T03:45:06Z",
-    "lastSyncedAt": "2026-12-10T14:00:15.222Z",
+    "lastSyncedAt": "2026-12-16T17:03:49.266Z",
     "archived": false,
     "licenseStatus": "unconfirmed"
   },
@@ -34495,7 +34495,7 @@
     "createdAt": "2026-09-17T10:02:13Z",
     "lastCommitAt": "2026-09-17T10:02:07Z",
     "headSha": "86f01b686df2e6d5b566b80d015de9b8b34450a8",
-    "metadataFetchedAt": "2026-12-10T14:00:18.211Z",
+    "metadataFetchedAt": "2026-12-16T17:03:52.234Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/9921926?v=4",
     "verificationStatus": "integration-detected",
@@ -34529,7 +34529,7 @@
     },
     "updatedAt": "2026-09-30T12:37:54Z",
     "pushedAt": "2026-09-19T19:39:55Z",
-    "lastSyncedAt": "2026-12-10T14:00:18.211Z",
+    "lastSyncedAt": "2026-12-16T17:03:52.234Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -34565,7 +34565,7 @@
     "createdAt": "2026-09-18T03:12:25Z",
     "lastCommitAt": "2026-09-18T03:12:25Z",
     "headSha": "2172600da148182703f8f221089d9304d0fb97f9",
-    "metadataFetchedAt": "2026-12-10T14:00:21.338Z",
+    "metadataFetchedAt": "2026-12-16T17:03:55.529Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/10111?v=4",
     "verificationStatus": "integration-detected",
@@ -34599,7 +34599,7 @@
     },
     "updatedAt": "2026-10-21T13:16:22Z",
     "pushedAt": "2026-09-18T03:12:30Z",
-    "lastSyncedAt": "2026-12-10T14:00:21.338Z",
+    "lastSyncedAt": "2026-12-16T17:03:55.529Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -34636,7 +34636,7 @@
     "createdAt": "2026-08-11T23:07:02Z",
     "lastCommitAt": "2026-09-19T11:00:45Z",
     "headSha": "0ac5f0de0c99a5db0d32fa8691dbf08c14663923",
-    "metadataFetchedAt": "2026-12-10T14:00:24.196Z",
+    "metadataFetchedAt": "2026-12-16T17:03:58.386Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/41026612?v=4",
     "verificationStatus": "integration-detected",
@@ -34703,7 +34703,7 @@
     },
     "updatedAt": "2026-11-11T13:28:22Z",
     "pushedAt": "2026-09-21T12:05:10Z",
-    "lastSyncedAt": "2026-12-10T14:00:24.196Z",
+    "lastSyncedAt": "2026-12-16T17:03:58.386Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -34739,7 +34739,7 @@
     "createdAt": "2026-09-19T14:56:21Z",
     "lastCommitAt": "2026-09-21T09:00:19Z",
     "headSha": "5fe292964f45dd288943dfcb1df30762c3d58aae",
-    "metadataFetchedAt": "2026-12-10T14:00:27.258Z",
+    "metadataFetchedAt": "2026-12-16T17:04:01.422Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/111659873?v=4",
     "verificationStatus": "integration-detected",
@@ -34833,7 +34833,7 @@
     },
     "updatedAt": "2026-11-13T06:38:45Z",
     "pushedAt": "2026-09-21T09:01:17Z",
-    "lastSyncedAt": "2026-12-10T14:00:27.258Z",
+    "lastSyncedAt": "2026-12-16T17:04:01.422Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -34870,7 +34870,7 @@
     "createdAt": "2026-09-20T11:23:53Z",
     "lastCommitAt": "2026-09-28T11:18:30Z",
     "headSha": "f6f41ef65c9263c3963cedb4146f3ce008e70b73",
-    "metadataFetchedAt": "2026-12-10T14:00:30.280Z",
+    "metadataFetchedAt": "2026-12-16T17:04:04.332Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/34853455?v=4",
     "verificationStatus": "integration-detected",
@@ -34919,7 +34919,7 @@
     },
     "updatedAt": "2026-10-07T14:33:43Z",
     "pushedAt": "2026-09-28T11:18:46Z",
-    "lastSyncedAt": "2026-12-10T14:00:30.280Z",
+    "lastSyncedAt": "2026-12-16T17:04:04.332Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -34956,7 +34956,7 @@
     "createdAt": "2026-09-20T07:12:51Z",
     "lastCommitAt": "2026-10-29T20:50:18Z",
     "headSha": "a0cdba4a14950cc943b387dfd30e7d3e308af683",
-    "metadataFetchedAt": "2026-12-10T14:00:33.270Z",
+    "metadataFetchedAt": "2026-12-16T17:04:07.227Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/292363?v=4",
     "verificationStatus": "integration-detected",
@@ -34996,7 +34996,7 @@
     },
     "updatedAt": "2026-11-15T22:31:28Z",
     "pushedAt": "2026-10-29T20:50:20Z",
-    "lastSyncedAt": "2026-12-10T14:00:33.270Z",
+    "lastSyncedAt": "2026-12-16T17:04:07.227Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -35033,7 +35033,7 @@
     "createdAt": "2026-09-20T03:11:13Z",
     "lastCommitAt": "2026-09-20T04:08:37Z",
     "headSha": "fbadf01c69806730eb157bdc97f662a38b522593",
-    "metadataFetchedAt": "2026-12-10T14:00:36.305Z",
+    "metadataFetchedAt": "2026-12-16T17:04:10.270Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/158578641?v=4",
     "verificationStatus": "integration-detected",
@@ -35136,7 +35136,7 @@
     },
     "updatedAt": "2026-11-09T04:29:57Z",
     "pushedAt": "2026-09-20T04:08:42Z",
-    "lastSyncedAt": "2026-12-10T14:00:36.305Z",
+    "lastSyncedAt": "2026-12-16T17:04:10.270Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -35238,7 +35238,7 @@
     "claimStatus": "优先保留投稿者与仓库原文，缺失语言自动补充；自动检查仅确认 Jev 集成证据，未经本站运行或性能复测。",
     "claimStatusEn": "Author and repository text is preserved where clear; missing languages are enriched automatically. Checks establish source-level Jev integration, not runtime, safety, or performance validation.",
     "plainSummaryEn": "Soupbase is a bilingual Chinese-English Turtle Soup game where Jev judges player questions and reconstructions, and the app checks structured Choice results and confidence to decide clearance.",
-    "stars": 9,
+    "stars": 10,
     "forks": 4,
     "openIssues": 0,
     "license": {
@@ -35250,7 +35250,7 @@
     "createdAt": "2026-09-19T06:50:42Z",
     "lastCommitAt": "2026-09-23T18:45:26Z",
     "headSha": "b36c2da267023e6c580b1238edb787f3d4c99fb6",
-    "metadataFetchedAt": "2026-12-10T14:00:39.335Z",
+    "metadataFetchedAt": "2026-12-16T17:04:13.262Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/20537546?v=4",
     "verificationStatus": "integration-detected",
@@ -35351,9 +35351,9 @@
       "issueBodySha256": "b0bec4a360feb2bbf893751e469e3146ded5801d575e45f63d021af3297cb505",
       "issueUrl": "https://github.com/logicrw/awesome-jev-projects/issues/39"
     },
-    "updatedAt": "2026-10-07T14:05:56Z",
+    "updatedAt": "2026-12-14T14:36:35Z",
     "pushedAt": "2026-09-23T18:45:35Z",
-    "lastSyncedAt": "2026-12-10T14:00:39.335Z",
+    "lastSyncedAt": "2026-12-16T17:04:13.262Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -35390,7 +35390,7 @@
     "createdAt": "2026-09-19T19:28:43Z",
     "lastCommitAt": "2026-10-02T16:59:44Z",
     "headSha": "3bca966bf85c4d6087ec57058a2d72fce2bc5fa2",
-    "metadataFetchedAt": "2026-12-10T14:00:42.309Z",
+    "metadataFetchedAt": "2026-12-16T17:04:16.415Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/83777601?v=4",
     "verificationStatus": "integration-detected",
@@ -35430,7 +35430,7 @@
     },
     "updatedAt": "2026-11-23T08:56:23Z",
     "pushedAt": "2026-10-18T14:35:40Z",
-    "lastSyncedAt": "2026-12-10T14:00:42.309Z",
+    "lastSyncedAt": "2026-12-16T17:04:16.415Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -35467,7 +35467,7 @@
     "createdAt": "2026-09-18T11:11:25Z",
     "lastCommitAt": "2026-09-28T22:28:00Z",
     "headSha": "9d56104abcf35b0af330122dbe14989c6111a1fd",
-    "metadataFetchedAt": "2026-12-10T14:00:45.231Z",
+    "metadataFetchedAt": "2026-12-16T17:04:19.368Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/83777601?v=4",
     "verificationStatus": "integration-detected",
@@ -35543,7 +35543,7 @@
     },
     "updatedAt": "2026-11-23T08:54:49Z",
     "pushedAt": "2026-10-17T12:42:51Z",
-    "lastSyncedAt": "2026-12-10T14:00:45.231Z",
+    "lastSyncedAt": "2026-12-16T17:04:19.368Z",
     "archived": false,
     "licenseStatus": "declared"
   },
@@ -78594,7 +78594,7 @@
     "createdAt": "2026-10-07T13:29:10Z",
     "lastCommitAt": "2026-10-20T10:20:41Z",
     "headSha": "f751d7258e50b4cd19fe3967ae184ed895ce68b5",
-    "metadataFetchedAt": "2026-12-10T13:58:45.177Z",
+    "metadataFetchedAt": "2026-12-16T17:02:19.386Z",
     "metadataStatus": "ok",
     "avatarUrl": "https://avatars.githubusercontent.com/u/339160993?v=4",
     "verificationStatus": "material-reviewed",
@@ -78739,7 +78739,7 @@
     "licenseStatus": "declared",
     "updatedAt": "2026-10-21T16:55:37Z",
     "pushedAt": "2026-10-20T10:20:47Z",
-    "lastSyncedAt": "2026-12-10T13:58:45.177Z",
+    "lastSyncedAt": "2026-12-16T17:02:19.386Z",
     "archived": false
   },
   {
