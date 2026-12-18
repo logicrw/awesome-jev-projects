@@ -1,5 +1,5 @@
 {
-  "lastAttemptAt": "2026-12-18T04:44:15.612Z",
+  "lastAttemptAt": "2026-12-18T12:17:52.710Z",
   "mode": "full",
   "lastSuccessfulAt": null,
   "status": "partial",
@@ -9,36 +9,36 @@
       "query": "topic:jev fork:true",
       "status": "search-cap",
       "count": 200,
-      "total": 3286,
+      "total": 3287,
       "pages": 2,
-      "firstPage": 9
+      "firstPage": 1
     },
     {
       "name": "repositories: typesafe jev fork:true",
       "query": "typesafe jev fork:true",
       "status": "search-cap",
-      "count": 200,
-      "total": 9142,
-      "pages": 2,
-      "firstPage": 8
+      "count": 100,
+      "total": 9144,
+      "pages": 1,
+      "firstPage": 10
     },
     {
       "name": "repositories: typesafe-ai fork:true",
       "query": "typesafe-ai fork:true",
       "status": "search-cap",
-      "count": 200,
-      "total": 3617,
-      "pages": 2,
-      "firstPage": 8
+      "count": 100,
+      "total": 3618,
+      "pages": 1,
+      "firstPage": 10
     },
     {
       "name": "repositories: jev-mcp fork:true",
       "query": "jev-mcp fork:true",
       "status": "search-cap",
       "count": 200,
-      "total": 1035,
+      "total": 1036,
       "pages": 2,
-      "firstPage": 7
+      "firstPage": 9
     },
     {
       "name": "repositories: jev decision fork:true",
@@ -47,61 +47,61 @@
       "count": 200,
       "total": 9985,
       "pages": 2,
-      "firstPage": 7
+      "firstPage": 9
     },
     {
       "name": "repositories: \"TypeSafe AI\" in:readme fork:true",
       "query": "\"TypeSafe AI\" in:readme fork:true",
       "status": "search-cap",
       "count": 200,
-      "total": 31956,
+      "total": 32003,
       "pages": 2,
-      "firstPage": 9
+      "firstPage": 1
     },
     {
       "name": "repositories: \"Jev API\" in:readme fork:true",
       "query": "\"Jev API\" in:readme fork:true",
       "status": "search-cap",
       "count": 200,
-      "total": 18744,
+      "total": 18765,
       "pages": 2,
-      "firstPage": 7
+      "firstPage": 9
     },
     {
       "name": "repositories: topic:typesafe-ai fork:true",
       "query": "topic:typesafe-ai fork:true",
       "status": "bounded",
-      "count": 200,
+      "count": 42,
       "total": 642,
-      "pages": 2,
-      "firstPage": 5
+      "pages": 1,
+      "firstPage": 7
     },
     {
       "name": "repositories: topic:typesafe ai fork:true",
       "query": "topic:typesafe ai fork:true",
       "status": "bounded",
-      "count": 178,
+      "count": 200,
       "total": 378,
       "pages": 2,
-      "firstPage": 3
+      "firstPage": 1
     },
     {
       "name": "repositories: \"api.typesafe.ai\" in:readme fork:true",
       "query": "\"api.typesafe.ai\" in:readme fork:true",
       "status": "search-cap",
       "count": 200,
-      "total": 11151,
+      "total": 11170,
       "pages": 2,
-      "firstPage": 5
+      "firstPage": 7
     },
     {
       "name": "repositories: \"typesafe.ai\" \"jev\" in:readme fork:true",
       "query": "\"typesafe.ai\" \"jev\" in:readme fork:true",
       "status": "search-cap",
       "count": 200,
-      "total": 30104,
+      "total": 30146,
       "pages": 2,
-      "firstPage": 7
+      "firstPage": 9
     },
     {
       "name": "repositories: \"from typesafe import jev\" in:readme fork:true",
@@ -117,81 +117,81 @@
       "query": "\"@typesafe/jev\" in:readme fork:true",
       "status": "search-cap",
       "count": 200,
-      "total": 59404,
+      "total": 59868,
       "pages": 2,
-      "firstPage": 9
+      "firstPage": 1
     },
     {
       "name": "code: \"api.typesafe.ai\" in:file",
       "query": "\"api.typesafe.ai\" in:file",
       "status": "search-cap",
       "count": 200,
-      "total": 68864,
+      "total": 67712,
       "pages": 2,
-      "firstPage": 7
+      "firstPage": 9
     },
     {
       "name": "code: \"typesafe.ai\" in:file",
       "query": "\"typesafe.ai\" in:file",
       "status": "search-cap",
       "count": 200,
-      "total": 125056,
+      "total": 125440,
       "pages": 2,
-      "firstPage": 9
+      "firstPage": 1
     },
     {
       "name": "code: \"from typesafe import\" in:file",
       "query": "\"from typesafe import\" in:file",
       "status": "bounded",
-      "count": 200,
-      "total": 513,
+      "count": 105,
+      "total": 505,
       "pages": 2,
-      "firstPage": 3
+      "firstPage": 5
     },
     {
       "name": "code: \"@typesafe/jev\" in:file",
       "query": "\"@typesafe/jev\" in:file",
       "status": "bounded",
-      "count": 189,
+      "count": 200,
       "total": 389,
       "pages": 2,
-      "firstPage": 3
+      "firstPage": 1
     },
     {
       "name": "commits: \"typesafe.ai\"",
       "query": "\"typesafe.ai\"",
       "status": "search-cap",
       "count": 200,
-      "total": 11017,
+      "total": 11022,
       "pages": 2,
-      "firstPage": 9
+      "firstPage": 1
     },
     {
       "name": "commits: \"Jev\" \"AI\"",
       "query": "\"Jev\" \"AI\"",
       "status": "search-cap",
       "count": 200,
-      "total": 123949,
+      "total": 124015,
       "pages": 2,
-      "firstPage": 1
+      "firstPage": 3
     },
     {
       "name": "issues: \"typesafe.ai\" is:pr in:title,body",
       "query": "\"typesafe.ai\" is:pr in:title,body",
       "status": "bounded",
-      "count": 200,
-      "total": 608,
-      "pages": 2,
-      "firstPage": 5
+      "count": 7,
+      "total": 607,
+      "pages": 1,
+      "firstPage": 7
     },
     {
       "name": "issues: \"Jev\" \"TypeSafe\" is:pr in:title,body",
       "query": "\"Jev\" \"TypeSafe\" is:pr in:title,body",
       "status": "search-cap",
       "count": 200,
-      "total": 41139,
+      "total": 41173,
       "pages": 2,
-      "firstPage": 7
+      "firstPage": 9
     },
     {
       "name": "Known repository metadata + latest commit",
@@ -208,13 +208,13 @@
     "failed": 20
   },
   "discovery": {
-    "candidates": 2915,
+    "candidates": 2473,
     "checked": 60,
     "rejected": 0,
-    "deferred": 2906
+    "deferred": 2463
   },
-  "runUrl": "https://github.com/logicrw/awesome-jev-projects/actions/runs/50226851600",
-  "finishedAt": "2026-12-18T05:09:59.490Z",
+  "runUrl": "https://github.com/logicrw/awesome-jev-projects/actions/runs/50293587335",
+  "finishedAt": "2026-12-18T12:42:53.562Z",
   "totalProjects": 871,
-  "projectsSha256": "705e4f1ceeaace47e284e9af27d22411f5a37c1e8a98f7e21e34be8eaf1f1a13"
+  "projectsSha256": "a5d5748e18b25c0a0ff84727999e028d89531965ac6e12c4e43ec554ad45c8d9"
 }
