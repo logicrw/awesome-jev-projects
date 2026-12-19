@@ -13,27 +13,27 @@
     "repositories:\"typesafe.ai\" \"jev\" in:readme fork:false": 1,
     "repositories:\"from typesafe import jev\" in:readme fork:false": 1,
     "repositories:\"@typesafe/jev\" in:readme fork:false": 1,
-    "code:\"api.typesafe.ai\" in:file": 3,
-    "code:\"typesafe.ai\" in:file": 5,
-    "code:\"from typesafe import\" in:file": 3,
-    "code:\"@typesafe/jev\" in:file": 1,
-    "commits:\"typesafe.ai\"": 5,
-    "commits:\"Jev\" \"AI\"": 7,
-    "issues:\"typesafe.ai\" is:pr in:title,body": 3,
-    "issues:\"Jev\" \"TypeSafe\" is:pr in:title,body": 3,
-    "repositories:topic:jev fork:true": 5,
-    "repositories:typesafe jev fork:true": 3,
-    "repositories:typesafe-ai fork:true": 3,
-    "repositories:jev-mcp fork:true": 2,
-    "repositories:jev decision fork:true": 3,
-    "repositories:\"TypeSafe AI\" in:readme fork:true": 5,
-    "repositories:\"Jev API\" in:readme fork:true": 3,
-    "repositories:topic:typesafe-ai fork:true": 3,
-    "repositories:topic:typesafe ai fork:true": 1,
-    "repositories:\"api.typesafe.ai\" in:readme fork:true": 1,
-    "repositories:\"typesafe.ai\" \"jev\" in:readme fork:true": 3,
+    "code:\"api.typesafe.ai\" in:file": 5,
+    "code:\"typesafe.ai\" in:file": 7,
+    "code:\"from typesafe import\" in:file": 5,
+    "code:\"@typesafe/jev\" in:file": 3,
+    "commits:\"typesafe.ai\"": 7,
+    "commits:\"Jev\" \"AI\"": 9,
+    "issues:\"typesafe.ai\" is:pr in:title,body": 5,
+    "issues:\"Jev\" \"TypeSafe\" is:pr in:title,body": 5,
+    "repositories:topic:jev fork:true": 7,
+    "repositories:typesafe jev fork:true": 4,
+    "repositories:typesafe-ai fork:true": 5,
+    "repositories:jev-mcp fork:true": 3,
+    "repositories:jev decision fork:true": 5,
+    "repositories:\"TypeSafe AI\" in:readme fork:true": 7,
+    "repositories:\"Jev API\" in:readme fork:true": 5,
+    "repositories:topic:typesafe-ai fork:true": 5,
+    "repositories:topic:typesafe ai fork:true": 3,
+    "repositories:\"api.typesafe.ai\" in:readme fork:true": 3,
+    "repositories:\"typesafe.ai\" \"jev\" in:readme fork:true": 5,
     "repositories:\"from typesafe import jev\" in:readme fork:true": 1,
-    "repositories:\"@typesafe/jev\" in:readme fork:true": 5
+    "repositories:\"@typesafe/jev\" in:readme fork:true": 7
   },
   "tamaratran/fast-jev-compaction": {
     "checkedAt": "2026-09-18T06:52:26.940Z"
@@ -66313,5 +66313,386 @@
     "status": "deferred",
     "reason": "daily-quota-exhausted",
     "nextAttemptAt": "2026-12-19T00:00:00.000Z"
+  },
+  "mayagore/diverge-jev-unofficial": {
+    "fingerprint": "b0f23032fde8908356e195fbd867360686747d0c5b94890110751075559041bf",
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "blocked",
+    "reason": "insufficient-evidence",
+    "attempts": 1,
+    "budgetLedger": {
+      "version": 2,
+      "caseId": "f549ec05eb22f1bc4f3b064dcee8db0925d7f7d6706e8ff3cbfc437c63854802",
+      "limitTokens": 16000,
+      "chargedTokens": 0,
+      "httpAttempts": 0,
+      "semanticRounds": 0
+    }
+  },
+  "vikasmishra47/jev-resilience": {
+    "fingerprint": "c362ee53225a45c44ea627649eba6f189174a4892d7f93401fe3fd44ef6efbde",
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "blocked",
+    "reason": "insufficient-evidence",
+    "attempts": 1,
+    "budgetLedger": {
+      "version": 2,
+      "caseId": "e6563cc8e87fcad485aad8afdb9d9ef69d8e76a04cc13690959cb14349e9cbb4",
+      "limitTokens": 16000,
+      "chargedTokens": 0,
+      "httpAttempts": 0,
+      "semanticRounds": 0
+    }
+  },
+  "adminsisitery/jev-resilience": {
+    "fingerprint": "e285e1127150caa7e1ed3361c8284730a2188d2bda8e48ee6828562a1dbeecc2",
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "blocked",
+    "reason": "insufficient-evidence",
+    "attempts": 1,
+    "budgetLedger": {
+      "version": 2,
+      "caseId": "640b778fe6a2b4e33d1b88fbfcabe97e58fa3dd0d50446cee11349d5a0d86783",
+      "limitTokens": 16000,
+      "chargedTokens": 0,
+      "httpAttempts": 0,
+      "semanticRounds": 0
+    }
+  },
+  "parthkulkarni2004/jev-resilience": {
+    "fingerprint": "eea5882a3a75aba6caef8e4d6eea4da6ba62a35db82e54a275d34405be5bab51",
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "blocked",
+    "reason": "insufficient-evidence",
+    "attempts": 1,
+    "budgetLedger": {
+      "version": 2,
+      "caseId": "deb9623aca5721e4701db693c1f9c81b1493cf5eb6761d07809e1776d3d284e8",
+      "limitTokens": 16000,
+      "chargedTokens": 0,
+      "httpAttempts": 0,
+      "semanticRounds": 0
+    }
+  },
+  "RickTorresJr/jev-detect-ai": {
+    "fingerprint": "9843eccdaed5da141a5ab0474fe262700042f28c89e792885ca38b38e442b173",
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "blocked",
+    "reason": "insufficient-evidence",
+    "attempts": 1,
+    "budgetLedger": {
+      "version": 2,
+      "caseId": "0f47da1c52764a4cb0146cdbf181c545c9edc0c3e39700c9a241e028b03fa64d",
+      "limitTokens": 16000,
+      "chargedTokens": 0,
+      "httpAttempts": 0,
+      "semanticRounds": 0
+    }
+  },
+  "CopperConsulting/Jev-MCP": {
+    "fingerprint": "27d114fd3d5587b9d485d3451a02bdd661bf8fe9a348c8dc8b270c4123f427d8",
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "blocked",
+    "reason": "insufficient-evidence",
+    "attempts": 1,
+    "budgetLedger": {
+      "version": 2,
+      "caseId": "fe10d980081b9f701f9bcaed5052801fd036bd2b5418f13fa2323be58ad4685e",
+      "limitTokens": 16000,
+      "chargedTokens": 0,
+      "httpAttempts": 0,
+      "semanticRounds": 0
+    }
+  },
+  "boredom1234/der-jev": {
+    "fingerprint": "036a69135bc8afe9b5f4fbbabc0eb879ecfa5f381aada2c5c18f30e23fdc0472",
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "blocked",
+    "reason": "insufficient-evidence",
+    "attempts": 1,
+    "budgetLedger": {
+      "version": 2,
+      "caseId": "4b1bdd30fb76a1037fa238e8e31b76aff500a0f9fb2e6d2f16c1257abb3ab190",
+      "limitTokens": 16000,
+      "chargedTokens": 0,
+      "httpAttempts": 0,
+      "semanticRounds": 0
+    }
+  },
+  "whiteducksoftware/flock": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "villagesql/vsql-ai": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "znq19/KiraAI_persona_progression_plugin": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "camilolealdev/superduperskills": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "JoshuaOliphant/compost": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "nsholov5-hue/colibri": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "VlasovArtem/flowy": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "Elektryk-Andrzej/SER-AI": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "shengwei-peng/composio": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "VictorCR2006/omniroute": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "koshian/ghwatch": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "hackers-reality/freefall": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "marianoberton/agent-evals": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "erseco/questionator": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "rehaanajani/neurolink": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "sleep2agi/Awesome-Decision-Models": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "dantetemplar/cpa-plugin-typesafe": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "ankur-arch/neurolink": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "prasanthj/parallax": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "nicolas-found42/loop-my-prompt": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "somuai/krittika-gate": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "Ankur2606/neurolink": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "sgktas/carpan-finance-engine": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "lu-zero/systemone": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "GNARC0TICS/typesafe-playground": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "BunsDev/workflow-evals-typesafe": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "benyamin-persia/advocaat": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "AhmedShaykh/TypeSafe-AI-SDK": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "shadi-elite/yournextstore": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "Moty/LocalSafeKidsEngine-Open": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "romgenie-following-repos/typesafe-ai-pg": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "ericlewis/typesafe-playground": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "tuanntq99/yournextstore": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "spenserhale/JuliusMoneyHacksgiving": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "Podblack78/yournextstore": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "alexisbaud/mailsort": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "kixiaomu/yournextstore": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "SeventhOdyssey71/nuntio-allowance": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "bazituhafliklar/yournextstore": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "Ariel-GonzAguer/gatanas-the-michi": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "vikas-dhavande/yournextstore": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "paulocamargomello/yournextstore": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "typesafe-docs/typesafeai": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "gajaguar/typesafe-cli": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "reisfe/typesafer": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
+  },
+  "suryakulshreshtha/Forkable-Stack-Dojo-Typescript": {
+    "checkedAt": "2026-12-19T05:02:08.613Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-20T00:00:00.000Z"
   }
 }
