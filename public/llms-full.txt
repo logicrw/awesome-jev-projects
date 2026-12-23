@@ -4,7 +4,7 @@ A community catalog for TypeSafe Jev and System-1 Agent architectures, including
 
 Website: https://logicrw.github.io/awesome-jev-projects/
 Repository: https://github.com/logicrw/awesome-jev-projects
-Catalog entries: 871
+Catalog entries: 872
 
 ## Install the Agent Skill
 
@@ -2775,7 +2775,7 @@ An optional TypeSafe decision client in the Rust coding terminal Rift for bounde
 - Jev decision: Sends state and typed questions to System One and parses answers for terminal workflows.
 - Purpose: Adds a separate decision interface alongside generative coding models.
 - Review scope: Rift’s overall performance benchmarks cannot be attributed to this Jev integration. This site reviewed client code but did not execute terminal workflows.
-- License: MIT
+- License: Custom license
 - Details: https://logicrw.github.io/awesome-jev-projects/en/projects/exyze/rift/
 - Source evidence: https://github.com/exYze/rift/blob/b446c3fb8ecf0b0e445b16436fd937262956d010/crates/rift-typesafe/src/lib.rs
 - Source evidence: https://github.com/exYze/rift/blob/b446c3fb8ecf0b0e445b16436fd937262956d010/README.md
@@ -12267,3 +12267,20 @@ Local decision engine implementing /v1/systemone with feedback and few-shot risk
 - Source evidence: https://github.com/slavabars/decision-cascade/blob/e65e160688ab18d1300dc6266cb2553305481fdd/api/sdk/client.py
 - Source evidence: https://github.com/slavabars/decision-cascade/blob/e65e160688ab18d1300dc6266cb2553305481fdd/api/server/service.py
 - Source evidence: https://github.com/slavabars/decision-cascade/blob/e65e160688ab18d1300dc6266cb2553305481fdd/deploy/systemd/decision-api%40.service
+
+## ippon
+
+Runs open decision models on Apple silicon Macs behind Jev's request format, with choice/noul questions and an HTTP API.
+
+- Repository: https://github.com/sqwishai/ippon
+- Category: SDK & Decision Frameworks
+- Jev decision: Runs open decision models on Apple silicon Macs behind Jev's request format, with choice/noul questions and an HTTP API.
+- Purpose: References are pinned to a fixed revision; inclusion is not independent runtime or performance verification.
+- Review scope: A model assessed the ecosystem role and Jev relationship from pinned materials; runtime, security and performance are not independently verified.
+- License: Apache-2.0
+- Entry type: Integration
+- Jev relationship: Jev implementation
+- Review basis: Implementation material
+- Details: https://logicrw.github.io/awesome-jev-projects/en/projects/sqwishai/ippon/
+- Source evidence: https://github.com/sqwishai/ippon/blob/6e82374e7b8b4517972dbb481d934522a3106d8d/examples/server_client.py
+- Source evidence: https://github.com/sqwishai/ippon/blob/6e82374e7b8b4517972dbb481d934522a3106d8d/src/ippon/serve.py

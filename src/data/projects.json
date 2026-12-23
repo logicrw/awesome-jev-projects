@@ -80446,5 +80446,184 @@
     "pushedAt": "2026-12-22T20:49:33Z",
     "lastSyncedAt": "2026-12-22T22:57:37.343Z",
     "archived": false
+  },
+  {
+    "id": "sqwishai:ippon",
+    "name": "ippon",
+    "author": "sqwishai",
+    "url": "https://github.com/sqwishai/ippon",
+    "repoId": 1470916105,
+    "category": "SDK & Decision Frameworks",
+    "catalogKind": "integration",
+    "jevRelation": "implemented",
+    "reviewBasis": "implementation-material",
+    "plainSummary": "在 Apple silicon Mac 上以 Jev 请求格式运行开放决策模型，提供 choice/noul 问题与 HTTP 接口。",
+    "plainSummaryEn": "Runs open decision models on Apple silicon Macs behind Jev's request format, with choice/noul questions and an HTTP API.",
+    "jevDecisionPoint": "在 Apple silicon Mac 上以 Jev 请求格式运行开放决策模型，提供 choice/noul 问题与 HTTP 接口。",
+    "jevDecisionPointEn": "Runs open decision models on Apple silicon Macs behind Jev's request format, with choice/noul questions and an HTTP API.",
+    "highlightBenefit": "材料已绑定固定版本；收录不代表独立运行或性能验证。",
+    "highlightBenefitEn": "References are pinned to a fixed revision; inclusion is not independent runtime or performance verification.",
+    "tags": [
+      "multilanguage-sdk",
+      "typed-decisions"
+    ],
+    "summarySource": "ai-material-review",
+    "stars": 160,
+    "forks": 11,
+    "openIssues": 0,
+    "license": {
+      "status": "identified",
+      "spdx": "Apache-2.0",
+      "name": "Apache License 2.0",
+      "url": "https://api.github.com/licenses/apache-2.0"
+    },
+    "licenseStatus": "declared",
+    "createdAt": "2026-11-24T22:18:56Z",
+    "lastCommitAt": "2026-12-23T00:17:43Z",
+    "headSha": "6e82374e7b8b4517972dbb481d934522a3106d8d",
+    "metadataFetchedAt": "2026-12-23T11:24:41.067Z",
+    "metadataStatus": "ok",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/239772812?v=4",
+    "verificationStatus": "material-reviewed",
+    "runtimeVerified": false,
+    "discoveredAt": "2026-12-23T11:24:41.067Z",
+    "claimStatus": "模型依据固定版本材料判断生态类型与 Jev 关联；未经本站独立运行、安全或性能验证。",
+    "claimStatusEn": "A model assessed the ecosystem role and Jev relationship from pinned materials; runtime, security and performance are not independently verified.",
+    "evidence": [
+      {
+        "url": "https://github.com/sqwishai/ippon/blob/6e82374e7b8b4517972dbb481d934522a3106d8d/examples/server_client.py",
+        "note": "固定版本的相关材料"
+      },
+      {
+        "url": "https://github.com/sqwishai/ippon/blob/6e82374e7b8b4517972dbb481d934522a3106d8d/src/ippon/serve.py",
+        "note": "固定版本的相关材料"
+      }
+    ],
+    "sourceVerification": {
+      "method": "ai-material-review-v2",
+      "sha": "6e82374e7b8b4517972dbb481d934522a3106d8d",
+      "files": [
+        {
+          "targetId": "R1",
+          "repoId": 1470916105,
+          "commit": "6e82374e7b8b4517972dbb481d934522a3106d8d",
+          "path": "examples/server_client.py",
+          "url": "https://github.com/sqwishai/ippon/blob/6e82374e7b8b4517972dbb481d934522a3106d8d/examples/server_client.py",
+          "hash": "f4f2bc42c939728dbb21896da1e9216d8502366075f5554aae096184ea1ce2ef",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 1695
+          },
+          "sourcePartial": false,
+          "originalBytes": 1695
+        },
+        {
+          "targetId": "R1",
+          "repoId": 1470916105,
+          "commit": "6e82374e7b8b4517972dbb481d934522a3106d8d",
+          "path": "src/ippon/serve.py",
+          "url": "https://github.com/sqwishai/ippon/blob/6e82374e7b8b4517972dbb481d934522a3106d8d/src/ippon/serve.py",
+          "hash": "096e0ee9897e34126aecdf01aaaa3f1fdf21c8cbe7e63ec4a31f3a6a4a3cde4b",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 16384
+          },
+          "sourcePartial": true,
+          "originalBytes": 84999,
+          "blobOid": "c9c95fec97050e15aa8cc6e214fb15be4f99c9aa",
+          "contentSha256": "a3d42048845808e3cfd44286199b6503269d92a25eab368b32e554805724508e"
+        }
+      ],
+      "materials": [
+        {
+          "targetId": "R1",
+          "repoId": 1470916105,
+          "commit": "6e82374e7b8b4517972dbb481d934522a3106d8d",
+          "path": "examples/server_client.py",
+          "form": "source",
+          "span": {
+            "startByte": 747,
+            "endByte": 1448
+          },
+          "spanSha256": "e1632d229aa2dde0c144dea0cfec833b5ab8e9d617eaaba563fe0df8a75bfbcc",
+          "partial": false,
+          "id": "M17a66310f0d42404",
+          "url": "https://github.com/sqwishai/ippon/blob/6e82374e7b8b4517972dbb481d934522a3106d8d/examples/server_client.py",
+          "sourceSha256": "f4f2bc42c939728dbb21896da1e9216d8502366075f5554aae096184ea1ce2ef",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 1695
+          },
+          "sourcePartial": false,
+          "originalBytes": 1695
+        },
+        {
+          "targetId": "R1",
+          "repoId": 1470916105,
+          "commit": "6e82374e7b8b4517972dbb481d934522a3106d8d",
+          "path": "src/ippon/serve.py",
+          "form": "source",
+          "span": {
+            "startByte": 8064,
+            "endByte": 8333
+          },
+          "spanSha256": "b86af22e6019bd33e20a3ae6173c5830c23befedc4fd1872dcfa4b8aa85fa833",
+          "partial": true,
+          "id": "M280b53820a2a25a3",
+          "url": "https://github.com/sqwishai/ippon/blob/6e82374e7b8b4517972dbb481d934522a3106d8d/src/ippon/serve.py",
+          "sourceSha256": "096e0ee9897e34126aecdf01aaaa3f1fdf21c8cbe7e63ec4a31f3a6a4a3cde4b",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 16384
+          },
+          "sourcePartial": true,
+          "originalBytes": 84999,
+          "blobOid": "c9c95fec97050e15aa8cc6e214fb15be4f99c9aa",
+          "contentSha256": "a3d42048845808e3cfd44286199b6503269d92a25eab368b32e554805724508e"
+        }
+      ],
+      "reviewRevision": "4f567912dc3385d04ff73d0f3205de3e82d8b3689334a141cb91810d9c04fa0b",
+      "model": {
+        "requested": "deepseek-flash",
+        "response": "deepseek-flash",
+        "systemFingerprint": "73542ed2c8053d571c85d712aa4ac397"
+      },
+      "decision": "admit",
+      "catalogKind": "integration",
+      "jevRelation": "implemented",
+      "reviewBasis": "implementation-material",
+      "claims": [
+        {
+          "type": "purpose",
+          "text": "Runs open decision models on Apple silicon Macs behind Jev's request format.",
+          "support": [
+            "M17a66310f0d42404"
+          ]
+        },
+        {
+          "type": "mechanism",
+          "text": "Sends a JSON request body with state and typed questions (choice, noul) to a Jev-compatible endpoint and parses the JSON answer.",
+          "support": [
+            "M17a66310f0d42404"
+          ]
+        },
+        {
+          "type": "mechanism",
+          "text": "Exposes an HTTP API with Bearer-key authorization and structured error responses.",
+          "support": [
+            "M280b53820a2a25a3"
+          ]
+        }
+      ],
+      "conflicts": []
+    },
+    "ingestion": {
+      "repository": "logicrw/awesome-jev-projects",
+      "issueNumber": 142,
+      "issueBodySha256": "06794c99ddac0de3a8f7ea03d71f47d0f1916170a4d3c6dabdd237dd8f8beab5",
+      "issueTitleSha256": "489d7c132a9833eb0d7001fe1a52853e63bee22e9390b294b73b27511aeae58d",
+      "reviewRevision": "4f567912dc3385d04ff73d0f3205de3e82d8b3689334a141cb91810d9c04fa0b",
+      "issueUrl": "https://github.com/logicrw/awesome-jev-projects/issues/142"
+    }
   }
 ]
