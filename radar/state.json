@@ -13,27 +13,27 @@
     "repositories:\"typesafe.ai\" \"jev\" in:readme fork:false": 1,
     "repositories:\"from typesafe import jev\" in:readme fork:false": 1,
     "repositories:\"@typesafe/jev\" in:readme fork:false": 1,
-    "code:\"api.typesafe.ai\" in:file": 1,
-    "code:\"typesafe.ai\" in:file": 3,
-    "code:\"from typesafe import\" in:file": 5,
-    "code:\"@typesafe/jev\" in:file": 5,
-    "commits:\"typesafe.ai\"": 3,
-    "commits:\"Jev\" \"AI\"": 3,
-    "issues:\"typesafe.ai\" is:pr in:title,body": 5,
-    "issues:\"Jev\" \"TypeSafe\" is:pr in:title,body": 1,
-    "repositories:topic:jev fork:true": 3,
-    "repositories:typesafe jev fork:true": 5,
-    "repositories:typesafe-ai fork:true": 8,
-    "repositories:jev-mcp fork:true": 1,
-    "repositories:jev decision fork:true": 5,
-    "repositories:\"TypeSafe AI\" in:readme fork:true": 3,
-    "repositories:\"Jev API\" in:readme fork:true": 1,
-    "repositories:topic:typesafe-ai fork:true": 5,
-    "repositories:topic:typesafe ai fork:true": 3,
-    "repositories:\"api.typesafe.ai\" in:readme fork:true": 9,
-    "repositories:\"typesafe.ai\" \"jev\" in:readme fork:true": 1,
+    "code:\"api.typesafe.ai\" in:file": 3,
+    "code:\"typesafe.ai\" in:file": 5,
+    "code:\"from typesafe import\" in:file": 7,
+    "code:\"@typesafe/jev\" in:file": 1,
+    "commits:\"typesafe.ai\"": 5,
+    "commits:\"Jev\" \"AI\"": 5,
+    "issues:\"typesafe.ai\" is:pr in:title,body": 7,
+    "issues:\"Jev\" \"TypeSafe\" is:pr in:title,body": 3,
+    "repositories:topic:jev fork:true": 5,
+    "repositories:typesafe jev fork:true": 7,
+    "repositories:typesafe-ai fork:true": 10,
+    "repositories:jev-mcp fork:true": 3,
+    "repositories:jev decision fork:true": 7,
+    "repositories:\"TypeSafe AI\" in:readme fork:true": 5,
+    "repositories:\"Jev API\" in:readme fork:true": 3,
+    "repositories:topic:typesafe-ai fork:true": 7,
+    "repositories:topic:typesafe ai fork:true": 1,
+    "repositories:\"api.typesafe.ai\" in:readme fork:true": 1,
+    "repositories:\"typesafe.ai\" \"jev\" in:readme fork:true": 3,
     "repositories:\"from typesafe import jev\" in:readme fork:true": 1,
-    "repositories:\"@typesafe/jev\" in:readme fork:true": 3
+    "repositories:\"@typesafe/jev\" in:readme fork:true": 5
   },
   "tamaratran/fast-jev-compaction": {
     "checkedAt": "2026-09-18T06:52:26.940Z"
@@ -76804,6 +76804,369 @@
   },
   "wkin-t/sub2api": {
     "checkedAt": "2026-12-28T05:58:26.272Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "wilsonccccc/jev-perspective-video-safety-gate-mcp": {
+    "fingerprint": "2ada52287ac6597b53574d8bbb37c3048f9e0b12a7d717bbc3c0389f3ea6f41d",
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "blocked",
+    "reason": "insufficient-evidence",
+    "attempts": 1,
+    "budgetLedger": {
+      "version": 2,
+      "caseId": "88dfd8406d83f5d6b8d403c3c00be089bde443f333d5d4afdb77c8488f228dae",
+      "limitTokens": 16000,
+      "chargedTokens": 0,
+      "httpAttempts": 0,
+      "semanticRounds": 0
+    }
+  },
+  "solquin/jev-browser": {
+    "fingerprint": "b1de7f48a8d28da5585195d3ee5707fa6b80d74b9142b561ad324fe243431b8c",
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "blocked",
+    "reason": "insufficient-evidence",
+    "attempts": 1,
+    "budgetLedger": {
+      "version": 2,
+      "caseId": "01ea4a198bade29326379c06607736f1151d55e1d4394a455c86bfff1b8e27cb",
+      "limitTokens": 16000,
+      "chargedTokens": 0,
+      "httpAttempts": 0,
+      "semanticRounds": 0
+    }
+  },
+  "c10vis-poem/NvAEx-JevEmbed": {
+    "fingerprint": "27ca5ba34a0b697e5e6286cf2ad0cace673a71d5e51c82242b7c3a81cbb44a6a",
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "blocked",
+    "reason": "insufficient-evidence",
+    "attempts": 1,
+    "budgetLedger": {
+      "version": 2,
+      "caseId": "bd081e4b7d4aeb911885afb98c05770aa10256b1a282b375710c1c330110846c",
+      "limitTokens": 16000,
+      "chargedTokens": 0,
+      "httpAttempts": 0,
+      "semanticRounds": 0
+    }
+  },
+  "Saberve/Jev-Interaction": {
+    "fingerprint": "2118ca1fe1f377564f499f4702681016b8aa5f681b41301b013854635c4fa8be",
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "blocked",
+    "reason": "insufficient-evidence",
+    "attempts": 1,
+    "budgetLedger": {
+      "version": 2,
+      "caseId": "4912ddc22466ef868890b485526fdf14318ffb3f943bbf21cd47a991503d15f3",
+      "limitTokens": 16000,
+      "chargedTokens": 0,
+      "httpAttempts": 0,
+      "semanticRounds": 0
+    }
+  },
+  "thetombrider/badger-jev-guard": {
+    "fingerprint": "3810420327686552bb75afab11d389f493a0bb3208b99caee88ed2988989df35",
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "blocked",
+    "reason": "insufficient-evidence",
+    "attempts": 1,
+    "budgetLedger": {
+      "version": 2,
+      "caseId": "c5b479fda3d8e3c22482b8837f5dca4f1e9ba751217a041279905c929558b929",
+      "limitTokens": 16000,
+      "chargedTokens": 0,
+      "httpAttempts": 0,
+      "semanticRounds": 0
+    }
+  },
+  "anusornc/jev-decision-engine": {
+    "fingerprint": "08c9c4f06772e49b9860508d10db64136348476306d391b9e7b190ea3be501c9",
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "blocked",
+    "reason": "insufficient-evidence",
+    "attempts": 1,
+    "budgetLedger": {
+      "version": 2,
+      "caseId": "7ec36f2e91b1cfff1135a625336f3d64968b42660da140640b10b1d2766c40ae",
+      "limitTokens": 16000,
+      "chargedTokens": 0,
+      "httpAttempts": 0,
+      "semanticRounds": 0
+    }
+  },
+  "fstandhartinger/awesome-jev": {
+    "fingerprint": "0693196ad50e6f933c07d73e23e00cf2e81e2bb1010b70543ef4341e73c2e88d",
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "blocked",
+    "reason": "insufficient-evidence",
+    "attempts": 1,
+    "budgetLedger": {
+      "version": 2,
+      "caseId": "d7c8a235d5fe4829941af0997972a0825f0182dab2cc779941484b4718299a6a",
+      "limitTokens": 16000,
+      "chargedTokens": 0,
+      "httpAttempts": 0,
+      "semanticRounds": 0
+    }
+  },
+  "delt96/jev-advisor": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "G0-0000/awesome-jev": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "adeyholar/awesome-jev-projects": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "soderlind/copilot-vs-jev": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "G0-0000/rerank-to-jev": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "mnemon-dev/mnemon": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "MilkThink-Lab/Awesome-Routing-LLMs": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "HaFred/awesome-generative-recsys": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "louisphamdev/llm-switcher": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "oortmem/oort": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "l3ony2k/lok-computer": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "Silentely/Repo-Sentinel": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "Thegenius08/aliseo-meteo": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "welylau/apigee-model-routing-demo": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "ZephyrDeng/resume": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "trueberryless/awesome-awesome": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "yhjes2019/awesome-dsh-plugin": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "Meekjosh/OmniRoute": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "JosXa/hyprhand": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "zhw721017/awesome-llm-apps": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "manivannancsmca/agentic-commerce-lab": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "elric/model-tools": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "AsHeish/BYOK": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "Jamesjiwei19981027/sub2api-runway": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "AIimagined/Yellowpages": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "aurimasniekis/go-x": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "LWL1999/sub2api": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "yfdcbigb/aianytime-awesome-mcp-servers": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "tengbot/Awesome-MCP-Servers-aianytime": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "hidsp/awesome-mcp-servers-aianytime": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "nathfavour/Awesome-MCP-Servers-aianytime": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "ViceScale/Awesome-MCP-Servers-3": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "dhopkalo/aianytime-awesome-mcp-servers": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "lisaluoyf/aianytime-mcp-directory": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "Ashirwad427/GRAILS-v2": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "DoodleXu/sub2api": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "CXGSRJKL/DispatchX": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "Sujith-103/Openbrowser": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "tkumata/yomitore": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "zhangdszq/sub2api": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "megaDenryu/GlobalAI": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "lem85930/github-trending": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
+    "status": "deferred",
+    "reason": "daily-quota-exhausted",
+    "nextAttemptAt": "2026-12-29T00:00:00.000Z"
+  },
+  "solokill756/nutrition-coach-server": {
+    "checkedAt": "2026-12-28T16:23:42.337Z",
     "status": "deferred",
     "reason": "daily-quota-exhausted",
     "nextAttemptAt": "2026-12-29T00:00:00.000Z"
