@@ -4,7 +4,7 @@ A community catalog for TypeSafe Jev and System-1 Agent architectures, including
 
 Website: https://logicrw.github.io/awesome-jev-projects/
 Repository: https://github.com/logicrw/awesome-jev-projects
-Catalog entries: 872
+Catalog entries: 873
 
 ## Install the Agent Skill
 
@@ -1749,7 +1749,7 @@ An optional Jev judgment module in Taskuary for checking user-defined conditions
 - Jev decision: Turns conditions into yes/no probability questions and returns local-threshold verdicts plus probabilities.
 - Purpose: Adds structured checks to task outcomes without making Jev the controller of the whole messaging system.
 - Review scope: Reviewed the fixed-version README and call path.
-- License: MIT
+- License: AGPL-3.0
 - Details: https://logicrw.github.io/awesome-jev-projects/en/projects/ldbumble/taskuary/
 - Source evidence: https://github.com/ldbumble/taskuary/blob/4ad29d7b292a7899767338cfcc83b2dde8f43330/README.md
 - Source evidence: https://github.com/ldbumble/taskuary/blob/4ad29d7b292a7899767338cfcc83b2dde8f43330/README.zh-CN.md
@@ -12284,3 +12284,23 @@ Runs open decision models on Apple silicon Macs behind Jev's request format, wit
 - Details: https://logicrw.github.io/awesome-jev-projects/en/projects/sqwishai/ippon/
 - Source evidence: https://github.com/sqwishai/ippon/blob/6e82374e7b8b4517972dbb481d934522a3106d8d/examples/server_client.py
 - Source evidence: https://github.com/sqwishai/ippon/blob/6e82374e7b8b4517972dbb481d934522a3106d8d/src/ippon/serve.py
+
+## jdd
+
+JDD is a Jev/Noul-powered doc-testing tool that asserts Markdown meaning via pytest and runs jdd\_\*.py tests.
+
+- Repository: https://github.com/anteloc/jdd
+- Category: CLI & Pipelines
+- Jev decision: JDD is a Jev/Noul-powered doc-testing tool that asserts Markdown meaning via pytest and runs jdd\_\*.py tests.
+- Purpose: References are pinned to a fixed revision; inclusion is not independent runtime or performance verification.
+- Review scope: A model assessed the ecosystem role and Jev relationship from pinned materials; runtime, security and performance are not independently verified.
+- License: AGPL-3.0
+- Entry type: Developer tool
+- Jev relationship: Jev implementation
+- Review basis: Implementation and descriptive material
+- Details: https://logicrw.github.io/awesome-jev-projects/en/projects/anteloc/jdd/
+- Source evidence: https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/src/jdd/assertions.py
+- Source evidence: https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/README.md
+- Source evidence: https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/src/jdd/__init__.py
+- Source evidence: https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/src/jdd/cli.py
+- Source evidence: https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/src/jdd/parts.py

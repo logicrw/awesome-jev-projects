@@ -80631,5 +80631,318 @@
     "pushedAt": "2026-12-29T13:03:53Z",
     "lastSyncedAt": "2026-12-29T14:52:15.529Z",
     "archived": false
+  },
+  {
+    "id": "anteloc:jdd",
+    "name": "jdd",
+    "author": "anteloc",
+    "url": "https://github.com/anteloc/jdd",
+    "repoId": 1507612923,
+    "category": "CLI & Pipelines",
+    "catalogKind": "developer-tool",
+    "jevRelation": "implemented",
+    "reviewBasis": "mixed",
+    "plainSummary": "JDD 是基于 Jev/Noul 的文档测试工具，用 pytest 断言 Markdown 文档语义并运行 jdd_*.py 测试。",
+    "plainSummaryEn": "JDD is a Jev/Noul-powered doc-testing tool that asserts Markdown meaning via pytest and runs jdd_*.py tests.",
+    "jevDecisionPoint": "JDD 是基于 Jev/Noul 的文档测试工具，用 pytest 断言 Markdown 文档语义并运行 jdd_*.py 测试。",
+    "jevDecisionPointEn": "JDD is a Jev/Noul-powered doc-testing tool that asserts Markdown meaning via pytest and runs jdd_*.py tests.",
+    "highlightBenefit": "材料已绑定固定版本；收录不代表独立运行或性能验证。",
+    "highlightBenefitEn": "References are pinned to a fixed revision; inclusion is not independent runtime or performance verification.",
+    "tags": [
+      "cli-git-gates",
+      "typed-decisions"
+    ],
+    "summarySource": "ai-material-review",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "license": {
+      "status": "identified",
+      "spdx": "AGPL-3.0",
+      "name": "GNU Affero General Public License v3.0",
+      "url": "https://api.github.com/licenses/agpl-3.0"
+    },
+    "licenseStatus": "declared",
+    "createdAt": "2026-12-22T19:04:40Z",
+    "lastCommitAt": "2026-12-30T20:34:53Z",
+    "headSha": "27f30bb423e61c49e3157955c88438326604c81d",
+    "metadataFetchedAt": "2026-12-30T23:09:52.724Z",
+    "metadataStatus": "ok",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/6914284?v=4",
+    "verificationStatus": "material-reviewed",
+    "runtimeVerified": false,
+    "discoveredAt": "2026-12-30T23:09:52.724Z",
+    "claimStatus": "模型依据固定版本材料判断生态类型与 Jev 关联；未经本站独立运行、安全或性能验证。",
+    "claimStatusEn": "A model assessed the ecosystem role and Jev relationship from pinned materials; runtime, security and performance are not independently verified.",
+    "evidence": [
+      {
+        "url": "https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/src/jdd/assertions.py",
+        "note": "固定版本的相关材料"
+      },
+      {
+        "url": "https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/README.md",
+        "note": "固定版本的相关材料"
+      },
+      {
+        "url": "https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/src/jdd/__init__.py",
+        "note": "固定版本的相关材料"
+      },
+      {
+        "url": "https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/src/jdd/cli.py",
+        "note": "固定版本的相关材料"
+      },
+      {
+        "url": "https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/src/jdd/parts.py",
+        "note": "固定版本的相关材料"
+      }
+    ],
+    "sourceVerification": {
+      "method": "ai-material-review-v2",
+      "sha": "27f30bb423e61c49e3157955c88438326604c81d",
+      "files": [
+        {
+          "targetId": "R1",
+          "repoId": 1507612923,
+          "commit": "27f30bb423e61c49e3157955c88438326604c81d",
+          "path": "src/jdd/assertions.py",
+          "url": "https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/src/jdd/assertions.py",
+          "hash": "d73bc822ea26a6b66699d8d32b4e4ed0e2809c08094bd120861b0167e1f9a6a9",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 1849
+          },
+          "sourcePartial": false,
+          "originalBytes": 1849
+        },
+        {
+          "targetId": "R1",
+          "repoId": 1507612923,
+          "commit": "27f30bb423e61c49e3157955c88438326604c81d",
+          "path": "README.md",
+          "url": "https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/README.md",
+          "hash": "e14f6e9024824c818306825f7137da0980be40493a9cee769167b1a303795028",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 6352
+          },
+          "sourcePartial": false,
+          "originalBytes": 6352
+        },
+        {
+          "targetId": "R1",
+          "repoId": 1507612923,
+          "commit": "27f30bb423e61c49e3157955c88438326604c81d",
+          "path": "src/jdd/__init__.py",
+          "url": "https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/src/jdd/__init__.py",
+          "hash": "df0bcda69c8bec0ed93abaaa9ff5868bc35434841d748662c53e9528405a3ee6",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 250
+          },
+          "sourcePartial": false,
+          "originalBytes": 250
+        },
+        {
+          "targetId": "R1",
+          "repoId": 1507612923,
+          "commit": "27f30bb423e61c49e3157955c88438326604c81d",
+          "path": "src/jdd/cli.py",
+          "url": "https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/src/jdd/cli.py",
+          "hash": "7da958f8f788900f459845dd28223946cfd993d6c5e62a8e87060ec045b87421",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 402
+          },
+          "sourcePartial": false,
+          "originalBytes": 402
+        },
+        {
+          "targetId": "R1",
+          "repoId": 1507612923,
+          "commit": "27f30bb423e61c49e3157955c88438326604c81d",
+          "path": "src/jdd/parts.py",
+          "url": "https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/src/jdd/parts.py",
+          "hash": "98e213cde7be92340d34eb09a2f5de92644d50a601ae1418f7fdeb07d2b9f3b7",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 3797
+          },
+          "sourcePartial": false,
+          "originalBytes": 3797
+        }
+      ],
+      "materials": [
+        {
+          "targetId": "R1",
+          "repoId": 1507612923,
+          "commit": "27f30bb423e61c49e3157955c88438326604c81d",
+          "path": "src/jdd/assertions.py",
+          "form": "source",
+          "span": {
+            "startByte": 86,
+            "endByte": 427
+          },
+          "spanSha256": "615bcd81bc728ae1c2dca138acc7c7c8f6d066873d04c57e0f7d2572d0de53ee",
+          "partial": false,
+          "id": "M808258d55ab3c367",
+          "url": "https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/src/jdd/assertions.py",
+          "sourceSha256": "d73bc822ea26a6b66699d8d32b4e4ed0e2809c08094bd120861b0167e1f9a6a9",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 1849
+          },
+          "sourcePartial": false,
+          "originalBytes": 1849
+        },
+        {
+          "targetId": "R1",
+          "repoId": 1507612923,
+          "commit": "27f30bb423e61c49e3157955c88438326604c81d",
+          "path": "README.md",
+          "form": "code-block",
+          "span": {
+            "startByte": 3180,
+            "endByte": 3436
+          },
+          "spanSha256": "a63a88edd3de412ed4c00a537029ed25127d9955c3e5fb2e94ec78155919cad5",
+          "partial": true,
+          "id": "Mc4f088a06653fc8b",
+          "url": "https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/README.md",
+          "sourceSha256": "e14f6e9024824c818306825f7137da0980be40493a9cee769167b1a303795028",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 6352
+          },
+          "sourcePartial": false,
+          "originalBytes": 6352
+        },
+        {
+          "targetId": "R1",
+          "repoId": 1507612923,
+          "commit": "27f30bb423e61c49e3157955c88438326604c81d",
+          "path": "src/jdd/__init__.py",
+          "form": "source",
+          "span": {
+            "startByte": 0,
+            "endByte": 123
+          },
+          "spanSha256": "5cfdd3b411f092c54ac4bf34d2caeea2e7d3eb4abfabefd25d057c93552ed166",
+          "partial": false,
+          "id": "Md6e9ab0265eea596",
+          "url": "https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/src/jdd/__init__.py",
+          "sourceSha256": "df0bcda69c8bec0ed93abaaa9ff5868bc35434841d748662c53e9528405a3ee6",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 250
+          },
+          "sourcePartial": false,
+          "originalBytes": 250
+        },
+        {
+          "targetId": "R1",
+          "repoId": 1507612923,
+          "commit": "27f30bb423e61c49e3157955c88438326604c81d",
+          "path": "src/jdd/cli.py",
+          "form": "source",
+          "span": {
+            "startByte": 31,
+            "endByte": 352
+          },
+          "spanSha256": "a0d6ca5d1a30103aa4938230bff40b214795e614f893e3bef10a80fb7ea6c748",
+          "partial": false,
+          "id": "Maf6c1acb35a21b5e",
+          "url": "https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/src/jdd/cli.py",
+          "sourceSha256": "7da958f8f788900f459845dd28223946cfd993d6c5e62a8e87060ec045b87421",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 402
+          },
+          "sourcePartial": false,
+          "originalBytes": 402
+        },
+        {
+          "targetId": "R1",
+          "repoId": 1507612923,
+          "commit": "27f30bb423e61c49e3157955c88438326604c81d",
+          "path": "src/jdd/parts.py",
+          "form": "source",
+          "span": {
+            "startByte": 286,
+            "endByte": 392
+          },
+          "spanSha256": "15d86cd10f6c4257af78cfc6f6a90b8810287248d52491476045a8864dfec909",
+          "partial": false,
+          "id": "Mdd8edc154110fe2b",
+          "url": "https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/src/jdd/parts.py",
+          "sourceSha256": "98e213cde7be92340d34eb09a2f5de92644d50a601ae1418f7fdeb07d2b9f3b7",
+          "sourceSpan": {
+            "startByte": 0,
+            "endByte": 3797
+          },
+          "sourcePartial": false,
+          "originalBytes": 3797
+        }
+      ],
+      "reviewRevision": "4f567912dc3385d04ff73d0f3205de3e82d8b3689334a141cb91810d9c04fa0b",
+      "model": {
+        "requested": "deepseek-flash",
+        "response": "deepseek-flash",
+        "systemFingerprint": "73542ed2c8053d571c85d712aa4ac397"
+      },
+      "decision": "admit",
+      "catalogKind": "developer-tool",
+      "jevRelation": "implemented",
+      "reviewBasis": "mixed",
+      "claims": [
+        {
+          "type": "purpose",
+          "text": "JDD provides TDD-style testing for Markdown documentation, letting agents assert that a document means what it should and fix it on the fly.",
+          "support": [
+            "M808258d55ab3c367",
+            "Mc4f088a06653fc8b"
+          ]
+        },
+        {
+          "type": "mechanism",
+          "text": "assert_meaning(doc, *questions: Noul, threshold=0.7) asserts that Jev answers yes to every Noul question about the document text, with a configurable yes-probability threshold.",
+          "support": [
+            "M808258d55ab3c367",
+            "Md6e9ab0265eea596"
+          ]
+        },
+        {
+          "type": "mechanism",
+          "text": "A CLI entry point runs jdd_*.py doc tests through pytest in a separate process, forwarding arguments.",
+          "support": [
+            "Maf6c1acb35a21b5e"
+          ]
+        },
+        {
+          "type": "mechanism",
+          "text": "Structural helpers (lines, section, span) and MissingPartError support asserting that expected document parts exist.",
+          "support": [
+            "Md6e9ab0265eea596",
+            "Mdd8edc154110fe2b"
+          ]
+        },
+        {
+          "type": "contribution",
+          "text": "Packages Jev/Noul semantic assertions into a pytest-compatible documentation testing workflow with a usage example.",
+          "support": [
+            "Mc4f088a06653fc8b",
+            "Maf6c1acb35a21b5e"
+          ]
+        }
+      ],
+      "conflicts": []
+    },
+    "ingestion": {
+      "repository": "logicrw/awesome-jev-projects",
+      "issueNumber": 143,
+      "issueBodySha256": "9d4ea870d170ef1646b99b1b6bd1739891562d87188e66907cd2dbc6942d2ff8",
+      "issueTitleSha256": "fa0e32cdaca0d7c24f34336693cc8059ec2429dd0e02dc35ce95f4bc0a853bf6",
+      "reviewRevision": "4f567912dc3385d04ff73d0f3205de3e82d8b3689334a141cb91810d9c04fa0b",
+      "issueUrl": "https://github.com/logicrw/awesome-jev-projects/issues/143"
+    }
   }
 ]
