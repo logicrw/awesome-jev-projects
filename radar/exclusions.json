@@ -92,5 +92,181 @@
     "reason": "已由维护者从目录移除：仓库已于 GitHub 归档（Archived）停止维护，避免自动扫描重新收录。",
     "source": "https://github.com/nekowasabi/jev-routing",
     "reviewedAt": "2026-10-09T08:29:56.736Z"
+  },
+  {
+    "repo": "haseeb-heaven/jev-system-one",
+    "repoId": 1373826239,
+    "status": "quarantine",
+    "reason": "死链隔离：2027-01-02 实时核查该仓库返回 HTTP 404（已删除或转为私有），暂移出公开目录并隔离，防止自动雷达重复拉回。",
+    "source": "https://github.com/haseeb-heaven/jev-system-one",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "sumitrevolt/leadgenrationaivoiceagent",
+    "repoId": 1126890467,
+    "status": "quarantine",
+    "reason": "死链隔离：2027-01-02 实时核查该仓库返回 HTTP 404（已删除或转为私有），暂移出公开目录并隔离，防止自动雷达重复拉回。",
+    "source": "https://github.com/sumitrevolt/leadgenrationaivoiceagent",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "choxos/jev-reviewer",
+    "repoId": 1376012183,
+    "status": "quarantine",
+    "reason": "死链隔离：2027-01-02 实时核查该仓库返回 HTTP 404（已删除或转为私有），暂移出公开目录并隔离，防止自动雷达重复拉回。",
+    "source": "https://github.com/choxos/jev-reviewer",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "Patrick-SCH03/jev-issue-radar",
+    "repoId": 1378404944,
+    "status": "quarantine",
+    "reason": "死链隔离：2027-01-02 实时核查该仓库返回 HTTP 404（已删除或转为私有），暂移出公开目录并隔离，防止自动雷达重复拉回。",
+    "source": "https://github.com/Patrick-SCH03/jev-issue-radar",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "Bodila51/grok-bot-jev",
+    "repoId": 1377426282,
+    "status": "quarantine",
+    "reason": "安全隔离（防 Repo-Jacking）：2027-01-02 实时核查该仓库及其 GitHub Owner 账号均返回 404（注销或封禁），移出公开推荐列表以避免用户名被抢注后借目录投毒。",
+    "source": "https://github.com/Bodila51/grok-bot-jev",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "Reindeer-AI/pi-jev-guard",
+    "repoId": 1377124282,
+    "status": "quarantine",
+    "reason": "死链隔离：2027-01-02 实时核查该仓库返回 HTTP 404（已删除或转为私有），暂移出公开目录并隔离，防止自动雷达重复拉回。",
+    "source": "https://github.com/Reindeer-AI/pi-jev-guard",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "choxos/jevchess",
+    "repoId": 1377449280,
+    "status": "quarantine",
+    "reason": "死链隔离：2027-01-02 实时核查该仓库返回 HTTP 404（已删除或转为私有），暂移出公开目录并隔离，防止自动雷达重复拉回。",
+    "source": "https://github.com/choxos/jevchess",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "kenhuangus/jev-usecases",
+    "repoId": 1375738049,
+    "status": "quarantine",
+    "reason": "死链隔离：2027-01-02 实时核查该仓库返回 HTTP 404（已删除或转为私有），暂移出公开目录并隔离，防止自动雷达重复拉回。",
+    "source": "https://github.com/kenhuangus/jev-usecases",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "WanLanglin/jev-skills",
+    "repoId": 1379781062,
+    "status": "quarantine",
+    "reason": "死链隔离：2027-01-02 实时核查该仓库返回 HTTP 404（已删除或转为私有），暂移出公开目录并隔离，防止自动雷达重复拉回。",
+    "source": "https://github.com/WanLanglin/jev-skills",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "Bodila51/muse-jev-playbook",
+    "repoId": 1381650053,
+    "status": "quarantine",
+    "reason": "安全隔离（防 Repo-Jacking）：2027-01-02 实时核查该仓库及其 GitHub Owner 账号均返回 404（注销或封禁），移出公开推荐列表以避免用户名被抢注后借目录投毒。",
+    "source": "https://github.com/Bodila51/muse-jev-playbook",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "jiawei686/jev-screen-mcp",
+    "repoId": 1379586536,
+    "status": "quarantine",
+    "reason": "死链隔离：2027-01-02 实时核查该仓库返回 HTTP 404（已删除或转为私有），暂移出公开目录并隔离，防止自动雷达重复拉回。",
+    "source": "https://github.com/jiawei686/jev-screen-mcp",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "jiawei686/jev-review-mcp",
+    "repoId": 1379586465,
+    "status": "quarantine",
+    "reason": "死链隔离：2027-01-02 实时核查该仓库返回 HTTP 404（已删除或转为私有），暂移出公开目录并隔离，防止自动雷达重复拉回。",
+    "source": "https://github.com/jiawei686/jev-review-mcp",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "JYeswak/jev_playground",
+    "repoId": 1376051795,
+    "status": "quarantine",
+    "reason": "死链隔离：2027-01-02 实时核查该仓库返回 HTTP 404（已删除或转为私有），暂移出公开目录并隔离，防止自动雷达重复拉回。",
+    "source": "https://github.com/JYeswak/jev_playground",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "Alex314618-create/JevRev",
+    "repoId": 1378958030,
+    "status": "quarantine",
+    "reason": "安全隔离（防 Repo-Jacking）：2027-01-02 实时核查该仓库及其 GitHub Owner 账号均返回 404（注销或封禁），移出公开推荐列表以避免用户名被抢注后借目录投毒。",
+    "source": "https://github.com/Alex314618-create/JevRev",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "zzz1YAO/DataJev",
+    "repoId": 1379104153,
+    "status": "quarantine",
+    "reason": "死链隔离：2027-01-02 实时核查该仓库返回 HTTP 404（已删除或转为私有），暂移出公开目录并隔离，防止自动雷达重复拉回。",
+    "source": "https://github.com/zzz1YAO/DataJev",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "dingw530/playwright-jev",
+    "repoId": 1378511199,
+    "status": "quarantine",
+    "reason": "安全隔离（防 Repo-Jacking）：2027-01-02 实时核查该仓库及其 GitHub Owner 账号均返回 404（注销或封禁），移出公开推荐列表以避免用户名被抢注后借目录投毒。",
+    "source": "https://github.com/dingw530/playwright-jev",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "flazouh/ego-jev",
+    "repoId": 1382480336,
+    "status": "quarantine",
+    "reason": "死链隔离：2027-01-02 实时核查该仓库返回 HTTP 404（已删除或转为私有），暂移出公开目录并隔离，防止自动雷达重复拉回。",
+    "source": "https://github.com/flazouh/ego-jev",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "Flam1ngFir3ball/jev-claude-router",
+    "repoId": 1382459879,
+    "status": "quarantine",
+    "reason": "死链隔离：2027-01-02 实时核查该仓库返回 HTTP 404（已删除或转为私有），暂移出公开目录并隔离，防止自动雷达重复拉回。",
+    "source": "https://github.com/Flam1ngFir3ball/jev-claude-router",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "Rajmeet/jev-phone",
+    "repoId": 1382914583,
+    "status": "quarantine",
+    "reason": "死链隔离：2027-01-02 实时核查该仓库返回 HTTP 404（已删除或转为私有），暂移出公开目录并隔离，防止自动雷达重复拉回。",
+    "source": "https://github.com/Rajmeet/jev-phone",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "satiricalguru/Hinge-Jev",
+    "repoId": 1381656069,
+    "status": "quarantine",
+    "reason": "安全隔离（防 Repo-Jacking）：2027-01-02 实时核查该仓库及其 GitHub Owner 账号均返回 404（注销或封禁），移出公开推荐列表以避免用户名被抢注后借目录投毒。",
+    "source": "https://github.com/satiricalguru/Hinge-Jev",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "Charlie-Wang-03/jev-testbench",
+    "repoId": 1381169944,
+    "status": "quarantine",
+    "reason": "死链隔离：2027-01-02 实时核查该仓库返回 HTTP 404（已删除或转为私有），暂移出公开目录并隔离，防止自动雷达重复拉回。",
+    "source": "https://github.com/Charlie-Wang-03/jev-testbench",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
+  },
+  {
+    "repo": "bojansandhaus/jev-home-assistant-sentinel",
+    "repoId": 1377448413,
+    "status": "quarantine",
+    "reason": "死链隔离：2027-01-02 实时核查该仓库返回 HTTP 404（已删除或转为私有），暂移出公开目录并隔离，防止自动雷达重复拉回。",
+    "source": "https://github.com/bojansandhaus/jev-home-assistant-sentinel",
+    "reviewedAt": "2027-01-02T08:59:41.042Z"
   }
 ]

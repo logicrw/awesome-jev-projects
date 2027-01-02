@@ -4011,107 +4011,6 @@
     }
   },
   {
-    "id": "haseeb-heaven:jev-system-one",
-    "name": "jev-system-one",
-    "author": "haseeb-heaven",
-    "url": "https://github.com/haseeb-heaven/jev-system-one",
-    "category": "Voice & Conversation",
-    "plainSummary": "终端问答界面由 OpenAI 写回答，Jev 决定回答方式、检查草稿并判断是否重写。",
-    "jevDecisionPoint": "判断回答模式、深度、不确定性和草稿质量，再把结果交给 LangGraph 流程。",
-    "highlightBenefit": "可同时查看最终回答与结构化决策报告。",
-    "tags": [
-      "voice-conversation",
-      "evaluation-benchmarks",
-      "typed-decisions"
-    ],
-    "summarySource": "human-reviewed",
-    "claimStatus": "已核对固定版本 README 与集成源码。",
-    "stars": 5,
-    "forks": 2,
-    "openIssues": 0,
-    "license": {
-      "status": "identified",
-      "spdx": "MIT",
-      "name": "MIT License",
-      "url": "https://api.github.com/licenses/mit"
-    },
-    "createdAt": "2026-09-17T02:09:04Z",
-    "lastCommitAt": "2026-09-17T02:45:20Z",
-    "headSha": "66bbfb66556e6daa0f091a04b4e33c3a314eec28",
-    "metadataFetchedAt": "2026-11-10T14:41:59.340Z",
-    "metadataStatus": "unavailable",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/11544739?v=4",
-    "verificationStatus": "source-reviewed",
-    "runtimeVerified": false,
-    "discoveredAt": "2026-09-18T06:52:26.940Z",
-    "evidence": [
-      {
-        "url": "https://github.com/haseeb-heaven/jev-system-one/blob/66bbfb66556e6daa0f091a04b4e33c3a314eec28/src/jev_system_one/jev.py#L164",
-        "note": "固定版本的实现与说明 / Pinned source and documentation"
-      },
-      {
-        "url": "https://github.com/haseeb-heaven/jev-system-one/blob/66bbfb66556e6daa0f091a04b4e33c3a314eec28/README.md",
-        "note": "固定版本的实现与说明 / Pinned source and documentation"
-      }
-    ],
-    "readmeSha": "711e5ae943f12e58c0cb9dfb5504a72f75aa0606",
-    "sourceHash": "0bb3e1a27f6c0933968069832e0ac81237ce0a197938ebd56e5ffbb3fa1aef63",
-    "updatedAt": "2026-09-30T12:37:45Z",
-    "pushedAt": "2026-09-17T02:45:22Z",
-    "lastSyncedAt": "2026-11-10T14:41:59.340Z",
-    "archived": false,
-    "plainSummaryEn": "A terminal Q&A app where OpenAI writes answers and Jev sets response policy and reviews drafts.",
-    "jevDecisionPointEn": "Judges response mode, depth, uncertainty and draft quality inside a LangGraph workflow.",
-    "highlightBenefitEn": "Displays the answer alongside a structured decision report.",
-    "claimStatusEn": "README and integration source reviewed at a fixed commit; not independently run or benchmarked by this site.",
-    "plainSummaryJa": "OpenAI が回答を書き、Jev が方針決定と草稿確認を行う端末の質問応答アプリ。",
-    "claimStatusKo": "고정 버전 README와 구현을 확인했습니다. 이 사이트에서 독립적인 실행·성능 검증은 하지 않았습니다.",
-    "licenseStatus": "declared",
-    "pinned": false,
-    "sourceUrl": "https://github.com/haseeb-heaven/jev-system-one/blob/66bbfb66556e6daa0f091a04b4e33c3a314eec28/src/jev_system_one/jev.py#L164",
-    "evidenceLines": [
-      164,
-      176
-    ],
-    "highlightBenefitKo": "답변과 구조화된 판단 보고서를 함께 볼 수 있다.",
-    "claimStatusJa": "固定版の README と実装を確認済み。このサイトでは独立した実行・性能検証をしていません。",
-    "enrichment": {
-      "mode": "source-reviewed",
-      "reviewedAt": "2026-09-19T06:53:39.508919+00:00"
-    },
-    "jevDecisionPointJa": "LangGraph 内で回答形式、詳しさ、不確実性、草稿品質を判断する。",
-    "jevDecisionPointKo": "LangGraph 흐름에서 답변 형식, 깊이, 불확실성과 초안 품질을 판단한다.",
-    "plainSummaryKo": "OpenAI가 답을 작성하고 Jev가 응답 방침과 초안을 검토하는 터미널 질의응답 앱이다.",
-    "highlightBenefitJa": "回答と構造化された判断レポートを並べて確認できる。",
-    "repoId": 1373826239,
-    "sourceReviewedAt": "2026-09-19T06:53:39.508919+00:00",
-    "sourcePath": "src/jev_system_one/jev.py",
-    "sourceVerification": {
-      "method": "source-review",
-      "sha": "66bbfb66556e6daa0f091a04b4e33c3a314eec28",
-      "reviewedAt": "2026-09-19T06:53:39.508919+00:00",
-      "files": [
-        {
-          "path": "src/jev_system_one/jev.py",
-          "url": "https://github.com/haseeb-heaven/jev-system-one/blob/66bbfb66556e6daa0f091a04b4e33c3a314eec28/src/jev_system_one/jev.py#L164",
-          "hash": "0bb3e1a27f6c0933968069832e0ac81237ce0a197938ebd56e5ffbb3fa1aef63",
-          "hashType": "sha256",
-          "lines": [
-            164,
-            176
-          ]
-        },
-        {
-          "path": "README.md",
-          "url": "https://github.com/haseeb-heaven/jev-system-one/blob/66bbfb66556e6daa0f091a04b4e33c3a314eec28/README.md",
-          "hash": "55639fb0d62b5b7ba82c0f7e1728063bb6271f00963f51f48f0eb469d0ed6314",
-          "hashType": "sha256"
-        }
-      ]
-    },
-    "metadataError": "GitHub 404: Not Found"
-  },
-  {
     "id": "leftspace89:jevbird",
     "name": "JevBird",
     "author": "leftspace89",
@@ -19985,125 +19884,6 @@
     "sourceReviewedAt": "2026-09-19T06:53:39.508919+00:00"
   },
   {
-    "id": "sumitrevolt:leadgenrationaivoiceagent",
-    "pinned": false,
-    "name": "leadgenrationaivoiceagent",
-    "author": "sumitrevolt",
-    "url": "https://github.com/sumitrevolt/leadgenrationaivoiceagent",
-    "category": "Domain & Vertical Tools",
-    "plainSummary": "营销与语音平台中的 TypeSafe 实验模块，用 Jev 为预设 Agent 角色选择专长标签。",
-    "plainSummaryEn": "An experimental TypeSafe module in a marketing and voice platform chooses specialization labels for agent roles.",
-    "jevDecisionPoint": "把角色资料与有限专长候选交给 Choice，代码再映射为能力标签。",
-    "jevDecisionPointEn": "Sends role data and bounded specialization candidates to Choice, then maps labels to capabilities.",
-    "highlightBenefit": "提供一个业务角色分类接入示例。",
-    "highlightBenefitEn": "Provides an example of role classification in a business application.",
-    "claimStatus": "源码只核实角色专长分类，未核实逐轮语音意图或 300ms 性能；API 失败有本地默认值，不能当真实模型置信度。 已核对固定版本 README 与集成源码。",
-    "claimStatusEn": "The verified integration classifies role specializations. Per-turn voice-intent routing and 300 ms performance were not established. API-failure defaults are not model confidence. README and integration source reviewed at a fixed commit; not independently run or benchmarked by this site.",
-    "tags": [
-      "domain-workflows",
-      "classification-ranking"
-    ],
-    "evidenceNote": "源码只核实角色专长分类，未核实逐轮语音意图或 300ms 性能；API 失败有本地默认值，不能当真实模型置信度。 已核对固定版本 README 与集成源码。",
-    "metricLabel": "Source reviewed",
-    "metricContext": "已核对源码，未独立复测",
-    "repo": "sumitrevolt/leadgenrationaivoiceagent",
-    "repoId": 1126890467,
-    "stars": 1,
-    "forks": 0,
-    "openIssues": 29,
-    "license": "MIT",
-    "createdAt": "2026-01-02T19:06:41Z",
-    "updatedAt": "2026-09-23T03:24:30Z",
-    "pushedAt": "2026-09-24T03:53:25Z",
-    "lastCommitAt": "2026-09-23T03:24:23Z",
-    "lastSyncedAt": "2026-09-24T04:15:14.536Z",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/88972252?v=4",
-    "language": "Python",
-    "topics": [],
-    "archived": false,
-    "headSha": "06f33607866ff67bf4638080499c6c656e68d1d9",
-    "sourceUrl": "https://github.com/sumitrevolt/leadgenrationaivoiceagent/blob/0ed2da0ea032eb077a196798d1ed5e6aa8602a2b/app/platform/agent_talent_pool.py#L59",
-    "sourcePath": "app/platform/agent_talent_pool.py",
-    "evidenceLines": [
-      59,
-      71
-    ],
-    "verificationStatus": "source-reviewed",
-    "runtimeVerified": false,
-    "metadataStatus": "unavailable",
-    "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-09-24T04:15:14.536Z",
-    "evidence": [
-      {
-        "url": "https://github.com/sumitrevolt/leadgenrationaivoiceagent/blob/0ed2da0ea032eb077a196798d1ed5e6aa8602a2b/app/platform/agent_talent_pool.py#L59",
-        "note": "固定版本的实现与说明 / Pinned source and documentation"
-      },
-      {
-        "url": "https://github.com/sumitrevolt/leadgenrationaivoiceagent/blob/0ed2da0ea032eb077a196798d1ed5e6aa8602a2b/README.md",
-        "note": "固定版本的实现与说明 / Pinned source and documentation"
-      },
-      {
-        "url": "https://github.com/sumitrevolt/leadgenrationaivoiceagent/blob/0ed2da0ea032eb077a196798d1ed5e6aa8602a2b/ops/README.md",
-        "note": "固定版本的实现与说明 / Pinned source and documentation"
-      },
-      {
-        "url": "https://github.com/sumitrevolt/leadgenrationaivoiceagent/blob/0ed2da0ea032eb077a196798d1ed5e6aa8602a2b/app/platform/typesafe_integration.py",
-        "note": "固定版本的实现与说明 / Pinned source and documentation"
-      }
-    ],
-    "sourceVerification": {
-      "method": "source-review",
-      "sha": "0ed2da0ea032eb077a196798d1ed5e6aa8602a2b",
-      "reviewedAt": "2026-09-19T06:53:39.508919+00:00",
-      "files": [
-        {
-          "path": "app/platform/agent_talent_pool.py",
-          "url": "https://github.com/sumitrevolt/leadgenrationaivoiceagent/blob/0ed2da0ea032eb077a196798d1ed5e6aa8602a2b/app/platform/agent_talent_pool.py#L59",
-          "hash": "bb28c444ad4a7f4e08a3ed1e167caa3b90da888f5a5bc28a3b369776d9e441fc",
-          "hashType": "sha256",
-          "lines": [
-            59,
-            71
-          ]
-        },
-        {
-          "path": "README.md",
-          "url": "https://github.com/sumitrevolt/leadgenrationaivoiceagent/blob/0ed2da0ea032eb077a196798d1ed5e6aa8602a2b/README.md",
-          "hash": "f03e6c9c975585ef1d6e7fdd09a079965730c9334eeac1356a584a5d12419983",
-          "hashType": "sha256"
-        },
-        {
-          "path": "ops/README.md",
-          "url": "https://github.com/sumitrevolt/leadgenrationaivoiceagent/blob/0ed2da0ea032eb077a196798d1ed5e6aa8602a2b/ops/README.md",
-          "hash": "2e1d0d1c69fc6c3838d417b7678221b13eca68327ea581aa04aac95d29694926",
-          "hashType": "sha256"
-        },
-        {
-          "path": "app/platform/typesafe_integration.py",
-          "url": "https://github.com/sumitrevolt/leadgenrationaivoiceagent/blob/0ed2da0ea032eb077a196798d1ed5e6aa8602a2b/app/platform/typesafe_integration.py",
-          "hash": "9b05599f8c0324eed5483208b0b5932611ac9335ebcd1a6c4988172aa09758da",
-          "hashType": "sha256"
-        }
-      ]
-    },
-    "plainSummaryJa": "マーケティング・音声基盤内の TypeSafe 実験モジュールが、Agent 役割の専門ラベルを選ぶ。",
-    "claimStatusKo": "고정 버전 README와 구현을 확인했습니다. 이 사이트에서 독립적인 실행·성능 검증은 하지 않았습니다.",
-    "licenseStatus": "declared",
-    "highlightBenefitKo": "업무 앱에서 역할 분류를 연결하는 예제를 제공한다.",
-    "claimStatusJa": "固定版の README と実装を確認済み。このサイトでは独立した実行・性能検証をしていません。",
-    "enrichment": {
-      "mode": "source-reviewed",
-      "reviewedAt": "2026-09-19T06:53:39.508919+00:00"
-    },
-    "jevDecisionPointJa": "役割情報と限定候補を Choice に送り、コードが能力ラベルへ対応付ける。",
-    "jevDecisionPointKo": "역할 정보와 한정된 후보를 Choice에 보내고 코드가 능력 라벨로 매핑한다.",
-    "sourceHash": "bb28c444ad4a7f4e08a3ed1e167caa3b90da888f5a5bc28a3b369776d9e441fc",
-    "plainSummaryKo": "마케팅·음성 플랫폼의 TypeSafe 실험 모듈이 Agent 역할의 전문 분야 라벨을 고른다.",
-    "highlightBenefitJa": "業務アプリでの役割分類の接続例を示す。",
-    "sourceReviewedAt": "2026-09-19T06:53:39.508919+00:00",
-    "metadataError": "GitHub 404: Not Found"
-  },
-  {
     "id": "agentiloop:agent",
     "pinned": false,
     "name": "Agent",
@@ -25712,121 +25492,6 @@
     "sourceReviewedAt": "2026-09-19T06:53:39.508919+00:00"
   },
   {
-    "id": "choxos:jev-reviewer",
-    "pinned": false,
-    "name": "jev-reviewer",
-    "author": "choxos",
-    "url": "https://github.com/choxos/jev-reviewer",
-    "category": "Domain & Vertical Tools",
-    "plainSummary": "为系统综述从论文与补充材料中挑出原文证据，供研究者逐条核对并导出提取表。",
-    "plainSummaryEn": "A systematic-review tool that selects verbatim evidence from papers and supplements for human checking and export.",
-    "jevDecisionPoint": "Jev 选择能回答问题的候选行号，代码复制原文并保留文件和页码等位置。",
-    "jevDecisionPointEn": "Jev selects candidate line IDs; code copies the original text with file and location references.",
-    "highlightBenefit": "把引用、来源位置和人工确认状态对应起来，方便回查。",
-    "highlightBenefitEn": "Connects quotes, source locations and human verification status.",
-    "claimStatus": "文件保存在浏览器，但参与判断的文本会经请求送往 Jev；原文引用不保证相关性或医学结论正确。",
-    "claimStatusEn": "Files are stored in the browser, but text used for judgment is sent to Jev. Verbatim quotes do not guarantee relevance or medical correctness.",
-    "tags": [
-      "domain-workflows",
-      "search-retrieval"
-    ],
-    "evidenceNote": "server.js 固定于 b00d05f，直连 Jev System One 端点或官方 SDK 提供结构化裁决。",
-    "repo": "choxos/jev-reviewer",
-    "repoId": 1376012183,
-    "stars": 47,
-    "forks": 9,
-    "openIssues": 1,
-    "license": {
-      "status": "identified",
-      "spdx": "MIT",
-      "name": "MIT License",
-      "url": "https://api.github.com/licenses/mit"
-    },
-    "createdAt": "2026-09-18T14:47:00Z",
-    "updatedAt": "2026-10-12T07:38:36Z",
-    "pushedAt": "2026-09-19T20:45:13Z",
-    "lastCommitAt": "2026-09-19T20:44:55Z",
-    "lastSyncedAt": "2026-10-13T13:59:13.028Z",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/6255852?v=4",
-    "language": "JavaScript",
-    "topics": [
-      "clinical-trials",
-      "cochrane",
-      "data-extraction",
-      "endnote",
-      "evidence-based-medicine",
-      "evidence-synthesis",
-      "jev",
-      "literature-review",
-      "local-first",
-      "meta-analysis",
-      "open-science",
-      "pdf",
-      "prisma",
-      "research-tools",
-      "risk-of-bias",
-      "rob2",
-      "systematic-review",
-      "typesafe",
-      "voice",
-      "zotero"
-    ],
-    "archived": false,
-    "headSha": "da15868cdca5e64555e6643243a52ea71f60cf3b",
-    "sourceUrl": "https://github.com/choxos/jev-reviewer/blob/b00d05fc888973b0147383dd7315318280d01635/server.js",
-    "sourcePath": "server.js",
-    "evidenceLines": [],
-    "verificationStatus": "source-verified",
-    "runtimeVerified": false,
-    "metadataStatus": "unavailable",
-    "summarySource": "human-reviewed",
-    "metadataFetchedAt": "2026-10-13T13:59:13.028Z",
-    "evidence": [
-      {
-        "url": "https://github.com/choxos/jev-reviewer/blob/b00d05fc888973b0147383dd7315318280d01635/README.md",
-        "note": "README.md"
-      },
-      {
-        "url": "https://github.com/choxos/jev-reviewer/blob/b00d05fc888973b0147383dd7315318280d01635/server.js",
-        "note": "server.js"
-      }
-    ],
-    "sourceVerification": {
-      "method": "source-review",
-      "sha": "b00d05fc888973b0147383dd7315318280d01635",
-      "reviewedAt": "2026-09-19T06:53:39.508919+00:00",
-      "files": [
-        {
-          "path": "README.md",
-          "url": "https://github.com/choxos/jev-reviewer/blob/b00d05fc888973b0147383dd7315318280d01635/README.md",
-          "hash": "9c8f1faa1183951d076524adee795384bc8da6c8feebeef5b589276082ca6deb",
-          "hashType": "sha256"
-        },
-        {
-          "path": "server.js",
-          "url": "https://github.com/choxos/jev-reviewer/blob/b00d05fc888973b0147383dd7315318280d01635/server.js",
-          "hash": "49bbd339243b5d3fe59d83c6ff0a63fabddfae0303b19ca003a111149116759b",
-          "hashType": "sha256"
-        }
-      ]
-    },
-    "plainSummaryJa": "論文と補足資料から原文の証拠を選び、人が確認して抽出表へ出力するレビュー支援ツール。",
-    "claimStatusKo": "고정 버전 문서와 소스를 확인했습니다. 실행·성능·안전성은 이 사이트에서 독립적으로 검증하지 않았습니다.",
-    "licenseStatus": "declared",
-    "highlightBenefitKo": "인용·출처 위치·사람의 확인 상태를 연결한다.",
-    "claimStatusJa": "固定バージョンの文書とソースを確認。実行・性能・安全性は当サイトで独立検証していません。",
-    "enrichment": {
-      "mode": "source-reviewed",
-      "reviewedAt": "2026-09-19T06:53:39.508919+00:00"
-    },
-    "jevDecisionPointJa": "Jev が候補行 ID を選び、コードが原文とファイル・位置をコピーする。",
-    "jevDecisionPointKo": "Jev가 후보 행 ID를 선택하고 코드가 원문과 파일·위치를 복사한다.",
-    "plainSummaryKo": "논문·보충 자료에서 원문 증거를 골라 사람이 확인하고 추출 표로 내보내는 리뷰 도구.",
-    "highlightBenefitJa": "引用・出典位置・人による確認状況を対応付ける。",
-    "sourceReviewedAt": "2026-09-19T06:53:39.508919+00:00",
-    "metadataError": "GitHub 404: Not Found"
-  },
-  {
     "id": "eugeneboondock:jevsql",
     "pinned": false,
     "name": "jevsql",
@@ -28374,7 +28039,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1373540055
   },
   {
     "id": "jamesward:zio-typesafe-ai",
@@ -28475,7 +28141,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1373977882
   },
   {
     "id": "genierobot:typesafe-ai-rails",
@@ -28577,7 +28244,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1373610171
   },
   {
     "id": "akashpriyadarshii:jev-superpowers",
@@ -28697,7 +28365,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1375874218
   },
   {
     "id": "hev:reranker",
@@ -28826,7 +28495,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1374417140
   },
   {
     "id": "bunsdev:typesafe-ai-playground",
@@ -28927,7 +28597,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1373324760
   },
   {
     "id": "zhengxuyu:litjev",
@@ -29028,7 +28699,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1374794531
   },
   {
     "id": "mrnugget:jev-shell-history",
@@ -29127,7 +28799,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1375573671
   },
   {
     "id": "luantak:is-malicious",
@@ -29232,7 +28905,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1375781597
   },
   {
     "id": "gargpratyush:jev-router",
@@ -29389,7 +29063,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1373617155
   },
   {
     "id": "aaronshaf:opencode-jev-orchestrator",
@@ -29490,7 +29165,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1375947655
   },
   {
     "id": "leonaaardob:fast-dev-compaction",
@@ -29597,7 +29273,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1375204513
   },
   {
     "id": "compozy:yoshi",
@@ -29706,7 +29383,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1375186168
   },
   {
     "id": "iamvatsalpatel:tiershift",
@@ -29818,7 +29496,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1375049444
   },
   {
     "id": "abdelstark:heist-one",
@@ -29929,7 +29608,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1374089307
   },
   {
     "id": "sorrycc:typesafe-snake",
@@ -30028,7 +29708,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1374222226
   },
   {
     "id": "harshil1712:slidepilot",
@@ -30137,7 +29818,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1375658586
   },
   {
     "id": "trungdq88:youtube-sponsor-detection",
@@ -30236,7 +29918,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1375177733
   },
   {
     "id": "jaredpalmer:kev",
@@ -30337,7 +30020,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1375069862
   },
   {
     "id": "tianyucodings:nanojev",
@@ -30453,7 +30137,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1374702542
   },
   {
     "id": "featherless-ai:simple-jev",
@@ -30568,7 +30253,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1375675343
   },
   {
     "id": "firassx914:janus",
@@ -30678,7 +30364,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1374424204
   },
   {
     "id": "vinilana:jev-eval-agent",
@@ -30777,7 +30464,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1373968205
   },
   {
     "id": "zhuyansen:jev-search-rerank-eval",
@@ -30970,7 +30658,8 @@
       "mode": "source-reviewed",
       "reviewedAt": "2026-09-19T13:00:00.000000+00:00"
     },
-    "pinned": false
+    "pinned": false,
+    "repoId": 1375623988
   },
   {
     "id": "pnthn-ai:polar_llama",
@@ -35140,84 +34829,6 @@
     "licenseStatus": "declared"
   },
   {
-    "id": "patrick-sch03:jev-issue-radar",
-    "name": "jev-issue-radar",
-    "author": "Patrick-SCH03",
-    "url": "https://github.com/Patrick-SCH03/jev-issue-radar",
-    "repoId": 1378404944,
-    "category": "Domain & Vertical Tools",
-    "plainSummary": "Jev Issue Radar 是一个只读的 GitHub 重复问题分类看板，它检索候选问题并用 Jev 的 Choice 将每对问题判为重复、相关、不同或信息不足，同时并排展示双方原始报告中的选中段落供维护者审查。",
-    "jevDecisionPoint": "对每对原始问题与候选问题判定重复、相关、不同或信息不足，并选择原因类别与双方原文证据行ID。",
-    "jevDecisionPointEn": "The app never closes issues, posts comments, or changes labels. Retrieval is currently lexical and bounded to a recent-item scan; this limitation is explicit in the UI and README.",
-    "highlightBenefit": "把语义判断接到已有的命令行工作流。",
-    "highlightBenefitEn": "Adds structured choices or scores to the workflow; performance and cost benefits have not been independently verified.",
-    "tags": [
-      "domain-workflows",
-      "search-retrieval",
-      "classification-ranking"
-    ],
-    "summarySource": "readme-extractive",
-    "claimStatus": "优先保留投稿者与仓库原文，缺失语言自动补充；自动检查仅确认 Jev 集成证据，未经本站运行或性能复测。",
-    "claimStatusEn": "Author and repository text is preserved where clear; missing languages are enriched automatically. Checks establish source-level Jev integration, not runtime, safety, or performance validation.",
-    "plainSummaryEn": "Jev Issue Radar is a read-only dashboard for GitHub duplicate-issue triage. It retrieves likely candidates, asks Jev whether each pair is duplicate, related, distinct, or insufficiently documented, and shows selected passages from both original reports for a maintainer to review.",
-    "stars": 1,
-    "forks": 0,
-    "openIssues": 0,
-    "license": {
-      "status": "identified",
-      "spdx": "MIT",
-      "name": "MIT License",
-      "url": "https://api.github.com/licenses/mit"
-    },
-    "createdAt": "2026-09-20T14:10:07Z",
-    "lastCommitAt": "2026-09-20T15:06:30Z",
-    "headSha": "42737a29815e8df4375268ec3cfc9dc61aae1f6d",
-    "metadataFetchedAt": "2026-11-05T14:33:24.528Z",
-    "metadataStatus": "unavailable",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/191001608?v=4",
-    "verificationStatus": "integration-detected",
-    "runtimeVerified": false,
-    "discoveredAt": "2026-09-20T14:16:44.234Z",
-    "evidence": [
-      {
-        "url": "https://github.com/Patrick-SCH03/jev-issue-radar/blob/6ea5391aa229ce77466774d2ee6af1abb631bb7a/README.md",
-        "note": "固定版本的 Jev 集成与说明来源"
-      },
-      {
-        "url": "https://github.com/Patrick-SCH03/jev-issue-radar/blob/6ea5391aa229ce77466774d2ee6af1abb631bb7a/lib/jev.mjs",
-        "note": "固定版本的 Jev 集成与说明来源"
-      }
-    ],
-    "sourceVerification": {
-      "method": "bounded-source-heuristic",
-      "sha": "6ea5391aa229ce77466774d2ee6af1abb631bb7a",
-      "files": [
-        {
-          "path": "README.md",
-          "url": "https://github.com/Patrick-SCH03/jev-issue-radar/blob/6ea5391aa229ce77466774d2ee6af1abb631bb7a/README.md",
-          "hash": "82f82f1d34b187c136470d2af35e2e1958a1cf7b26cb37d01e4291b1e3b3ca82"
-        },
-        {
-          "path": "lib/jev.mjs",
-          "url": "https://github.com/Patrick-SCH03/jev-issue-radar/blob/6ea5391aa229ce77466774d2ee6af1abb631bb7a/lib/jev.mjs",
-          "hash": "587d993479c4d4423c56fcc7fe3adf7766adf8f45c7db65bb0b5f5c7e195d452"
-        }
-      ]
-    },
-    "ingestion": {
-      "repository": "logicrw/awesome-jev-projects",
-      "issueNumber": 38,
-      "issueBodySha256": "b4b88fae92d1b379246edcbcfbaaba2c806dd2b849fb59e11f4359b8b729e08f",
-      "issueUrl": "https://github.com/logicrw/awesome-jev-projects/issues/38"
-    },
-    "updatedAt": "2026-09-20T15:08:14Z",
-    "pushedAt": "2026-09-20T15:08:14Z",
-    "lastSyncedAt": "2026-11-05T14:33:24.528Z",
-    "archived": false,
-    "licenseStatus": "declared",
-    "metadataError": "GitHub 404: Not Found"
-  },
-  {
     "id": "spoonnotfound:soupbase",
     "name": "soupbase",
     "author": "spoonnotfound",
@@ -35641,7 +35252,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "1. Evaluates the configured dataset and measures uncertainty.\n2. Selects ambiguous rows plus a random audit sample for you to label.\n3. Uses your accumulated labels and optional rationales to run GEPA.\n4. Shows the score, certainty change, and proposed definition diff.\n5. Lets you accept, reject, rewind, or resume later.",
+    "plainSummaryEn": "Experimental CLI for building calibrated AI Functions from human feedback using Jev and GEPA.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -35777,85 +35388,6 @@
     "lastSyncedAt": "2026-12-30T23:31:55.789Z",
     "archived": false,
     "licenseStatus": "declared"
-  },
-  {
-    "id": "bodila51:grok-bot-jev",
-    "name": "grok-bot-jev",
-    "repoId": 1377426282,
-    "author": "Bodila51",
-    "url": "https://github.com/Bodila51/grok-bot-jev",
-    "category": "Routing & Cost Optimization",
-    "plainSummary": "该项目为 Grok Bot 提供一个 Python 路由器，它在执行高成本操作前调用 Jev 对请求分类并返回明确的路由动作，同时附带可供 Grok Bot 技能使用的模板和示例。",
-    "jevDecisionPoint": "Jev 在执行昂贵的研究、浏览器、重试或子代理工作之前，决定执行 reuse_cache、stop_retry、research_capped 等路由动作。",
-    "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
-    "highlightBenefit": "把语义判断接到已有的命令行工作流。",
-    "highlightBenefitEn": "Adds structured choices or scores to the workflow; performance and cost benefits have not been independently verified.",
-    "tags": [
-      "llm-routing-cost",
-      "typed-decisions"
-    ],
-    "summarySource": "readme-extractive",
-    "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
-    "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Connect TypeSafe Jev to Grok Bot as a cheap decision layer - usage gates, skill template, examples",
-    "enrichment": {
-      "issueTextTrusted": true,
-      "ai": {
-        "attempted": true,
-        "status": "completed",
-        "requestedFields": [
-          "plainSummary"
-        ]
-      },
-      "plainSummary": {
-        "source": "muse-spark"
-      },
-      "plainSummaryEn": {
-        "source": "repo-description"
-      }
-    },
-    "stars": 133,
-    "forks": 21,
-    "openIssues": 3,
-    "license": {
-      "status": "identified",
-      "spdx": "MIT",
-      "name": "MIT License",
-      "url": "https://api.github.com/licenses/mit"
-    },
-    "createdAt": "2026-09-19T17:15:48Z",
-    "lastCommitAt": "2026-09-28T17:32:34Z",
-    "headSha": "d01527914012ccd75d3d16e0dcfc26e6e1fc56ff",
-    "metadataFetchedAt": "2026-11-17T15:49:37.543Z",
-    "metadataStatus": "unavailable",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/191466064?v=4",
-    "verificationStatus": "integration-detected",
-    "runtimeVerified": false,
-    "discoveredAt": "2026-09-20T20:34:21.350Z",
-    "evidence": [
-      {
-        "url": "https://github.com/Bodila51/grok-bot-jev/blob/1583e09928c138aeac0aa89818c67ea41f08e807/src/jev_client.py",
-        "note": "自动发现的 Jev 集成证据"
-      }
-    ],
-    "sourceVerification": {
-      "method": "bounded-source-heuristic",
-      "sha": "1583e09928c138aeac0aa89818c67ea41f08e807",
-      "files": [
-        {
-          "path": "src/jev_client.py",
-          "url": "https://github.com/Bodila51/grok-bot-jev/blob/1583e09928c138aeac0aa89818c67ea41f08e807/src/jev_client.py",
-          "hash": "0534be10d2954246debb6606313083246b5acf995048e742dca8a498db52eda8"
-        }
-      ]
-    },
-    "sourceHash": "0534be10d2954246debb6606313083246b5acf995048e742dca8a498db52eda8",
-    "updatedAt": "2026-11-07T23:38:57Z",
-    "pushedAt": "2026-09-28T17:32:37Z",
-    "lastSyncedAt": "2026-11-17T15:49:37.543Z",
-    "archived": false,
-    "licenseStatus": "declared",
-    "metadataError": "GitHub 404: Not Found"
   },
   {
     "id": "devin-axis:jev-dsh-decision",
@@ -36097,7 +35629,7 @@
     "author": "Zaious",
     "url": "https://github.com/Zaious/jev-capability-atlas",
     "category": "SDK & Decision Frameworks",
-    "plainSummary": "**機制上**：它很快、很便宜，只能做「選一個選項/打個分/回答是非」這種窄判斷，不會寫文字解釋自己在想什麼。因為答案空間是你自己先定義好的，它**結構上不可能吐出選項清單以外的東西**——這跟自由生成文字的模型偶爾格式跑掉、甚至生出一個你沒列的分類，是不同等級的保證，不是機率低，是型別上不可能（但這只保證答案落在清單裡，不保證選到的那個是對的，細節見下面「不是瞎猜」那節）。",
+    "plainSummary": "機制上：它很快、很便宜，只能做「選一個選項/打個分/回答是非」這種窄判斷，不會寫文字解釋自己在想什麼。因為答案空間是你自己先定義好的，它結構上不可能吐出選項清單以外的東西——這跟自由生成文字的模型偶爾格式跑掉、甚至生出一個你沒列的分類，是不同等級的保證，不是機率低，是型別上不可能（但這只保證答案落在清單裡，不保證選到的那個是對的，細節見下面「不是瞎猜」那節）。",
     "jevDecisionPoint": "Jev 在各测试套件中执行窄判断，如引用支持度、反讽识别、历史问答等选项选择与是非打分决策。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把选择和打分接进现有程序；暂无可核验的性能对照。",
@@ -36410,7 +35942,7 @@
     "author": "lykycy123",
     "url": "https://github.com/lykycy123/RoboJEV",
     "category": "High-Frequency & Simulation",
-    "plainSummary": "**在 MuJoCo 中，通过两阶段 JEV 控制 Franka Panda 完成三种操作任务。**",
+    "plainSummary": "在 MuJoCo 中，通过两阶段 JEV 控制 Franka Panda 完成三种操作任务。",
     "jevDecisionPoint": "Jev 根据实测仿真状态先选择任务意图，再为末端执行器选择 X/Y/Z 方向和夹爪开合指令。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "在连续交互中观察决策效果；频率依实际运行而定。",
@@ -36422,7 +35954,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "RoboJEV is a small, inspectable robotics laboratory. JEV receives **structured simulator state, not images**, selects an immediate intent, then selects X/Y/Z directions and a gripper command. A Cartesian controller executes the action using real MuJoCo contacts. Each task has independent physical success checks; model answers cannot declare success.",
+    "plainSummaryEn": "RoboJEV is a small, inspectable robotics laboratory. JEV receives structured simulator state, not images, selects an immediate intent, then selects X/Y/Z directions and a gripper command. A Cartesian controller executes the action using real MuJoCo contacts. Each task has independent physical success checks; model answers cannot declare success.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -36654,7 +36186,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "`probabilities` is keyed by your schema's values, not Jev's internal labels, so a score of `1`–`5` reads as `\"1\"`–`\"5\"` and not `\"0\"`–`\"4\"`. Noul questions carry no confidence of their own, so `confidence` is `None` for booleans and numbers.",
+    "plainSummaryEn": "Converts a JSON Schema into typed Jev SystemOne questions and decodes the response back into schema-conforming JSON.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -36732,7 +36264,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Jev is a decision model: it answers a typed question with a calibrated probability rather than\nprose. This action asks it one yes/no question per thing worth being sure about — answered in\nparallel in a single call — and approves only when every one of them clears your threshold:",
+    "plainSummaryEn": "Jev is a decision model: it answers a typed question with a calibrated probability rather than prose. This action asks it one yes/no question per thing worth being sure about — answered in parallel in a single call — and approves only when every one of them clears your threshold:",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -37233,7 +36765,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "优先保留投稿者与仓库原文，缺失语言自动补充；自动检查仅确认 Jev 集成证据，未经本站运行或性能复测。",
     "claimStatusEn": "Author and repository text is preserved where clear; missing languages are enriched automatically. Checks establish source-level Jev integration, not runtime, safety, or performance validation.",
-    "plainSummaryEn": "The string baselines are best-match Jaro-Winkler and best-match TF-IDF cosine; the table shows\nthe better of the two. Exact matching after normalization scores 0.26, 0.41, 0.00, 0.00 and\n0.22.",
+    "plainSummaryEn": "Record linkage tool for Python, CLI, Stata, and R: write match rules in plain English, block candidate pairs locally, and score matches with Jev Noul probabilities.",
     "stars": 9,
     "forks": 1,
     "openIssues": 0,
@@ -37790,83 +37322,6 @@
     "licenseStatus": "unconfirmed"
   },
   {
-    "id": "reindeer-ai:pi-jev-guard",
-    "name": "pi-jev-guard",
-    "repoId": 1377124282,
-    "author": "Reindeer-AI",
-    "url": "https://github.com/Reindeer-AI/pi-jev-guard",
-    "category": "Security & Guardrails",
-    "plainSummary": "该 Pi 扩展在写入前使用 TypeSafe Jev 检查提议的代码修改是否违反 Markdown 规则，并返回违规规则原文与行号范围。",
-    "jevDecisionPoint": "Jev 判断提议的代码修改是否引入或加重了对每条 Markdown 规则块的违反。",
-    "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
-    "highlightBenefit": "把下一步调查集中到更相关的证据上。",
-    "highlightBenefitEn": "Adds structured choices or scores to the workflow; performance and cost benefits have not been independently verified.",
-    "tags": [
-      "security-guardrails",
-      "typed-decisions"
-    ],
-    "summarySource": "readme-extractive",
-    "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
-    "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Check Pi code edits against repository Markdown rules with TypeSafe Jev",
-    "enrichment": {
-      "issueTextTrusted": true,
-      "ai": {
-        "attempted": true,
-        "status": "completed",
-        "requestedFields": [
-          "plainSummary"
-        ]
-      },
-      "plainSummary": {
-        "source": "muse-spark"
-      },
-      "plainSummaryEn": {
-        "source": "repo-description"
-      }
-    },
-    "stars": 6,
-    "forks": 0,
-    "openIssues": 0,
-    "license": {
-      "status": "undeclared",
-      "spdx": null
-    },
-    "createdAt": "2026-09-19T12:23:03Z",
-    "lastCommitAt": "2026-09-19T14:07:55Z",
-    "headSha": "144ed4cb5d0066b2149c91d4035367d609214647",
-    "metadataFetchedAt": "2026-12-27T22:04:16.592Z",
-    "metadataStatus": "unavailable",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/218930453?v=4",
-    "verificationStatus": "integration-detected",
-    "runtimeVerified": false,
-    "discoveredAt": "2026-09-21T04:15:51.723Z",
-    "evidence": [
-      {
-        "url": "https://github.com/Reindeer-AI/pi-jev-guard/blob/144ed4cb5d0066b2149c91d4035367d609214647/src/jev.ts",
-        "note": "自动发现的 Jev 集成证据"
-      }
-    ],
-    "sourceVerification": {
-      "method": "bounded-source-heuristic",
-      "sha": "144ed4cb5d0066b2149c91d4035367d609214647",
-      "files": [
-        {
-          "path": "src/jev.ts",
-          "url": "https://github.com/Reindeer-AI/pi-jev-guard/blob/144ed4cb5d0066b2149c91d4035367d609214647/src/jev.ts",
-          "hash": "d91379e226181d88c5fa349c63580945d6334367fe10e5b2d8e0b886e26f7718"
-        }
-      ]
-    },
-    "sourceHash": "d91379e226181d88c5fa349c63580945d6334367fe10e5b2d8e0b886e26f7718",
-    "updatedAt": "2026-11-30T11:26:03Z",
-    "pushedAt": "2026-12-23T13:04:03Z",
-    "lastSyncedAt": "2026-12-27T22:04:16.592Z",
-    "archived": false,
-    "licenseStatus": "unconfirmed",
-    "metadataError": "GitHub 404: Not Found"
-  },
-  {
     "id": "larguesa:jev-search",
     "name": "jev-search",
     "repoId": 1377295986,
@@ -37964,7 +37419,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Open `test/sample-form.html` in the browser, configure the extension, and click **Autofill page**.",
+    "plainSummaryEn": "Chrome extension that calls Jev to autofill web forms from pasted plain-text notes.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -38042,7 +37497,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "An OpenAI-compatible proxy that sits between your LLM and your users. It evaluates each\nsliding window of tokens **while the response is still streaming** and cuts the stream\n**before** a violating token can reach the screen.",
+    "plainSummaryEn": "An OpenAI-compatible proxy that sits between your LLM and your users. It evaluates each sliding window of tokens while the response is still streaming and cuts the stream before a violating token can reach the screen.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -38186,7 +37641,7 @@
     "author": "alexj11324",
     "url": "https://github.com/alexj11324/open-jev-approvals",
     "category": "Security & Guardrails",
-    "plainSummary": "agent 要执行工具时，hook 会拦住这次调用，交给 TypeSafe Jev 审查，再由\n本地政策给出 `allow` 或 `deny`。走第三方 API 时，harness 自带的审批往往\n不可用，这个门就是那种场景下的 auto mode。Jev 负责审查，本地政策负责\n裁决。Jev 给不出结论时放行——拒绝必须有「这个动作确实危险」的正面证据。",
+    "plainSummary": "agent 要执行工具时，hook 会拦住这次调用，交给 TypeSafe Jev 审查，再由 本地政策给出 `allow` 或 `deny`。走第三方 API 时，harness 自带的审批往往 不可用，这个门就是那种场景下的 auto mode。Jev 负责审查，本地政策负责 裁决。Jev 给不出结论时放行——拒绝必须有「这个动作确实危险」的正面证据。",
     "jevDecisionPoint": "每次拦截到工具调用时，由Jev回答风险、授权、危害和范围等固定问题以决定放行还是拒绝。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "给现有流程增加可检查的判断环节。",
@@ -38341,7 +37796,7 @@
     "author": "zhangxaochen",
     "url": "https://github.com/zhangxaochen/dsh-jev",
     "category": "Security & Guardrails",
-    "plainSummary": "它补上 dsh 自己没有的那一层语义判断：引入 ~150ms 极低延迟的非生成式决策原语（Noul、Choice、Score），做**动态工具剪枝**（省 Prompt Token、降首字延迟）、**语义死循环阻断**与**高危执行安全门禁**。判定走 System One 而非生成式采样，所以快、可复现，且成本可忽略：**每次判定 ≈ $0.00013**（2026-09-20 实测 2,254 次判决，每次输入 12.4KiB，按 $0.042/M 输入 token 计费、输出免费）。",
+    "plainSummary": "它补上 dsh 自己没有的那一层语义判断：引入 ~150ms 极低延迟的非生成式决策原语（Noul、Choice、Score），做动态工具剪枝（省 Prompt Token、降首字延迟）、语义死循环阻断与高危执行安全门禁。判定走 System One 而非生成式采样，所以快、可复现，且成本可忽略：每次判定 ≈ $0.00013（2026-09-20 实测 2,254 次判决，每次输入 12.4KiB，按 $0.042/M 输入 token 计费、输出免费）。",
     "jevDecisionPoint": "Jev 负责判断工具相关性排序、轨迹是否陷入语义死循环以及高风险 shell/文件操作是否放行。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "给现有流程增加可检查的判断环节。",
@@ -38739,7 +38194,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Jev answers multiple-choice questions and does not generate text, so on its own it cannot\nreturn a name, an email address or a quote. jeveryword numbers the words of your text, offers\nthose numbers as the answer options, and converts the numbers Jev picks back into the original\nsubstring with its character offsets.",
+    "plainSummaryEn": "Jev answers multiple-choice questions and does not generate text, so on its own it cannot return a name, an email address or a quote. jeveryword numbers the words of your text, offers those numbers as the answer options, and converts the numbers Jev picks back into the original substring with its character offsets.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -38805,7 +38260,7 @@
     "author": "Adkid-Zephyr",
     "url": "https://github.com/Adkid-Zephyr/work-with-jev",
     "category": "Domain & Vertical Tools",
-    "plainSummary": "**工作群消息太多？用 Jev 挑出需要你处理的事，整理成一份跨群待办。**",
+    "plainSummary": "工作群消息太多？用 Jev 挑出需要你处理的事，整理成一份跨群待办。",
     "jevDecisionPoint": "Jev 判断每条工作消息是否与当前用户相关、是否需行动、是否紧急、有无参考价值，并返回概率以分入四类。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把语义判断接到已有的命令行工作流。",
@@ -38883,7 +38338,7 @@
     "author": "miniLV",
     "url": "https://github.com/miniLV/Jev-Auto-Router",
     "category": "Routing & Cost Optimization",
-    "plainSummary": "架构中，Jev 负责每次调用的模型与推理档位选择；本地 Responses 代理负责保持 Codex 会话和工具循环连续；任务结束后独立验收。Router Compass 把选路、实际用量和验收结果放在一起，回答一个问题：**少用旗舰模型之后，任务是否仍然正确完成，整体开销是否真的下降？**",
+    "plainSummary": "架构中，Jev 负责每次调用的模型与推理档位选择；本地 Responses 代理负责保持 Codex 会话和工具循环连续；任务结束后独立验收。Router Compass 把选路、实际用量和验收结果放在一起，回答一个问题：少用旗舰模型之后，任务是否仍然正确完成，整体开销是否真的下降？",
     "jevDecisionPoint": "Jev 为每次有意义的模型调用从宿主可请求的（模型, 推理档位）候选对中做一次 Choice 选择。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "按任务分配模型资源；具体成本收益需看项目测试。",
@@ -38971,7 +38426,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "The live run excluded 205 reports with missing or invalid coordinates, completed **634 API calls without retries**, and reported **539,979 input tokens**. Repeated descriptions share one evaluation.",
+    "plainSummaryEn": "The live run excluded 205 reports with missing or invalid coordinates, completed 634 API calls without retries, and reported 539,979 input tokens. Repeated descriptions share one evaluation.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -39128,7 +38583,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "The signal result above was challenged on three points: no non-AI baseline, selection and evaluation on the same\nemails, and no equivalent decomposition for the LLM. Three controls were added (`bench/heuristics.py`,\n`bench/protocol.py`, `run_llm_signals.py`); nothing above was changed. Full tables in `results/report.md`, chart in\n`results/controls.png`.",
+    "plainSummaryEn": "Reproducible benchmark comparing TypeSafe Jev against Claude Haiku 4.5 on 2,000 phishing emails for accuracy, calibration, latency, and cost.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -39939,7 +39394,7 @@
     "url": "https://github.com/zjunlp/JevLoop",
     "repoId": 1378477219,
     "category": "Routing & Cost Optimization",
-    "plainSummary": "**你的 agent loop 里每一个岔路口都是一次完整的大模型调用。而它们没有一个是「生成」。**",
+    "plainSummary": "你的 agent loop 里每一个岔路口都是一次完整的大模型调用。而它们没有一个是「生成」。",
     "jevDecisionPoint": "Jev 负责裁决 Agent 循环中的每个分叉：是否需行动、选哪个工具、风险定级与是否需人工授权、步骤是否成功、是否完成及能否交付。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "增加一组可记录、可对照的判断信号。",
@@ -40181,7 +39636,7 @@
     "author": "achimala",
     "url": "https://github.com/achimala/jev-paint",
     "category": "Creative Tools",
-    "plainSummary": "把 Jev 的结构化判断接进程序；具体用途与决策流程请查看项目源码。",
+    "plainSummary": "一个使用 Jev 决策模型辅助创作像素/画布艺术的实验性浏览器应用。",
     "jevDecisionPoint": "Jev 为每个网格像素点的颜色类别输出概率分布，决定画面的色彩、明暗与轮廓形态。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "保留可编辑的组成部分与决策过程。",
@@ -40193,7 +39648,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Requires Python 3.9+ and a modern browser with module workers and OffscreenCanvas\n(current Chrome, Edge, Firefox, or Safari). No packages, build step, or Node installation needed.",
+    "plainSummaryEn": "Experimental browser art tool that uses the Jev decision model to guide drawing.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -40506,7 +39961,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "This project evaluates a fixed model. It records rewards and decisions without\ntraining or updating model weights. A seeded random policy provides a local baseline.",
+    "plainSummaryEn": "This project evaluates a fixed model. It records rewards and decisions without training or updating model weights. A seeded random policy provides a local baseline.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -40582,7 +40037,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Blender exposes ~2,500 operators; a TypeSafe `Choice` question holds at most 255\noptions, so the search is hierarchical (two requests per search):",
+    "plainSummaryEn": "Blender exposes ~2,500 operators; a TypeSafe `Choice` question holds at most 255 options, so the search is hierarchical (two requests per search):",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -41116,7 +40571,7 @@
     "author": "brnyxx",
     "url": "https://github.com/brnyxx/jev-ra",
     "category": "Browser & OS Action",
-    "plainSummary": "**面向 CLI 编码智能体的高速浏览器操作层。** Claude Code、Codex 或任何 MCP 客户端把目标交给\njev-ra。System One 决策模型 TypeSafe Jev 在一次往返中同时选出每一步的操作和目标元素。制定计划、\n提供要输入的文本、读取页面内容、在 jev-ra 上交时接手，这些都由调用方的智能体完成。循环内不会再跑\n第二个 LLM。",
+    "plainSummary": "面向 CLI 编码智能体的高速浏览器操作层。 Claude Code、Codex 或任何 MCP 客户端把目标交给 jev-ra。System One 决策模型 TypeSafe Jev 在一次往返中同时选出每一步的操作和目标元素。制定计划、 提供要输入的文本、读取页面内容、在 jev-ra 上交时接手，这些都由调用方的智能体完成。循环内不会再跑 第二个 LLM。",
     "jevDecisionPoint": "Jev 在每一步用一次请求同时决定操作类型、目标元素、输入值、步骤有效性与目标是否达成。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "让现有 Agent 通过通用接口使用 Jev。",
@@ -41283,7 +40738,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "`jev-mobile` accepts a high-level task, persists it in SQLite, and lets one durable worker execute **observe → normalize → decide → mutate → verify** against a USB-connected Android device. Jev receives concise semantics and technically valid actions; it never generates coordinates, MCP calls, or arbitrary code.",
+    "plainSummaryEn": "`jev-mobile` accepts a high-level task, persists it in SQLite, and lets one durable worker execute observe → normalize → decide → mutate → verify against a USB-connected Android device. Jev receives concise semantics and technically valid actions; it never generates coordinates, MCP calls, or arbitrary code.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -42138,7 +41593,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "A judgement primitive for TypeSafe **System One / Jev** — ask N things × K typed\nquestions in bounded, cheap, fail-open requests — plus the **JEV harness**, the closed\nboundary in code that makes a Jev answer safe to consume. Standard library only.",
+    "plainSummaryEn": "A judgement primitive for TypeSafe System One / Jev — ask N things × K typed questions in bounded, cheap, fail-open requests — plus the JEV harness, the closed boundary in code that makes a Jev answer safe to consume. Standard library only.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -42370,7 +41825,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "TypeSafe's `/v1/systemone` endpoint classifies text — it returns a `choice`, a\n`score`, or a probability. It does not generate prose. This library makes it\ngenerate prose anyway: every word of the answer is a separate `choice` question\nover a vocabulary, and the loop feeds its own output back in as the prefix.",
+    "plainSummaryEn": "TypeSafe's `/v1/systemone` endpoint classifies text — it returns a `choice`, a `score`, or a probability. It does not generate prose. This library makes it generate prose anyway: every word of the answer is a separate `choice` question over a vocabulary, and the loop feeds its own output back in as the prefix.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -42716,7 +42171,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Edit `.env` locally and replace the placeholder with your own key. Keep this file private; Git ignores it. Do not paste the key into frontend code, a browser field, an issue, or a command that will be saved in shell history.",
+    "plainSummaryEn": "Local reading-analysis teaching aid using the Jev API to assess chunking, source links, and working-memory load across reading steps.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -42793,7 +42248,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Jev is a **gate**, not a generator. This package does **not** write Lean.\nLake (or another oracle) lives in the implementation that *uses* the kernel.",
+    "plainSummaryEn": "Jev is a gate, not a generator. This package does not write Lean. Lake (or another oracle) lives in the implementation that *uses* the kernel.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -43009,85 +42464,6 @@
     "licenseStatus": "declared"
   },
   {
-    "id": "choxos:jevchess",
-    "name": "jevchess",
-    "repoId": 1377449280,
-    "author": "choxos",
-    "url": "https://github.com/choxos/jevchess",
-    "category": "Domain & Vertical Tools",
-    "plainSummary": "该项目是让Jev与OpenRouter大模型、Stockfish引擎或人类实时对弈、回放并统计战绩的单页国际象棋应用。",
-    "jevDecisionPoint": "Jev在每一手从全部合法走法中以Choice选出最佳着法并以Score给出局面评估。",
-    "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
-    "highlightBenefit": "把选择和打分接进现有程序；暂无可核验的性能对照。",
-    "highlightBenefitEn": "Adds structured choices or scores to the workflow; performance and cost benefits have not been independently verified.",
-    "tags": [
-      "domain-workflows",
-      "typed-decisions"
-    ],
-    "summarySource": "readme-extractive",
-    "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
-    "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Jev, TypeSafe's System One model, plays chess against any OpenRouter LLM, Stockfish and you. One-page web app with live moves, Jev's move probabilities, saved games and win rates.",
-    "enrichment": {
-      "issueTextTrusted": true,
-      "ai": {
-        "attempted": true,
-        "status": "invalid-output",
-        "requestedFields": [
-          "plainSummary"
-        ]
-      },
-      "plainSummary": {
-        "source": "rules"
-      },
-      "plainSummaryEn": {
-        "source": "repo-description"
-      }
-    },
-    "stars": 6,
-    "forks": 1,
-    "openIssues": 0,
-    "license": {
-      "status": "identified",
-      "spdx": "MIT",
-      "name": "MIT License",
-      "url": "https://api.github.com/licenses/mit"
-    },
-    "createdAt": "2026-09-19T17:39:40Z",
-    "lastCommitAt": "2026-09-20T04:42:58Z",
-    "headSha": "602190f963e9b04def959b8519e6a2f2513590e0",
-    "metadataFetchedAt": "2026-10-28T05:05:40.315Z",
-    "metadataStatus": "unavailable",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/6255852?v=4",
-    "verificationStatus": "integration-detected",
-    "runtimeVerified": false,
-    "discoveredAt": "2026-09-21T21:51:21.781Z",
-    "evidence": [
-      {
-        "url": "https://github.com/choxos/jevchess/blob/602190f963e9b04def959b8519e6a2f2513590e0/server.mjs",
-        "note": "自动发现的 Jev 集成证据"
-      }
-    ],
-    "sourceVerification": {
-      "method": "bounded-source-heuristic",
-      "sha": "602190f963e9b04def959b8519e6a2f2513590e0",
-      "files": [
-        {
-          "path": "server.mjs",
-          "url": "https://github.com/choxos/jevchess/blob/602190f963e9b04def959b8519e6a2f2513590e0/server.mjs",
-          "hash": "ce38aa066bde030adfec29baecb01795193151a0d70221d5d9b2ca0b7da1a5f8"
-        }
-      ]
-    },
-    "sourceHash": "ce38aa066bde030adfec29baecb01795193151a0d70221d5d9b2ca0b7da1a5f8",
-    "updatedAt": "2026-09-30T10:30:29Z",
-    "pushedAt": "2026-09-20T04:42:59Z",
-    "lastSyncedAt": "2026-10-28T05:05:40.315Z",
-    "archived": false,
-    "licenseStatus": "declared",
-    "metadataError": "GitHub 404: Not Found"
-  },
-  {
     "id": "kiwi0719:jev-edge",
     "name": "jev-edge",
     "repoId": 1379826060,
@@ -43185,7 +42561,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "**Codex · Claude Code · Portable skill** | [Apache-2.0 code and docs](LICENSE) | Early release",
+    "plainSummaryEn": "Portable skill and plugin for building with TypeSafe Jev, upgrading LLM-only workflows, and measuring decision outcomes.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -43811,7 +43187,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "**Jev-GamePilot** is a universal autonomous AI gaming agent powered by **Laya (local sub-30ms System One inference)** and **TypeSafe's Jev System One** (`Choice`, `Score`, `Noul`). It captures real-time gameplay at 60+ FPS, fuses instant local reflexes with high-level strategic reasoning, and executes physical hardware inputs across Windows PC games and connected Android phones.",
+    "plainSummaryEn": "Jev-GamePilot is a universal autonomous AI gaming agent powered by Laya (local sub-30ms System One inference) and TypeSafe's Jev System One (`Choice`, `Score`, `Noul`). It captures real-time gameplay at 60+ FPS, fuses instant local reflexes with high-level strategic reasoning, and executes physical hardware inputs across Windows PC games and connected Android phones.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -43887,7 +43263,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "This is an unofficial, synchronous adapter. Jev evaluates text; it does not\ngenerate or repair it.",
+    "plainSummaryEn": "This is an unofficial, synchronous adapter. Jev evaluates text; it does not generate or repair it.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -44265,7 +43641,7 @@
     "author": "EthanAlgoX",
     "url": "https://github.com/EthanAlgoX/jev-trading",
     "category": "Domain & Vertical Tools",
-    "plainSummary": "1. Keep **Demo** selected (`演示体验`).\n2. Click **Try a decision** (`体验一次决策`).\n3. Review the action, probabilities, and data quality on the right.\n4. Open a record in **Recent analyses** (`最近分析`) or select **Export evidence** (`导出完整依据`).",
+    "plainSummary": "1. Keep Demo selected (`演示体验`). 2. Click Try a decision (`体验一次决策`). 3. Review the action, probabilities, and data quality on the right. 4. Open a record in Recent analyses (`最近分析`) or select Export evidence (`导出完整依据`).",
     "jevDecisionPoint": "Jev 根据行情、基本面、新闻与持仓情况在买入/卖出/持有三个动作中做出分类决策并返回概率分布。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "增加一组可记录、可对照的判断信号。",
@@ -44277,7 +43653,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "**Jev Trading is a stock decision service that runs on your computer.** Use the web workbench or call it from your own software over HTTP. It sends market data, indicators, fundamentals, and news collected by AIStock to a model, then returns a structured decision with a record of the evidence.",
+    "plainSummaryEn": "Jev Trading is a stock decision service that runs on your computer. Use the web workbench or call it from your own software over HTTP. It sends market data, indicators, fundamentals, and news collected by AIStock to a model, then returns a structured decision with a record of the evidence.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -44573,7 +43949,7 @@
     "author": "zerodegress",
     "url": "https://github.com/zerodegress/jevinf",
     "category": "SDK & Decision Frameworks",
-    "plainSummary": "Jev 这一系决策模型的推理引擎：每条候选路径按分段前向计算并复用前缀，上面架一层符合 Jev wire\n契约的服务。目前接上的后端是 NanoJev。",
+    "plainSummary": "Jev 这一系决策模型的推理引擎：每条候选路径按分段前向计算并复用前缀，上面架一层符合 Jev wire 契约的服务。目前接上的后端是 NanoJev。",
     "jevDecisionPoint": "Jev 根据事件状态对计费、紧急程度、负责团队和客户情绪等问题做出是否判断、选项选择和程度打分。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把语义判断接到已有的命令行工作流。",
@@ -44585,7 +43961,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "An inference engine for decision models of the Jev kind: each candidate path runs as segmented\nforwards with prefix reuse, and the Jev wire contract is served on top. NanoJev is the backend wired\nup today.",
+    "plainSummaryEn": "An inference engine for decision models of the Jev kind: each candidate path runs as segmented forwards with prefix reuse, and the Jev wire contract is served on top. NanoJev is the backend wired up today.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -44649,7 +44025,7 @@
     "author": "wenchenxi",
     "url": "https://github.com/wenchenxi/jev-console",
     "category": "CLI & Pipelines",
-    "plainSummary": "给 TypeSafe 的 **Jev（System One 决策模型）** 做的本地小控制台 + 命令行。",
+    "plainSummary": "给 TypeSafe 的 Jev（System One 决策模型） 做的本地小控制台 + 命令行。",
     "jevDecisionPoint": "Jev 根据用户提供的 state 对 noul 是否判断、choice 多选一、score 档位打分问题给出校准概率和置信度。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把语义判断接到已有的命令行工作流。",
@@ -44661,7 +44037,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Jev does not generate text. You send it a **state** plus a set of **typed questions**, and it answers each one with a typed value and a calibrated probability:",
+    "plainSummaryEn": "Jev does not generate text. You send it a state plus a set of typed questions, and it answers each one with a typed value and a calibrated probability:",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -44903,7 +44279,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "A drop-in wrapper that exposes Upstage **Solar Mini4** through the TypeSafe Jev System One API shape.",
+    "plainSummaryEn": "A drop-in wrapper that exposes Upstage Solar Mini4 through the TypeSafe Jev System One API shape.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -44979,7 +44355,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "**Open-source AI agent monitoring, malicious-agent detection, and escalate-only containment** for sandboxed LLM agents. Local HackSpain 2026 stack (AngryRobot dashboard): FastAPI, React/Vite, Neo4j. Classifies a *chain of actions*, not a single tool call. A model never pulls the plug.",
+    "plainSummaryEn": "Open-source AI agent monitoring, malicious-agent detection, and escalate-only containment for sandboxed LLM agents. Local HackSpain 2026 stack (AngryRobot dashboard): FastAPI, React/Vite, Neo4j. Classifies a *chain of actions*, not a single tool call. A model never pulls the plug.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -45195,7 +44571,7 @@
     "author": "jiangkoumo",
     "url": "https://github.com/jiangkoumo/ego-jev",
     "category": "Browser & OS Action",
-    "plainSummary": "**用 Jev（TypeSafe System One）驱动 ego lite 浏览器，把「下一步点哪里」的决策放进单个进程内闭环。**",
+    "plainSummary": "用 Jev（TypeSafe System One）驱动 ego lite 浏览器，把「下一步点哪里」的决策放进单个进程内闭环。",
     "jevDecisionPoint": "Jev根据索引化元素表一次性决定下一步操作类型及其目标元素。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "让界面选择与执行分开，便于检查每一步。",
@@ -45503,7 +44879,7 @@
     "author": "ItBayMax",
     "url": "https://github.com/ItBayMax/typesafe-ai-jev-example",
     "category": "SDK & Decision Frameworks",
-    "plainSummary": "想快速搞明白「System One 模型到底怎么用」「值不值得接进我的项目」，\n从这里开始比读文档快。",
+    "plainSummary": "想快速搞明白「System One 模型到底怎么用」「值不值得接进我的项目」， 从这里开始比读文档快。",
     "jevDecisionPoint": "Jev 负责工单分类、函数调用意图、简历维度定位、声明真伪核查与候选相关性等语义判断，代码依据其概率分布与置信度做路由和阈值控制。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把语义判断接到已有的命令行工作流。",
@@ -45745,7 +45121,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "On success each tool returns its typed result directly. On failure the tool call fails at the MCP\nprotocol level (`isError: true`) with a short, safe message — no response body or stack trace is\never echoed back.",
+    "plainSummaryEn": "Java/Spring Boot MCP server exposing TypeSafe Jev typed decisions over HTTP to MCP clients.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -45980,7 +45356,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "**PDF: how the audit was made, the scorecard and the priorities**",
+    "plainSummaryEn": "Live SEO audit tool for any website from a homepage URL, combining site checks with Jev judgments to generate PDF, XLSX, and Markdown reports.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -46744,7 +46120,7 @@
     "author": "chrishan17",
     "url": "https://github.com/chrishan17/claude-jev-mod",
     "category": "SDK & Decision Frameworks",
-    "plainSummary": "1. 在 `~/.claude/settings.json` 的 `env` 里打开函数式 hooks：\n   `\"CLAUDE_CODE_ENABLE_FUNCTION_HOOKS\": \"1\"`\n2. 会话里执行：\n3. 在同一个 `env` 块里填上你手上任意一家的密钥（上表任选一行），重启 Claude Code。",
+    "plainSummary": "1. 在 `~/.claude/settings.json` 的 `env` 里打开函数式 hooks： `\"CLAUDE_CODE_ENABLE_FUNCTION_HOOKS\": \"1\"` 2. 会话里执行： 3. 在同一个 `env` 块里填上你手上任意一家的密钥（上表任选一行），重启 Claude Code。",
     "jevDecisionPoint": "Jev 根据传入的命令与上下文状态，对是否具破坏性、难以撤销等 choice/score/noul 问题返回校准概率，供钩子决定是否拦截。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "增加一组可记录、可对照的判断信号。",
@@ -46977,7 +46353,7 @@
     "author": "softpudding",
     "url": "https://github.com/softpudding/jev-frontier-100",
     "category": "CLI & Pipelines",
-    "plainSummary": "**Jev 1.13.0：77.0%。** 每个条件为 100 道题 × 3 轮；共保留 3,000 次有效回答。\n不取最好的一轮，也不做多数投票。",
+    "plainSummary": "Jev 1.13.0：77.0%。 每个条件为 100 道题 × 3 轮；共保留 3,000 次有效回答。 不取最好的一轮，也不做多数投票。",
     "jevDecisionPoint": "Jev 对每道四选一题目直接做出 A/B/C/D 的选项决策并返回置信度。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "增加一组可记录、可对照的判断信号。",
@@ -46989,7 +46365,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "**Jev scores 77.0%; Qwen3.5 2B with a 2,048-token thinking budget scores 82.0%;\nQwen3.5 4B with the same budget scores 96.7%.** This small benchmark makes Jev's\nobserved reasoning limits tangible through nine local-model settings.",
+    "plainSummaryEn": "Jev scores 77.0%; Qwen3.5 2B with a 2,048-token thinking budget scores 82.0%; Qwen3.5 4B with the same budget scores 96.7%. This small benchmark makes Jev's observed reasoning limits tangible through nine local-model settings.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -47151,7 +46527,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "优先保留投稿者与仓库原文，缺失语言自动补充；自动检查仅确认 Jev 集成证据，未经本站运行或性能复测。",
     "claimStatusEn": "Author and repository text is preserved where clear; missing languages are enriched automatically. Checks establish source-level Jev integration, not runtime, safety, or performance validation.",
-    "plainSummaryEn": "AlphaOptimizer is an open-source tool from AlphaTales that helps Codex work with large command and\ntool outputs. Instead of sending a huge log or search result straight into the context window,\nAlphaOptimizer keeps the useful parts visible, keeps the original output available for a limited\ntime, and uses Jev to help rank what matters when an API key is configured.",
+    "plainSummaryEn": "AlphaOptimizer is an open-source tool from AlphaTales that helps Codex work with large command and tool outputs. Instead of sending a huge log or search result straight into the context window, AlphaOptimizer keeps the useful parts visible, keeps the original output available for a limited time, and uses Jev to help rank what matters when an API key is configured.",
     "stars": 4,
     "forks": 1,
     "openIssues": 0,
@@ -48357,7 +47733,7 @@
     "author": "poiuyjie",
     "url": "https://github.com/poiuyjie/jev_project_context",
     "category": "Domain & Vertical Tools",
-    "plainSummary": "科研项目很少死于结果丢失——它们死于**上下文**丢失：那个数字是哪份配置跑出来的、为什么选这个基线、哪些结果已被作废、哪些只是假设。这个 skill 把 AI 智能体（Claude Code、ZCode 及任何兼容 skills 的智能体）变成一个守纪律的实验记录员：10 个操作、受控有效性词表、溯源门、只读审计。",
+    "plainSummary": "科研项目很少死于结果丢失——它们死于上下文丢失：那个数字是哪份配置跑出来的、为什么选这个基线、哪些结果已被作废、哪些只是假设。这个 skill 把 AI 智能体（Claude Code、ZCode 及任何兼容 skills 的智能体）变成一个守纪律的实验记录员：10 个操作、受控有效性词表、溯源门、只读审计。",
     "jevDecisionPoint": "评估业务状态，给出供本地规则参考的分类或风险分数。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "增加一组可记录、可对照的判断信号。",
@@ -49065,7 +48441,7 @@
     "author": "Tongyun1",
     "url": "https://github.com/Tongyun1/Jev-in-the-Loop",
     "category": "Decision Tools",
-    "plainSummary": "**Jev-in-the-Loop 致力于研究如何用 Jev 加速各类需要 LLM 做决策的任务。** 从选择下一步操作，到推进一段工作流，我们探索把 Jev 引入决策循环，让智能体从理解意图更快地走向完成任务。",
+    "plainSummary": "Jev-in-the-Loop 致力于研究如何用 Jev 加速各类需要 LLM 做决策的任务。 从选择下一步操作，到推进一段工作流，我们探索把 Jev 引入决策循环，让智能体从理解意图更快地走向完成任务。",
     "jevDecisionPoint": "把任务状态交给 Jev，返回供本地程序使用的结构化判断；具体策略请查看来源。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把选择和打分接进现有程序；暂无可核验的性能对照。",
@@ -49298,7 +48674,7 @@
     "author": "jiayylu",
     "url": "https://github.com/jiayylu/jev-as-quant",
     "category": "MCP & Integrations",
-    "plainSummary": "**把 System-1 决策模型（Laya / Jev）当作量化系统里的\"判断层\"，并和 Claude（System 2）组合使用。**\n从需求分析、任务判断、架构设计、代码实现到模拟实验的完整项目，结论好的坏的都报告。",
+    "plainSummary": "把 System-1 决策模型（Laya / Jev）当作量化系统里的\"判断层\"，并和 Claude（System 2）组合使用。 从需求分析、任务判断、架构设计、代码实现到模拟实验的完整项目，结论好的坏的都报告。",
     "jevDecisionPoint": "通过工具接口提供选择、评分或概率判断。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "让现有 Agent 通过通用接口使用 Jev。",
@@ -49621,7 +48997,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Extra state goes in `context`, such as a policy or the documents a RAG app retrieved. A claim can\nname it in backticks:",
+    "plainSummaryEn": "Extra state goes in `context`, such as a policy or the documents a RAG app retrieved. A claim can name it in backticks:",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -49846,7 +49222,7 @@
     "author": "jimmyliao",
     "url": "https://github.com/jimmyliao/jev-storyboard-lab",
     "category": "Domain & Vertical Tools",
-    "plainSummary": "jev-storyboard-lab：评估业务状态，给出供本地规则参考的分类或风险分数。",
+    "plainSummary": "对比 Google ADK 与 Microsoft Agent Framework 结构化输出代理的实验仓库，并以 TypeSafe Jev 作为厂商中立的质检门禁。",
     "jevDecisionPoint": "评估业务状态，给出供本地规则参考的分类或风险分数。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "增加一组可记录、可对照的判断信号。",
@@ -49858,7 +49234,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "(`agent_framework.foundry.FoundryChatClient` is a different client this repo\ndoesn't use — its `credential` parameter only accepts Azure AD token\ncredentials, not an API key. If you only have a key-based Azure OpenAI\nresource, `OpenAIChatClient` is the path that actually works.)",
+    "plainSummaryEn": "Experimental comparison of Google ADK and Microsoft Agent Framework for structured-output agents, using TypeSafe Jev as a vendor-neutral QC gate.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -49925,7 +49301,7 @@
     "author": "455-dIAO",
     "url": "https://github.com/455-dIAO/jev-codex-router-skill",
     "category": "Decision Tools",
-    "plainSummary": "按任务需求选择 **模型 × 推理强度**，把路由流程装进一个可分享的 Codex Skill。",
+    "plainSummary": "按任务需求选择 模型 × 推理强度，把路由流程装进一个可分享的 Codex Skill。",
     "jevDecisionPoint": "把任务状态交给 Jev，返回供本地程序使用的结构化判断；具体策略请查看来源。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把选择和打分接进现有程序；暂无可核验的性能对照。",
@@ -50237,7 +49613,7 @@
     "author": "shikaizhong-design",
     "url": "https://github.com/shikaizhong-design/ego-jev-ultrafast",
     "category": "Security & Guardrails",
-    "plainSummary": "核心机制不变：DOM 快照 → 编号动作表 → TypeSafe (Jev) 一次请求同时选\n「操作 + 目标元素」（实测中位 0.6–1.9s/步，见 `bench/BENCHMARK.md`），\n小模型只在需要打字时生成字段文本。",
+    "plainSummary": "核心机制不变：DOM 快照 → 编号动作表 → TypeSafe (Jev) 一次请求同时选 「操作 + 目标元素」（实测中位 0.6–1.9s/步，见 `bench/BENCHMARK.md`）， 小模型只在需要打字时生成字段文本。",
     "jevDecisionPoint": "评估内容是否满足安全或证据要求，由本地策略放行或拦截。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "给现有流程增加可检查的判断环节。",
@@ -50480,7 +49856,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "优先保留投稿者与仓库原文，缺失语言自动补充；自动检查仅确认 Jev 集成证据，未经本站运行或性能复测。",
     "claimStatusEn": "Author and repository text is preserved where clear; missing languages are enriched automatically. Checks establish source-level Jev integration, not runtime, safety, or performance validation.",
-    "plainSummaryEn": "With **N** agents, `--mode ultra` makes **2N + 1** agent calls: drafts, reviews, and final\nsynthesis, plus **N** if Jev requests another review. The default `balanced` makes as few as **N + 1**\nand never more than `ultra`; `fast` makes **N**, or **N + 1** when it merges. Each Jev evaluation is a separate TypeSafe call.",
+    "plainSummaryEn": "With N agents, `--mode ultra` makes 2N + 1 agent calls: drafts, reviews, and final synthesis, plus N if Jev requests another review. The default `balanced` makes as few as N + 1 and never more than `ultra`; `fast` makes N, or N + 1 when it merges. Each Jev evaluation is a separate TypeSafe call.",
     "stars": 1,
     "forks": 0,
     "openIssues": 1,
@@ -50619,7 +49995,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Unlike an edit-distance `Did you mean?`, `jym` matches on *intent*: it\nhands Jev the candidate subcommand names plus their help descriptions.\n`remove → rm`, `list → ps`, `undo → restore` are close in meaning but far\nin spelling — that is the gap this experiment targets.",
+    "plainSummaryEn": "Unlike an edit-distance `Did you mean?`, `jym` matches on *intent*: it hands Jev the candidate subcommand names plus their help descriptions. `remove → rm`, `list → ps`, `undo → restore` are close in meaning but far in spelling — that is the gap this experiment targets.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -50757,86 +50133,6 @@
     "lastSyncedAt": "2026-12-31T14:14:27.655Z",
     "archived": false,
     "licenseStatus": "declared"
-  },
-  {
-    "id": "kenhuangus:jev-usecases",
-    "name": "jev-usecases",
-    "repoId": 1375738049,
-    "author": "kenhuangus",
-    "url": "https://github.com/kenhuangus/jev-usecases",
-    "category": "Domain & Vertical Tools",
-    "plainSummary": "jev-usecases：评估业务状态，给出供本地规则参考的分类或风险分数。",
-    "jevDecisionPoint": "评估业务状态，给出供本地规则参考的分类或风险分数。",
-    "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
-    "highlightBenefit": "增加一组可记录、可对照的判断信号。",
-    "highlightBenefitEn": "Adds structured choices or scores to the workflow; performance and cost benefits have not been independently verified.",
-    "tags": [
-      "domain-workflows",
-      "typed-decisions"
-    ],
-    "summarySource": "readme-extractive",
-    "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
-    "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Production TypeSafe Jev (System One) use-case harnesses with confidence-gated decision logic",
-    "enrichment": {
-      "issueTextTrusted": true,
-      "ai": {
-        "attempted": false,
-        "status": "circuit-open",
-        "requestedFields": [
-          "plainSummary"
-        ],
-        "circuitReason": "timeout"
-      },
-      "plainSummary": {
-        "source": "rules"
-      },
-      "plainSummaryEn": {
-        "source": "repo-description"
-      }
-    },
-    "stars": 28,
-    "forks": 7,
-    "openIssues": 1,
-    "license": {
-      "status": "identified",
-      "spdx": "MIT",
-      "name": "MIT License",
-      "url": "https://api.github.com/licenses/mit"
-    },
-    "createdAt": "2026-09-18T10:59:28Z",
-    "lastCommitAt": "2026-11-14T20:33:35Z",
-    "headSha": "2dcf41996c8e1969c88f5044d53deafeb58e026c",
-    "metadataFetchedAt": "2026-11-15T05:46:54.715Z",
-    "metadataStatus": "unavailable",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/1869785?v=4",
-    "verificationStatus": "integration-detected",
-    "runtimeVerified": false,
-    "discoveredAt": "2026-09-22T21:04:52.715Z",
-    "evidence": [
-      {
-        "url": "https://github.com/kenhuangus/jev-usecases/blob/d4b289586b6b21e07bf17f195acf06de920bb2a6/src/jev_usecases/client.py",
-        "note": "自动发现的 Jev 集成证据"
-      }
-    ],
-    "sourceVerification": {
-      "method": "bounded-source-heuristic",
-      "sha": "d4b289586b6b21e07bf17f195acf06de920bb2a6",
-      "files": [
-        {
-          "path": "src/jev_usecases/client.py",
-          "url": "https://github.com/kenhuangus/jev-usecases/blob/d4b289586b6b21e07bf17f195acf06de920bb2a6/src/jev_usecases/client.py",
-          "hash": "1c37eacbfdd731a5873527ffb499729ffe3c8406b12c3681af0c1b06575a5ede"
-        }
-      ]
-    },
-    "sourceHash": "1c37eacbfdd731a5873527ffb499729ffe3c8406b12c3681af0c1b06575a5ede",
-    "updatedAt": "2026-11-11T14:34:06Z",
-    "pushedAt": "2026-11-14T20:33:48Z",
-    "lastSyncedAt": "2026-11-15T05:46:54.715Z",
-    "archived": false,
-    "licenseStatus": "declared",
-    "metadataError": "GitHub 404: Not Found"
   },
   {
     "id": "nssmd:jev-bot",
@@ -51015,7 +50311,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Jev is not a conversational replacement for Gemini, Claude, or GPT. It evaluates\napplication state against typed questions and returns structured answers and\nprobabilities that an agent can use to route or gate work.",
+    "plainSummaryEn": "Jev is not a conversational replacement for Gemini, Claude, or GPT. It evaluates application state against typed questions and returns structured answers and probabilities that an agent can use to route or gate work.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -51252,7 +50548,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "New to synthetic survey respondents? [Start here](#new-to-this-start-here). For the raw runs, the\nscored reports and the code, see [where to go](#where-to-go).",
+    "plainSummaryEn": "New to synthetic survey respondents? [Start here](#new-to-this-start-here). For the raw runs, the scored reports and the code, see [where to go](#where-to-go).",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -51331,7 +50627,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Judges every LinkedIn post as it scrolls into view and slams a rubber stamp on\nit — **BAIT**, **CORP**, or **BRAG** — with the confidence score printed on the\nstamp. The post stays readable underneath.",
+    "plainSummaryEn": "Judges every LinkedIn post as it scrolls into view and slams a rubber stamp on it — BAIT, CORP, or BRAG — with the confidence score printed on the stamp. The post stays readable underneath.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -51489,7 +50785,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "**Organize the entire window with a single Jev API request.** Grouping and ordering decisions are evaluated together, regardless of the number of tabs.",
+    "plainSummaryEn": "Organize the entire window with a single Jev API request. Grouping and ordering decisions are evaluated together, regardless of the number of tabs.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -51802,7 +51098,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "A toolkit, knowledge base, web cockpit, and reference implementation for building AI applications with **Jev (TypeSafe System One)** via **OpenRouter Alpha Decisions** and **TypeSafe Direct API**.",
+    "plainSummaryEn": "A toolkit, knowledge base, web cockpit, and reference implementation for building AI applications with Jev (TypeSafe System One) via OpenRouter Alpha Decisions and TypeSafe Direct API.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -51869,7 +51165,7 @@
     "author": "ChenYCL",
     "url": "https://github.com/ChenYCL/jev-browser-skill",
     "category": "Browser & OS Action",
-    "plainSummary": "在 **ego lite** 里的真实运行，由工具自己录制（`run --step-screenshots`）。左边是每一步之前 Jev 看到的页面，右边是 Jev 对这一步的校准判断以及代码控制器执行的动作。每个演示都只是一条 `jev-browser run` 命令。",
+    "plainSummary": "在 ego lite 里的真实运行，由工具自己录制（`run --step-screenshots`）。左边是每一步之前 Jev 看到的页面，右边是 Jev 对这一步的校准判断以及代码控制器执行的动作。每个演示都只是一条 `jev-browser run` 命令。",
     "jevDecisionPoint": "根据界面状态选择下一步动作或目标；本地执行器负责操作。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "让界面选择与执行分开，便于检查每一步。",
@@ -52024,7 +51320,7 @@
     "author": "gavansmyth-arch",
     "url": "https://github.com/gavansmyth-arch/jev-chrome-extension",
     "category": "Security & Guardrails",
-    "plainSummary": "把 Jev 的结构化判断接进程序；具体用途与决策流程请查看项目源码。",
+    "plainSummary": "Chrome 侧边栏扩展：划词右键即可调用 TypeSafe Jev 进行结构化问答与判断。",
     "jevDecisionPoint": "评估内容是否满足安全或证据要求，由本地策略放行或拦截。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "给现有流程增加可检查的判断环节。",
@@ -52036,7 +51332,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "1. Open any website.\n2. Click the Jev icon. The side panel opens on **Drive**.\n3. Type a goal, e.g. *Search Wikipedia for \"espresso\" and open the article*, and press **Run**.",
+    "plainSummaryEn": "Chrome side-panel extension to highlight text, right-click, and ask TypeSafe Jev for structured decisions.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -52586,7 +51882,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Probabilities and model versions move. A raw `0.94` is not a release decision. jevcheck records a **production contract** (baseline model + fixtures + expected answers) and evals a candidate against that fixture.",
+    "plainSummaryEn": "Probabilities and model versions move. A raw `0.94` is not a release decision. jevcheck records a production contract (baseline model + fixtures + expected answers) and evals a candidate against that fixture.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -52882,81 +52178,6 @@
     "lastSyncedAt": "2026-12-31T14:15:45.612Z",
     "archived": false,
     "licenseStatus": "declared"
-  },
-  {
-    "id": "wanlanglin:jev-skills",
-    "name": "jev-skills",
-    "repoId": 1379781062,
-    "author": "WanLanglin",
-    "url": "https://github.com/WanLanglin/jev-skills",
-    "category": "CLI & Pipelines",
-    "plainSummary": "jev-skills：对输入文本做分类或打分，交给本地规则继续处理。",
-    "jevDecisionPoint": "对输入文本做分类或打分，交给本地规则继续处理。",
-    "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
-    "highlightBenefit": "把语义判断接到已有的命令行工作流。",
-    "highlightBenefitEn": "Adds structured choices or scores to the workflow; performance and cost benefits have not been independently verified.",
-    "tags": [
-      "cli-git-gates",
-      "mcp-integrations",
-      "evaluation-benchmarks"
-    ],
-    "summarySource": "readme-extractive",
-    "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
-    "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Claude Code & Codex skills powered by Jev, TypeSafe's System One model. 256 calibrated judgements for $0.0005 in 0.72s — 360x cheaper than Claude Opus 5. Includes the first published Jev calibration curve, measured on 4,995 real agent decisions.",
-    "enrichment": {
-      "issueTextTrusted": true,
-      "ai": {
-        "attempted": false,
-        "status": "circuit-open",
-        "requestedFields": [
-          "plainSummary"
-        ],
-        "circuitReason": "timeout"
-      },
-      "plainSummary": {
-        "source": "rules"
-      },
-      "plainSummaryEn": {
-        "source": "repo-description"
-      }
-    },
-    "stars": 1,
-    "forks": 0,
-    "openIssues": 0,
-    "license": null,
-    "createdAt": "2026-09-21T13:20:23Z",
-    "lastCommitAt": "2026-09-21T15:50:04Z",
-    "headSha": "023187df53dcd1ceb56f0d560ba9973c43e4c99d",
-    "metadataFetchedAt": "2026-10-02T22:30:39.482Z",
-    "metadataStatus": "unavailable",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/188746031?v=4",
-    "verificationStatus": "integration-detected",
-    "runtimeVerified": false,
-    "discoveredAt": "2026-09-22T21:04:52.715Z",
-    "evidence": [
-      {
-        "url": "https://github.com/WanLanglin/jev-skills/blob/023187df53dcd1ceb56f0d560ba9973c43e4c99d/eval/score_with_jev.py",
-        "note": "自动发现的 Jev 集成证据"
-      }
-    ],
-    "sourceVerification": {
-      "method": "bounded-source-heuristic",
-      "sha": "023187df53dcd1ceb56f0d560ba9973c43e4c99d",
-      "files": [
-        {
-          "path": "eval/score_with_jev.py",
-          "url": "https://github.com/WanLanglin/jev-skills/blob/023187df53dcd1ceb56f0d560ba9973c43e4c99d/eval/score_with_jev.py",
-          "hash": "cfc166eace5179cc8b5d7e1f29b1549dc3b1c0ac22d9d88ff133af044fe0ed6c"
-        }
-      ]
-    },
-    "sourceHash": "cfc166eace5179cc8b5d7e1f29b1549dc3b1c0ac22d9d88ff133af044fe0ed6c",
-    "updatedAt": "2026-09-21T15:50:09Z",
-    "pushedAt": "2026-09-21T15:50:05Z",
-    "lastSyncedAt": "2026-10-02T22:30:39.482Z",
-    "archived": false,
-    "metadataError": "GitHub 404: Not Found"
   },
   {
     "id": "ccai40359-wq:jev-triage",
@@ -53282,7 +52503,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "优先保留投稿者与仓库原文，缺失语言自动补充；自动检查仅确认 Jev 集成证据，未经本站运行或性能复测。",
     "claimStatusEn": "Author and repository text is preserved where clear; missing languages are enriched automatically. Checks establish source-level Jev integration, not runtime, safety, or performance validation.",
-    "plainSummaryEn": "Vars live in `wrangler.jsonc`: `JEV_BASE_URL` / `JEV_MODEL` (gateway), `TYPESAFE_BASE_URL` /\n`TYPESAFE_MODEL` (direct fallback), `TURNSTILE_SITEKEY`, `TURNSTILE_HOSTNAMES`, `JEV_DISABLED` (kill\nswitch). Rate limits are Workers Rate Limiting bindings: `API_LIMIT` per IP and `FALLBACK_LIMIT` for\nthe direct route as a whole.",
+    "plainSummaryEn": "Vars live in `wrangler.jsonc`: `JEV_BASE_URL` / `JEV_MODEL` (gateway), `TYPESAFE_BASE_URL` / `TYPESAFE_MODEL` (direct fallback), `TURNSTILE_SITEKEY`, `TURNSTILE_HOSTNAMES`, `JEV_DISABLED` (kill switch). Rate limits are Workers Rate Limiting bindings: `API_LIMIT` per IP and `FALLBACK_LIMIT` for the direct route as a whole.",
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
@@ -53555,7 +52776,7 @@
     "author": "virajbhartiya",
     "url": "https://github.com/virajbhartiya/laya-vs-jev",
     "category": "High-Frequency & Simulation",
-    "plainSummary": "**在 Apple Silicon 上本地运行开放权重的结构化决策模型。**",
+    "plainSummary": "在 Apple Silicon 上本地运行开放权重的结构化决策模型。",
     "jevDecisionPoint": "Jev 根据恐龙位置与障碍物状态，在 jump、duck、run 三个动作中选择最佳安全动作。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把语义判断接到已有的命令行工作流。",
@@ -53643,7 +52864,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "**Better memory for long-running AI agents—with fast decisions and focused reasoning.**",
+    "plainSummaryEn": "Better memory for long-running AI agents—with fast decisions and focused reasoning.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -53857,85 +53078,6 @@
     "lastSyncedAt": "2026-12-31T14:16:18.606Z",
     "archived": false,
     "licenseStatus": "declared"
-  },
-  {
-    "id": "bodila51:muse-jev-playbook",
-    "name": "muse-jev-playbook",
-    "repoId": 1381650053,
-    "author": "Bodila51",
-    "url": "https://github.com/Bodila51/muse-jev-playbook",
-    "category": "Routing & Cost Optimization",
-    "plainSummary": "该仓库提供在 Agent 执行高成本操作前使用 Jev 进行分流、分类、评分和门控的决策层 playbook，包含置信度策略、问题模板和参考路由。",
-    "jevDecisionPoint": "Jev根据目标状态并行回答choice/score/noul问题，决定是直接执行、限额执行、重试、还是升级人工。",
-    "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
-    "highlightBenefit": "在现有程序中复用接入代码，减少重复处理接口细节。",
-    "highlightBenefitEn": "Adds structured choices or scores to the workflow; performance and cost benefits have not been independently verified.",
-    "tags": [
-      "llm-routing-cost",
-      "typed-decisions"
-    ],
-    "summarySource": "readme-extractive",
-    "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
-    "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Jev decision layer for Muse: a fast, cheap TypeSafe AI gate before expensive agent work — confidence policy, recipes, reference router, honest measurement.",
-    "enrichment": {
-      "issueTextTrusted": true,
-      "ai": {
-        "attempted": true,
-        "status": "completed",
-        "requestedFields": [
-          "plainSummary"
-        ]
-      },
-      "plainSummary": {
-        "source": "muse-spark"
-      },
-      "plainSummaryEn": {
-        "source": "repo-description"
-      }
-    },
-    "stars": 25,
-    "forks": 3,
-    "openIssues": 2,
-    "license": {
-      "status": "identified",
-      "spdx": "MIT",
-      "name": "MIT License",
-      "url": "https://api.github.com/licenses/mit"
-    },
-    "createdAt": "2026-09-22T13:56:38Z",
-    "lastCommitAt": "2026-09-22T14:26:51Z",
-    "headSha": "70edf68eeb19cfdb6b8e118cce214313b154455f",
-    "metadataFetchedAt": "2026-11-18T15:30:53.912Z",
-    "metadataStatus": "unavailable",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/191466064?v=4",
-    "verificationStatus": "integration-detected",
-    "runtimeVerified": false,
-    "discoveredAt": "2026-09-23T04:08:51.364Z",
-    "evidence": [
-      {
-        "url": "https://github.com/Bodila51/muse-jev-playbook/blob/70edf68eeb19cfdb6b8e118cce214313b154455f/src/jev_client.py",
-        "note": "自动发现的 Jev 集成证据"
-      }
-    ],
-    "sourceVerification": {
-      "method": "bounded-source-heuristic",
-      "sha": "70edf68eeb19cfdb6b8e118cce214313b154455f",
-      "files": [
-        {
-          "path": "src/jev_client.py",
-          "url": "https://github.com/Bodila51/muse-jev-playbook/blob/70edf68eeb19cfdb6b8e118cce214313b154455f/src/jev_client.py",
-          "hash": "0534be10d2954246debb6606313083246b5acf995048e742dca8a498db52eda8"
-        }
-      ]
-    },
-    "sourceHash": "0534be10d2954246debb6606313083246b5acf995048e742dca8a498db52eda8",
-    "updatedAt": "2026-10-06T22:31:32Z",
-    "pushedAt": "2026-09-22T14:26:55Z",
-    "lastSyncedAt": "2026-11-18T15:30:53.912Z",
-    "archived": false,
-    "licenseStatus": "declared",
-    "metadataError": "GitHub 404: Not Found"
   },
   {
     "id": "waxmell114514:jev-compaction",
@@ -54186,7 +53328,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "High-speed, cross-agent safety gate plugin for **Claude Code**, **Codex CLI**, and **Antigravity**.",
+    "plainSummaryEn": "High-speed, cross-agent safety gate plugin for Claude Code, Codex CLI, and Antigravity.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -54342,7 +53484,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "**Keep Browser Use's execution engine. Move bounded decisions to Jev.**",
+    "plainSummaryEn": "Keep Browser Use's execution engine. Move bounded decisions to Jev.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -54408,7 +53550,7 @@
     "author": "xinwang-nwpu",
     "url": "https://github.com/xinwang-nwpu/jev-mobile",
     "category": "Browser & OS Action",
-    "plainSummary": "**Android 手机自动化 agent：一次 Jev 模型请求同时决策\"做什么操作\"和\"操作哪个元素\"，无截图、纯 A11Y 无障碍树结构化状态，ADB 直接执行。**",
+    "plainSummary": "Android 手机自动化 agent：一次 Jev 模型请求同时决策\"做什么操作\"和\"操作哪个元素\"，无截图、纯 A11Y 无障碍树结构化状态，ADB 直接执行。",
     "jevDecisionPoint": "每步用一次 Jev 请求同时决策做什么操作、操作哪个元素索引以及当前任务目标是否已达成。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把语义判断接到已有的命令行工作流。",
@@ -54639,7 +53781,7 @@
     "author": "redreamality",
     "url": "https://github.com/redreamality/jev-skill-selection",
     "category": "Context GC & Filter",
-    "plainSummary": "**别再把每个 `SKILL.md` 都塞进提示词。** 在第一条模型消息之前做 keep/drop —— 压缩上下文，省 token。",
+    "plainSummary": "别再把每个 `SKILL.md` 都塞进提示词。 在第一条模型消息之前做 keep/drop —— 压缩上下文，省 token。",
     "jevDecisionPoint": "Jev 对目录中每个技能做 keep/drop 判定，决定哪些 SKILL.md 保留进入首条消息前的提示词。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把语义判断接到已有的命令行工作流。",
@@ -54793,7 +53935,7 @@
     "author": "Bring-AI",
     "url": "https://github.com/Bring-AI/jev-rl",
     "category": "High-Frequency & Simulation",
-    "plainSummary": "**JEV Reinforcement Learning** · 让 JEV 当裁判，让强化学习智能体学会玩游戏。",
+    "plainSummary": "JEV Reinforcement Learning · 让 JEV 当裁判，让强化学习智能体学会玩游戏。",
     "jevDecisionPoint": "JEV 对每一次游戏状态转移按6级标准打分，决定Agent该步获得的奖励值。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把语义判断接到已有的命令行工作流。",
@@ -54881,7 +54023,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "A silenced message never reaches the language model, so it costs one Jev call and no model\ntokens. Direct messages always get an answer unless you choose to gate them too.",
+    "plainSummaryEn": "A silenced message never reaches the language model, so it costs one Jev call and no model tokens. Direct messages always get an answer unless you choose to gate them too.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -55424,7 +54566,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "This is a **simulation**. It is not connected to, and cannot control, any real traffic signal — Hong Kong's Transport Department publishes no write API for that, only a read-only feed of sensor data. Everything downstream of that feed (the phase timing, the amber/all-red clearance, the safety limits) runs entirely in this process's own memory.",
+    "plainSummaryEn": "This is a simulation. It is not connected to, and cannot control, any real traffic signal — Hong Kong's Transport Department publishes no write API for that, only a read-only feed of sensor data. Everything downstream of that feed (the phase timing, the amber/all-red clearance, the safety limits) runs entirely in this process's own memory.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -55482,155 +54624,13 @@
     "licenseStatus": "unconfirmed"
   },
   {
-    "id": "jiawei686:jev-screen-mcp",
-    "name": "jev-screen-mcp",
-    "repoId": 1379586536,
-    "author": "jiawei686",
-    "url": "https://github.com/jiawei686/jev-screen-mcp",
-    "category": "MCP & Integrations",
-    "plainSummary": "将文本转化为一个**有类型的决策** —— 无需冗长文本，宿主 agent 也无需了解任何 Jev API。",
-    "jevDecisionPoint": "通过工具接口提供选择、评分或概率判断。",
-    "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
-    "highlightBenefit": "让现有 Agent 通过通用接口使用 Jev。",
-    "highlightBenefitEn": "Adds structured choices or scores to the workflow; performance and cost benefits have not been independently verified.",
-    "tags": [
-      "mcp-integrations",
-      "security-guardrails"
-    ],
-    "summarySource": "readme-extractive",
-    "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
-    "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Single-purpose MCP server (one tool, one job): a content-moderation gate powered by TypeSafe Jev (System One decision model).",
-    "enrichment": {
-      "issueTextTrusted": true,
-      "ai": {
-        "attempted": false,
-        "status": "not-needed",
-        "requestedFields": []
-      },
-      "plainSummary": {
-        "source": "readme"
-      },
-      "plainSummaryEn": {
-        "source": "repo-description"
-      }
-    },
-    "stars": 1,
-    "forks": 0,
-    "openIssues": 0,
-    "license": "MIT",
-    "createdAt": "2026-09-21T11:20:26Z",
-    "lastCommitAt": "2026-09-21T14:39:12Z",
-    "headSha": "e7a7f951a0df1bf37a39e435a6ac72d0a7c66c27",
-    "metadataFetchedAt": "2026-09-28T05:12:45.107Z",
-    "metadataStatus": "unavailable",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/12953093?v=4",
-    "verificationStatus": "integration-detected",
-    "runtimeVerified": false,
-    "discoveredAt": "2026-09-23T04:08:51.364Z",
-    "evidence": [
-      {
-        "url": "https://github.com/jiawei686/jev-screen-mcp/blob/e7a7f951a0df1bf37a39e435a6ac72d0a7c66c27/src/jev.ts",
-        "note": "自动发现的 Jev 集成证据"
-      }
-    ],
-    "sourceVerification": {
-      "method": "bounded-source-heuristic",
-      "sha": "e7a7f951a0df1bf37a39e435a6ac72d0a7c66c27",
-      "files": [
-        {
-          "path": "src/jev.ts",
-          "url": "https://github.com/jiawei686/jev-screen-mcp/blob/e7a7f951a0df1bf37a39e435a6ac72d0a7c66c27/src/jev.ts",
-          "hash": "7239b303e033f71133f48c542a2973fdc9293bfcb4b1a1b0c7325e2e1449eba9"
-        }
-      ]
-    },
-    "sourceHash": "7239b303e033f71133f48c542a2973fdc9293bfcb4b1a1b0c7325e2e1449eba9",
-    "updatedAt": "2026-09-21T14:39:18Z",
-    "pushedAt": "2026-09-21T14:39:14Z",
-    "lastSyncedAt": "2026-09-28T05:12:45.107Z",
-    "archived": false,
-    "metadataError": "GitHub 404: Not Found"
-  },
-  {
-    "id": "jiawei686:jev-review-mcp",
-    "name": "jev-review-mcp",
-    "repoId": 1379586465,
-    "author": "jiawei686",
-    "url": "https://github.com/jiawei686/jev-review-mcp",
-    "category": "MCP & Integrations",
-    "plainSummary": "将 git diff 转化为一个**有类型的决策** —— 无需冗长文本，宿主 agent 也无需了解任何 Jev API。",
-    "jevDecisionPoint": "通过工具接口提供选择、评分或概率判断。",
-    "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
-    "highlightBenefit": "让现有 Agent 通过通用接口使用 Jev。",
-    "highlightBenefitEn": "Adds structured choices or scores to the workflow; performance and cost benefits have not been independently verified.",
-    "tags": [
-      "mcp-integrations",
-      "typed-decisions"
-    ],
-    "summarySource": "readme-extractive",
-    "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
-    "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Single-purpose MCP server (one tool, one job): a code-review gate powered by TypeSafe Jev (System One decision model).",
-    "enrichment": {
-      "issueTextTrusted": true,
-      "ai": {
-        "attempted": false,
-        "status": "not-needed",
-        "requestedFields": []
-      },
-      "plainSummary": {
-        "source": "readme"
-      },
-      "plainSummaryEn": {
-        "source": "repo-description"
-      }
-    },
-    "stars": 1,
-    "forks": 0,
-    "openIssues": 0,
-    "license": "MIT",
-    "createdAt": "2026-09-21T11:20:22Z",
-    "lastCommitAt": "2026-09-21T14:39:10Z",
-    "headSha": "9b7587739878d6a2403975a04b5e654abbb52256",
-    "metadataFetchedAt": "2026-09-28T05:12:48.141Z",
-    "metadataStatus": "unavailable",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/12953093?v=4",
-    "verificationStatus": "integration-detected",
-    "runtimeVerified": false,
-    "discoveredAt": "2026-09-23T04:08:51.364Z",
-    "evidence": [
-      {
-        "url": "https://github.com/jiawei686/jev-review-mcp/blob/9b7587739878d6a2403975a04b5e654abbb52256/src/jev.ts",
-        "note": "自动发现的 Jev 集成证据"
-      }
-    ],
-    "sourceVerification": {
-      "method": "bounded-source-heuristic",
-      "sha": "9b7587739878d6a2403975a04b5e654abbb52256",
-      "files": [
-        {
-          "path": "src/jev.ts",
-          "url": "https://github.com/jiawei686/jev-review-mcp/blob/9b7587739878d6a2403975a04b5e654abbb52256/src/jev.ts",
-          "hash": "7239b303e033f71133f48c542a2973fdc9293bfcb4b1a1b0c7325e2e1449eba9"
-        }
-      ]
-    },
-    "sourceHash": "7239b303e033f71133f48c542a2973fdc9293bfcb4b1a1b0c7325e2e1449eba9",
-    "updatedAt": "2026-09-21T14:39:16Z",
-    "pushedAt": "2026-09-21T14:39:12Z",
-    "lastSyncedAt": "2026-09-28T05:12:48.141Z",
-    "archived": false,
-    "metadataError": "GitHub 404: Not Found"
-  },
-  {
     "id": "anson-gzy:jev-paste",
     "name": "jev-paste",
     "repoId": 1379911083,
     "author": "Anson-gzy",
     "url": "https://github.com/Anson-gzy/jev-paste",
     "category": "Creative Tools",
-    "plainSummary": "**jev-paste** 是一款专为 macOS 设计的智能剪贴板实体提取与内联补全工具。",
+    "plainSummary": "jev-paste 是一款专为 macOS 设计的智能剪贴板实体提取与内联补全工具。",
     "jevDecisionPoint": "在有限的素材或组件候选中选择，并由本地程序呈现结果。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "保留可编辑的组成部分与决策过程。",
@@ -55938,7 +54938,7 @@
     "author": "ieee0824",
     "url": "https://github.com/ieee0824/jev-mcp",
     "category": "MCP & Integrations",
-    "plainSummary": "サーバー自身はリポジトリのファイルを読んだり、実行履歴を収集したり、ツールを実行したりしません。判断材料と有限個の候補は呼び出し側が用意します。Jevは自由文のplannerやコマンド生成器として使いません。",
+    "plainSummary": "基于 Rust 实现的 TypeSafe AI Jev 结构化决策 MCP 服务器，由调用方提供上下文与候选项。",
     "jevDecisionPoint": "通过工具接口提供选择、评分或概率判断。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "让现有 Agent 通过通用接口使用 Jev。",
@@ -56397,7 +55397,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "优先保留投稿者与仓库原文，缺失语言自动补充；自动检查仅确认 Jev 集成证据，未经本站运行或性能复测。",
     "claimStatusEn": "Author and repository text is preserved where clear; missing languages are enriched automatically. Checks establish source-level Jev integration, not runtime, safety, or performance validation.",
-    "plainSummaryEn": "**Code owns the loop, Jev judges, Qwen writes: a daily research monitor for standing questions.**",
+    "plainSummaryEn": "Code owns the loop, Jev judges, Qwen writes: a daily research monitor for standing questions.",
     "stars": 5,
     "forks": 1,
     "openIssues": 1,
@@ -57003,7 +56003,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "In GitHub Actions the links point at your own repo automatically (`GITHUB_REPOSITORY`), so a fork\nneeds no configuration. Locally, set `output.feedback_repo = \"owner/name\"` or run\n`paper-radar harvest --repo owner/name`.",
+    "plainSummaryEn": "In GitHub Actions the links point at your own repo automatically (`GITHUB_REPOSITORY`), so a fork needs no configuration. Locally, set `output.feedback_repo = \"owner/name\"` or run `paper-radar harvest --repo owner/name`.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -57544,7 +56544,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "We built a working MVP that pairs an LLM-authored ontology with Jev's\ncalibrated classification, tested it against the live Jev API on 78 unique\ntickets across 5 sessions (86 classifications -- Session 4 re-runs Session\n2's eight tickets), closed the feedback loop, and ran a 3-iteration\nconvergence experiment. Total cost: $0.0085.",
+    "plainSummaryEn": "We built a working MVP that pairs an LLM-authored ontology with Jev's calibrated classification, tested it against the live Jev API on 78 unique tickets across 5 sessions (86 classifications -- Session 4 re-runs Session 2's eight tickets), closed the feedback loop, and ran a 3-iteration convergence experiment. Total cost: $0.0085.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -57684,7 +56684,7 @@
     "author": "Chandler-Sun",
     "url": "https://github.com/Chandler-Sun/chat2jev",
     "category": "Routing & Cost Optimization",
-    "plainSummary": "把 OpenAI 兼容的 Chat Completions 请求转换成 TypeSafe System One（Jev）的 **State / Questions**，对照文字生成与结构化判断的结果，并把可复用的问题发布为代理路由。",
+    "plainSummary": "把 OpenAI 兼容的 Chat Completions 请求转换成 TypeSafe System One（Jev）的 State / Questions，对照文字生成与结构化判断的结果，并把可复用的问题发布为代理路由。",
     "jevDecisionPoint": "Jev 根据转换后的 State 对 Questions 作出结构化判断，如工单分诊的部门选择、是否退款及其概率和工具路由选择。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把语义判断接到已有的命令行工作流。",
@@ -57696,7 +56696,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Convert OpenAI-compatible Chat Completions requests into TypeSafe System One (Jev) **State / Questions**, compare generated text with structured judgments, and publish reusable question sets as proxy routes.",
+    "plainSummaryEn": "Convert OpenAI-compatible Chat Completions requests into TypeSafe System One (Jev) State / Questions, compare generated text with structured judgments, and publish reusable question sets as proxy routes.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -57849,7 +56849,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "It is a library, not a service. You call it, you get a verdict, and your code decides what to do.\nIt runs in **Python and TypeScript**, both reading the same policy file, so the two sides of your\nstack cannot drift apart. Neither package has a third-party dependency.",
+    "plainSummaryEn": "It is a library, not a service. You call it, you get a verdict, and your code decides what to do. It runs in Python and TypeScript, both reading the same policy file, so the two sides of your stack cannot drift apart. Neither package has a third-party dependency.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -58004,7 +57004,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "A zero-dependency local web demo for TypeSafe's **Jev (System One)** decision model: send a state plus typed questions, get choices, scores and calibrated probabilities back.",
+    "plainSummaryEn": "A zero-dependency local web demo for TypeSafe's Jev (System One) decision model: send a state plus typed questions, get choices, scores and calibrated probabilities back.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -58080,7 +57080,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "En lugar de depender de heurísticas matemáticas frágiles o distancias vectoriales locales de coseno, `JEV-Reasoning-Navigator` utiliza **TypeSafe AI (`typesafe-sdk`)** como motor único y autoritativo de decisión cognitiva:",
+    "plainSummaryEn": "En lugar de depender de heurísticas matemáticas frágiles o distancias vectoriales locales de coseno, `JEV-Reasoning-Navigator` utiliza TypeSafe AI (`typesafe-sdk`) como motor único y autoritativo de decisión cognitiva:",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -58450,86 +57450,6 @@
     "lastSyncedAt": "2026-12-31T23:23:24.211Z",
     "archived": false,
     "licenseStatus": "declared"
-  },
-  {
-    "id": "jyeswak:jev_playground",
-    "name": "jev_playground",
-    "repoId": 1376051795,
-    "author": "JYeswak",
-    "url": "https://github.com/JYeswak/jev_playground",
-    "category": "SDK & Decision Frameworks",
-    "plainSummary": "该仓库用 Jev 对给定状态做类型化提问并返回概率与置信度，提供二十个可一键运行的示例、统一失败处理的客户端封装和可复算的测量记录，用于判断哪些场景值得用模型分数驱动代码。",
-    "jevDecisionPoint": "Jev 对给定状态做类型化判断，例如是否放行/拦截消息、选择最优降本手段等，并返回概率与置信度供代码做阈值路由。",
-    "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
-    "highlightBenefit": "在现有程序中复用接入代码，减少重复处理接口细节。",
-    "highlightBenefitEn": "Adds structured choices or scores to the workflow; performance and cost benefits have not been independently verified.",
-    "tags": [
-      "multilanguage-sdk",
-      "typed-decisions",
-      "security-guardrails"
-    ],
-    "summarySource": "readme-extractive",
-    "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
-    "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Jev answers typed questions about a state with calibrated numbers. This repo is where we find out which of those numbers deserve to drive code, and where a regex or a constant does the job better.",
-    "enrichment": {
-      "issueTextTrusted": true,
-      "ai": {
-        "attempted": true,
-        "status": "completed",
-        "requestedFields": [
-          "plainSummary"
-        ]
-      },
-      "plainSummary": {
-        "source": "muse-spark"
-      },
-      "plainSummaryEn": {
-        "source": "readme"
-      }
-    },
-    "stars": 1,
-    "forks": 0,
-    "openIssues": 0,
-    "license": {
-      "status": "identified",
-      "spdx": "MIT",
-      "name": "MIT License",
-      "url": "https://api.github.com/licenses/mit"
-    },
-    "createdAt": "2026-09-18T15:17:50Z",
-    "lastCommitAt": "2026-10-17T03:44:07Z",
-    "headSha": "92c3e8526b3f0bacaee44c8a8d9f3fe777bb540b",
-    "metadataFetchedAt": "2026-11-03T14:01:27.706Z",
-    "metadataStatus": "unavailable",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/87095688?v=4",
-    "verificationStatus": "integration-detected",
-    "runtimeVerified": false,
-    "discoveredAt": "2026-09-23T11:09:37.223Z",
-    "evidence": [
-      {
-        "url": "https://github.com/JYeswak/jev_playground/blob/da5281c198dc1f3b7513ca49895dcf243d26b6de/scripts/jev-probe.mjs",
-        "note": "自动发现的 Jev 集成证据"
-      }
-    ],
-    "sourceVerification": {
-      "method": "bounded-source-heuristic",
-      "sha": "da5281c198dc1f3b7513ca49895dcf243d26b6de",
-      "files": [
-        {
-          "path": "scripts/jev-probe.mjs",
-          "url": "https://github.com/JYeswak/jev_playground/blob/da5281c198dc1f3b7513ca49895dcf243d26b6de/scripts/jev-probe.mjs",
-          "hash": "6f43cf8a868dd345a132c6863cfb629ce2e652cc81cdb5d564c2805c9a175121"
-        }
-      ]
-    },
-    "sourceHash": "6f43cf8a868dd345a132c6863cfb629ce2e652cc81cdb5d564c2805c9a175121",
-    "updatedAt": "2026-10-17T03:44:16Z",
-    "pushedAt": "2026-10-17T03:44:12Z",
-    "lastSyncedAt": "2026-11-03T14:01:27.706Z",
-    "archived": false,
-    "licenseStatus": "declared",
-    "metadataError": "GitHub 404: Not Found"
   },
   {
     "id": "sanoy24:jevpolicy",
@@ -58937,7 +57857,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "优先保留投稿者与仓库原文，缺失语言自动补充；自动检查仅确认 Jev 集成证据，未经本站运行或性能复测。",
     "claimStatusEn": "Author and repository text is preserved where clear; missing languages are enriched automatically. Checks establish source-level Jev integration, not runtime, safety, or performance validation.",
-    "plainSummaryEn": "Grep-shaped Rust CLI for coding agents that finds files matching a plain-language concept: a local BM25 pass recalls candidates, Jev verifies each file window-by-window with Noul gates, and one listwise Choice per lane reranks the kept files into `path:line  score` output with calibrated probabilities. (Author-submitted: I am the maintainer.)",
+    "plainSummaryEn": "Grep-shaped Rust CLI for coding agents that finds files matching a plain-language concept: a local BM25 pass recalls candidates, Jev verifies each file window-by-window with Noul gates, and one listwise Choice per lane reranks the kept files into `path:line score` output with calibrated probabilities. (Author-submitted: I am the maintainer.)",
     "stars": 10,
     "forks": 1,
     "openIssues": 2,
@@ -59347,85 +58267,6 @@
     "lastSyncedAt": "2026-12-31T23:23:48.213Z",
     "archived": false,
     "licenseStatus": "declared"
-  },
-  {
-    "id": "alex314618-create:jevrev",
-    "name": "JevRev",
-    "repoId": 1378958030,
-    "author": "Alex314618-create",
-    "url": "https://github.com/Alex314618-create/JevRev",
-    "category": "CLI & Pipelines",
-    "plainSummary": "JevRev 是放在 LLM 旁边的决策层，用 JevSift 筛选方案、用 JevLoop 按轮审核单个制品、用 JevLong 观察长会话的健康状况。",
-    "jevDecisionPoint": "Jev 负责筛选候选方案并裁决每轮证据的下一步动作（继续、修复、验证、重规划或完成）。",
-    "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
-    "highlightBenefit": "增加一组可记录、可对照的判断信号。",
-    "highlightBenefitEn": "Adds structured choices or scores to the workflow; performance and cost benefits have not been independently verified.",
-    "tags": [
-      "cli-git-gates",
-      "typed-decisions"
-    ],
-    "summarySource": "readme-extractive",
-    "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
-    "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Your LLM can imagine, write, test, and revise. It should not have to make every\ncheap routing decision by itself.",
-    "enrichment": {
-      "issueTextTrusted": true,
-      "ai": {
-        "attempted": true,
-        "status": "completed",
-        "requestedFields": [
-          "plainSummary"
-        ]
-      },
-      "plainSummary": {
-        "source": "muse-spark"
-      },
-      "plainSummaryEn": {
-        "source": "readme"
-      }
-    },
-    "stars": 545,
-    "forks": 27,
-    "openIssues": 4,
-    "license": {
-      "status": "identified",
-      "spdx": "MIT",
-      "name": "MIT License",
-      "url": "https://api.github.com/licenses/mit"
-    },
-    "createdAt": "2026-09-21T01:53:13Z",
-    "lastCommitAt": "2026-10-02T09:44:46Z",
-    "headSha": "38d83f3bceca5cf6649bbab09f18919aae886659",
-    "metadataFetchedAt": "2026-10-11T21:46:13.267Z",
-    "metadataStatus": "unavailable",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/237943795?v=4",
-    "verificationStatus": "integration-detected",
-    "runtimeVerified": false,
-    "discoveredAt": "2026-09-23T21:19:20.649Z",
-    "evidence": [
-      {
-        "url": "https://github.com/Alex314618-create/JevRev/blob/931499f03743508660030488bbb837d70b800868/src/judge.ts",
-        "note": "自动发现的 Jev 集成证据"
-      }
-    ],
-    "sourceVerification": {
-      "method": "bounded-source-heuristic",
-      "sha": "931499f03743508660030488bbb837d70b800868",
-      "files": [
-        {
-          "path": "src/judge.ts",
-          "url": "https://github.com/Alex314618-create/JevRev/blob/931499f03743508660030488bbb837d70b800868/src/judge.ts",
-          "hash": "6c27c9a0942e993b927316e2959c2d117626885a20b2ceb80d13637493626758"
-        }
-      ]
-    },
-    "sourceHash": "6c27c9a0942e993b927316e2959c2d117626885a20b2ceb80d13637493626758",
-    "updatedAt": "2026-10-11T18:14:15Z",
-    "pushedAt": "2026-10-02T09:44:46Z",
-    "lastSyncedAt": "2026-10-11T21:46:13.267Z",
-    "archived": false,
-    "licenseStatus": "declared",
-    "metadataError": "GitHub 404: Not Found"
   },
   {
     "id": "mattn:go-jev",
@@ -60142,7 +58983,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Jev bir sohbet modeli değil, **evaluation** modeli. Serbest metin üretmez; tipli sorulara\n`choice` / `score` / `boolean` cevapları döner. Bu, \"sadece şu 5 kelimeden birini söyle\"\nkısıtını *prompt'la rica etmek* yerine **tip sistemiyle garanti altına almayı** mümkün kılıyor:\nmodel 5 kelimenin dışına çıkamaz, çünkü API'nin döndürebileceği değerler bunlar.",
+    "plainSummaryEn": "Jev bir sohbet modeli değil, evaluation modeli. Serbest metin üretmez; tipli sorulara `choice` / `score` / `boolean` cevapları döner. Bu, \"sadece şu 5 kelimeden birini söyle\" kısıtını *prompt'la rica etmek* yerine tip sistemiyle garanti altına almayı mümkün kılıyor: model 5 kelimenin dışına çıkamaz, çünkü API'nin döndürebileceği değerler bunlar.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -60298,7 +59139,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "The [experimental open-task paths](docs/OPEN_TASKS.md) separate model planning from Jev's typed action selection. They discover browser DOM elements or Windows UI Automation controls dynamically and offer grounded structured-tool / physical-GUI alternatives without a site- or app-specific click sequence. A twelve-action browser-to-VS-Code research case now runs end to end with a model and Jev, but **arbitrary-task generalization is not claimed**.",
+    "plainSummaryEn": "The [experimental open-task paths](docs/OPEN_TASKS.md) separate model planning from Jev's typed action selection. They discover browser DOM elements or Windows UI Automation controls dynamically and offer grounded structured-tool / physical-GUI alternatives without a site- or app-specific click sequence. A twelve-action browser-to-VS-Code research case now runs end to end with a model and Jev, but arbitrary-task generalization is not claimed.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -60441,7 +59282,7 @@
     "author": "Eric-Zhou-0302",
     "url": "https://github.com/Eric-Zhou-0302/jev-A-share-trader",
     "category": "Domain & Vertical Tools",
-    "plainSummary": "**八个分析维度，一份可追溯的判断。**",
+    "plainSummary": "八个分析维度，一份可追溯的判断。",
     "jevDecisionPoint": "Jev按八个技术维度分别评估短线（2-5日）与波段（5-20日）两个周期的偏多/偏空方向及波动风险。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "增加一组可记录、可对照的判断信号。",
@@ -60529,7 +59370,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "**Run it. Log it. Distill it. Own it.**",
+    "plainSummaryEn": "Run it. Log it. Distill it. Own it.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -60673,7 +59514,7 @@
     "author": "LiuHao-1443",
     "url": "https://github.com/LiuHao-1443/jev-table-tennis",
     "category": "High-Frequency & Simulation",
-    "plainSummary": "一句话：**这是一台用来观察一个决策模型「自己会不会打球」的仪器，顺便很好玩。**",
+    "plainSummary": "一句话：这是一台用来观察一个决策模型「自己会不会打球」的仪器，顺便很好玩。",
     "jevDecisionPoint": "Jev 根据球的位置速度文本决定球到达右侧挡板时中心 y 应在哪个区间（即挡板目标位置）。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把语义判断接到已有的命令行工作流。",
@@ -60741,79 +59582,6 @@
     "lastSyncedAt": "2026-12-31T23:24:42.233Z",
     "archived": false,
     "licenseStatus": "declared"
-  },
-  {
-    "id": "zzz1yao:datajev",
-    "name": "DataJev",
-    "repoId": 1379104153,
-    "author": "zzz1YAO",
-    "url": "https://github.com/zzz1YAO/DataJev",
-    "category": "Data & Search",
-    "plainSummary": "DataJev 让 LLM 编写并由 Python 执行单步数据分析，再由 Jev 控制器根据压缩分析状态决定 CONTINUE、SWITCH、VERIFY 或 STOP。",
-    "jevDecisionPoint": "Jev 根据压缩后的分析状态决定下一步是继续深挖、切换方向、验证发现还是停止分析。",
-    "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
-    "highlightBenefit": "把语义判断接到已有的命令行工作流。",
-    "highlightBenefitEn": "Adds structured choices or scores to the workflow; performance and cost benefits have not been independently verified.",
-    "tags": [
-      "search-retrieval",
-      "typed-decisions"
-    ],
-    "summarySource": "readme-extractive",
-    "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
-    "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "⚡ DataJev  LLM → Analyze Jev → Continue / Switch / Verify / Stop  System-1 control for System-2 data agents",
-    "enrichment": {
-      "issueTextTrusted": true,
-      "ai": {
-        "attempted": true,
-        "status": "completed",
-        "requestedFields": [
-          "plainSummary"
-        ]
-      },
-      "plainSummary": {
-        "source": "muse-spark"
-      },
-      "plainSummaryEn": {
-        "source": "repo-description"
-      }
-    },
-    "stars": 1,
-    "forks": 0,
-    "openIssues": 0,
-    "license": "MIT",
-    "createdAt": "2026-09-21T04:53:21Z",
-    "lastCommitAt": "2026-09-21T07:28:16Z",
-    "headSha": "b42d67c7f2034a802451615c7e60e2c39c174fc3",
-    "metadataFetchedAt": "2026-09-28T05:16:03.175Z",
-    "metadataStatus": "unavailable",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/161928930?v=4",
-    "verificationStatus": "integration-detected",
-    "runtimeVerified": false,
-    "discoveredAt": "2026-09-23T21:19:20.649Z",
-    "evidence": [
-      {
-        "url": "https://github.com/zzz1YAO/DataJev/blob/b42d67c7f2034a802451615c7e60e2c39c174fc3/datajev/controllers/jev.py",
-        "note": "自动发现的 Jev 集成证据"
-      }
-    ],
-    "sourceVerification": {
-      "method": "bounded-source-heuristic",
-      "sha": "b42d67c7f2034a802451615c7e60e2c39c174fc3",
-      "files": [
-        {
-          "path": "datajev/controllers/jev.py",
-          "url": "https://github.com/zzz1YAO/DataJev/blob/b42d67c7f2034a802451615c7e60e2c39c174fc3/datajev/controllers/jev.py",
-          "hash": "9feecaf0724ef59c3610ff2cc03f45397042156702332b0a1a52881dbaeb2b9a"
-        }
-      ]
-    },
-    "sourceHash": "9feecaf0724ef59c3610ff2cc03f45397042156702332b0a1a52881dbaeb2b9a",
-    "updatedAt": "2026-09-21T07:44:43Z",
-    "pushedAt": "2026-09-21T07:29:33Z",
-    "lastSyncedAt": "2026-09-28T05:16:03.175Z",
-    "archived": false,
-    "metadataError": "GitHub 404: Not Found"
   },
   {
     "id": "alpha-harper-franklin:jev-drive",
@@ -61052,7 +59820,7 @@
     "author": "llt22",
     "url": "https://github.com/llt22/jev-lab",
     "category": "SDK & Decision Frameworks",
-    "plainSummary": "Jev 把自然语言状态转换成带类型的决策：**Noul** 做是/否判断，**Choice** 从候选项中选择，**Score** 做有序评分。本仓库既是 Jev 生态导航，也是一个独立实验室，提供原始数据、负面结果和完整复现脚本。",
+    "plainSummary": "Jev 把自然语言状态转换成带类型的决策：Noul 做是/否判断，Choice 从候选项中选择，Score 做有序评分。本仓库既是 Jev 生态导航，也是一个独立实验室，提供原始数据、负面结果和完整复现脚本。",
     "jevDecisionPoint": "Jev 根据自然语言需求对仪表盘组件的选用、父子挂载和排序问题做出 choice 选择。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "增加一组可记录、可对照的判断信号。",
@@ -61204,7 +59972,7 @@
     "author": "xienda",
     "url": "https://github.com/xienda/dsh-jev-verify",
     "category": "Security & Guardrails",
-    "plainSummary": "Jev 不生成文本：给定 \\`state\\` 与类型化问题，它用**一次并行 API 调用**返回**带校准概率的类型化判定**（官方宣称 ~70–500ms）。本插件把它封装成 Agent 工具，附加可选的**自动护栏**（风险/循环检测），并且坚持「验证过的才叫有效」：",
+    "plainSummary": "Jev 不生成文本：给定 \\`state\\` 与类型化问题，它用一次并行 API 调用返回带校准概率的类型化判定（官方宣称 ~70–500ms）。本插件把它封装成 Agent 工具，附加可选的自动护栏（风险/循环检测），并且坚持「验证过的才叫有效」：",
     "jevDecisionPoint": "Jev根据给定state对choice/score/noul问题做类型化判定，并对可疑shell命令做风险判定、对重复工具调用做停滞判定。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "增加一组可记录、可对照的判断信号。",
@@ -61280,7 +60048,7 @@
     "author": "miounet11",
     "url": "https://github.com/miounet11/jevcode",
     "category": "CLI & Pipelines",
-    "plainSummary": "Jev 是 TypeSafe 的 System One 决策模型：你给它**状态 + 类型化问题**，它返回**可直接进代码的决策**（带置信度），不是聊天文案。",
+    "plainSummary": "Jev 是 TypeSafe 的 System One 决策模型：你给它状态 + 类型化问题，它返回可直接进代码的决策（带置信度），不是聊天文案。",
     "jevDecisionPoint": "Jev 判断是否值得发布、发布到哪里，以及发布版本是否合格与风险等级。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "在现有程序中复用接入代码，减少重复处理接口细节。",
@@ -61446,7 +60214,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Jev from Typesafe.ai is a \"System One\" AI model that returns **typed, calibrated judgments** instead of generating text. You define what to classify (a Choice), score (a Score), or verify (a Noul), and Jev returns a structured answer with a probability distribution — fast, cheap, and directly consumable by code.",
+    "plainSummaryEn": "Jev from Typesafe.ai is a \"System One\" AI model that returns typed, calibrated judgments instead of generating text. You define what to classify (a Choice), score (a Score), or verify (a Noul), and Jev returns a structured answer with a probability distribution — fast, cheap, and directly consumable by code.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -61598,7 +60366,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Jev is not a chat model. You hand it a `state` plus a map of typed questions, and it\nreturns one typed answer each — with calibrated probabilities and **no generated text**.",
+    "plainSummaryEn": "Jev is not a chat model. You hand it a `state` plus a map of typed questions, and it returns one typed answer each — with calibrated probabilities and no generated text.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -62679,7 +61447,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "When FarHand is active, the agent's commands run on a remote host through the\n`farhand_remote_shell` MCP tool instead of `shell`. OpenCode's permission\nrequest for an MCP tool carries no arguments, so the plugin takes the command\n(and its `cwd`) from the `execute.before` hook, which OpenCode runs first.",
+    "plainSummaryEn": "When FarHand is active, the agent's commands run on a remote host through the `farhand_remote_shell` MCP tool instead of `shell`. OpenCode's permission request for an MCP tool carries no arguments, so the plugin takes the command (and its `cwd`) from the `execute.before` hook, which OpenCode runs first.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -63054,7 +61822,7 @@
     "author": "Bring-AI",
     "url": "https://github.com/Bring-AI/jev-numeric",
     "category": "SDK & Decision Frameworks",
-    "plainSummary": "**本质都是多叉决策树，十进制逐位解码是其中的十叉形式。** 在对齐的十进制网格上，两种表示可以对应完全相同的分支与叶节点，只是提示词不同。数字是 **Choice 选项**，不是词表 token；选项概率由 Jev 直接返回。",
+    "plainSummary": "本质都是多叉决策树，十进制逐位解码是其中的十叉形式。 在对齐的十进制网格上，两种表示可以对应完全相同的分支与叶节点，只是提示词不同。数字是 Choice 选项，不是词表 token；选项概率由 Jev 直接返回。",
     "jevDecisionPoint": "Jev 在每层分支上做 Choice 选择，决定数值落在哪个子区间或下一位十进制数字是 0-9 中的哪一个。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "增加一组可记录、可对照的判断信号。",
@@ -63066,7 +61834,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "**Both are multiway decision trees; decimal-digit decoding is a ten-way instance.** On an aligned decimal grid, they can have identical branches and leaves, expressed through different prompts. The digit is a **Choice option**, not a vocabulary token; Jev returns the option probabilities directly.",
+    "plainSummaryEn": "Both are multiway decision trees; decimal-digit decoding is a ten-way instance. On an aligned decimal grid, they can have identical branches and leaves, expressed through different prompts. The digit is a Choice option, not a vocabulary token; Jev returns the option probabilities directly.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -63201,158 +61969,6 @@
     "licenseStatus": "declared"
   },
   {
-    "id": "dingw530:playwright-jev",
-    "name": "playwright-jev",
-    "repoId": 1378511199,
-    "author": "dingw530",
-    "url": "https://github.com/dingw530/playwright-jev",
-    "category": "Browser & OS Action",
-    "plainSummary": "基于 Jev + playwright-cli 的自然语言 Web E2E 测试工具：Jev 负责决策，Playwright 负责执行，代码负责断言与安全边界。Goal-driven web E2E testing with Jev + playwright-cli: bounded AI decisions, real browser execution, and deterministic assertions.",
-    "jevDecisionPoint": "Jev 在每一步从代码生成的有限动作空间中选择下一个浏览器操作及其目标元素。",
-    "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
-    "highlightBenefit": "把语义判断接到已有的命令行工作流。",
-    "highlightBenefitEn": "Adds structured choices or scores to the workflow; performance and cost benefits have not been independently verified.",
-    "tags": [
-      "browser-automation",
-      "typed-decisions"
-    ],
-    "summarySource": "readme-extractive",
-    "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
-    "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "This tool provides a Node CLI for goal-driven web E2E testing where Jev chooses the next step from a code-generated action space, playwright-cli observes and executes browser actions, and code controls inputs, deterministic assertions, and the final verdict.",
-    "enrichment": {
-      "issueTextTrusted": true,
-      "ai": {
-        "attempted": true,
-        "status": "completed",
-        "requestedFields": [
-          "plainSummaryEn"
-        ]
-      },
-      "plainSummary": {
-        "source": "repo-description"
-      },
-      "plainSummaryEn": {
-        "source": "muse-spark"
-      }
-    },
-    "stars": 2,
-    "forks": 0,
-    "openIssues": 0,
-    "license": {
-      "status": "identified",
-      "spdx": "MIT",
-      "name": "MIT License",
-      "url": "https://api.github.com/licenses/mit"
-    },
-    "createdAt": "2026-09-20T15:54:04Z",
-    "lastCommitAt": "2026-09-23T01:36:46Z",
-    "headSha": "15bd5a44d8517ce75bd303c53ba66ec3d8afdca6",
-    "metadataFetchedAt": "2026-11-03T23:08:12.309Z",
-    "metadataStatus": "unavailable",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/12597938?v=4",
-    "verificationStatus": "integration-detected",
-    "runtimeVerified": false,
-    "discoveredAt": "2026-09-24T04:03:48.111Z",
-    "evidence": [
-      {
-        "url": "https://github.com/dingw530/playwright-jev/blob/15bd5a44d8517ce75bd303c53ba66ec3d8afdca6/src/typesafe-client.mjs",
-        "note": "自动发现的 Jev 集成证据"
-      }
-    ],
-    "sourceVerification": {
-      "method": "bounded-source-heuristic",
-      "sha": "15bd5a44d8517ce75bd303c53ba66ec3d8afdca6",
-      "files": [
-        {
-          "path": "src/typesafe-client.mjs",
-          "url": "https://github.com/dingw530/playwright-jev/blob/15bd5a44d8517ce75bd303c53ba66ec3d8afdca6/src/typesafe-client.mjs",
-          "hash": "528b389e812888b7365b536dc27d05563a745bfbcdd941afed6f64ea4c665930"
-        }
-      ]
-    },
-    "sourceHash": "528b389e812888b7365b536dc27d05563a745bfbcdd941afed6f64ea4c665930",
-    "updatedAt": "2026-09-28T10:07:52Z",
-    "pushedAt": "2026-09-23T01:37:13Z",
-    "lastSyncedAt": "2026-11-03T23:08:12.309Z",
-    "archived": false,
-    "licenseStatus": "declared",
-    "metadataError": "GitHub 404: Not Found"
-  },
-  {
-    "id": "flazouh:ego-jev",
-    "name": "ego-jev",
-    "repoId": 1382480336,
-    "author": "flazouh",
-    "url": "https://github.com/flazouh/ego-jev",
-    "category": "Browser & OS Action",
-    "plainSummary": "该工具列出 ego-browser 页面上的可用控件，由 Jev 每步选择一个动作并由代码执行后重新观察，遇到风险或不确定时停在当前页面交回 Agent。",
-    "jevDecisionPoint": "Jev 在每一步决定执行哪种操作、作用于哪个页面控件、目标文本选哪句以及任务是否已完成。",
-    "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
-    "highlightBenefit": "在现有程序中复用接入代码，减少重复处理接口细节。",
-    "highlightBenefitEn": "Adds structured choices or scores to the workflow; performance and cost benefits have not been independently verified.",
-    "tags": [
-      "browser-automation",
-      "typed-decisions"
-    ],
-    "summarySource": "readme-extractive",
-    "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
-    "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Drive ego-browser pages with TypeSafe Jev: code builds the allowed actions, Jev picks one, code acts and re-checks.",
-    "enrichment": {
-      "issueTextTrusted": true,
-      "ai": {
-        "attempted": true,
-        "status": "completed",
-        "requestedFields": [
-          "plainSummary"
-        ]
-      },
-      "plainSummary": {
-        "source": "muse-spark"
-      },
-      "plainSummaryEn": {
-        "source": "repo-description"
-      }
-    },
-    "stars": 1,
-    "forks": 0,
-    "openIssues": 0,
-    "license": "MIT",
-    "createdAt": "2026-09-22T23:52:13Z",
-    "lastCommitAt": "2026-09-23T00:38:55Z",
-    "headSha": "7b977414f8a0dfaeeefd2f881456de9f391d6dda",
-    "metadataFetchedAt": "2026-09-28T23:42:17.912Z",
-    "metadataStatus": "unavailable",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/25705704?v=4",
-    "verificationStatus": "integration-detected",
-    "runtimeVerified": false,
-    "discoveredAt": "2026-09-24T04:03:48.111Z",
-    "evidence": [
-      {
-        "url": "https://github.com/flazouh/ego-jev/blob/7b977414f8a0dfaeeefd2f881456de9f391d6dda/internal/typesafe/client.go",
-        "note": "自动发现的 Jev 集成证据"
-      }
-    ],
-    "sourceVerification": {
-      "method": "bounded-source-heuristic",
-      "sha": "7b977414f8a0dfaeeefd2f881456de9f391d6dda",
-      "files": [
-        {
-          "path": "internal/typesafe/client.go",
-          "url": "https://github.com/flazouh/ego-jev/blob/7b977414f8a0dfaeeefd2f881456de9f391d6dda/internal/typesafe/client.go",
-          "hash": "613104f36d44cd6942c230677e15bb4650afcd32a0463d41f8784a7b65fd9486"
-        }
-      ]
-    },
-    "sourceHash": "613104f36d44cd6942c230677e15bb4650afcd32a0463d41f8784a7b65fd9486",
-    "updatedAt": "2026-09-23T00:39:01Z",
-    "pushedAt": "2026-09-23T00:38:57Z",
-    "lastSyncedAt": "2026-09-28T23:42:17.912Z",
-    "archived": false,
-    "metadataError": "GitHub 404: Not Found"
-  },
-  {
     "id": "zafer-liu:jev-xiangqi",
     "name": "jev-xiangqi",
     "repoId": 1379514674,
@@ -63447,7 +62063,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "A post with ~400k views says TypeSafe's **Jev** is the fastest AI model ever built for trading,\nmakes calibrated buy/sell decisions in under 100 ms, and shows how to build an HFT system on it.\nThe article behind it contains no backtest, no P&L and no hit rate. So I ran the tests: on the raw\ntape at one decision per second, and at 15–60 minute horizons. It cost **$0.97** of API credit.\nEverything needed to check me is in this repository.",
+    "plainSummaryEn": "A post with ~400k views says TypeSafe's Jev is the fastest AI model ever built for trading, makes calibrated buy/sell decisions in under 100 ms, and shows how to build an HFT system on it. The article behind it contains no backtest, no P&L and no hit rate. So I ran the tests: on the raw tape at one decision per second, and at 15–60 minute horizons. It cost $0.97 of API credit. Everything needed to check me is in this repository.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -63667,7 +62283,7 @@
     "author": "baize7815",
     "url": "https://github.com/baize7815/jev-mcp-open-source",
     "category": "MCP & Integrations",
-    "plainSummary": "自部署的 MCP 网关，运行在 Cloudflare Workers 上，把 TypeSafe / Jev 的 System One 模型包装成九个工具，供 AI 助手在本地完成**意图路由、检索结果重排、批量语义判断**这类\"判断但不生成长文\"的工作。配套提供一个 Codex Skill，让助手在合适的决策点主动调用它。",
+    "plainSummary": "自部署的 MCP 网关，运行在 Cloudflare Workers 上，把 TypeSafe / Jev 的 System One 模型包装成九个工具，供 AI 助手在本地完成意图路由、检索结果重排、批量语义判断这类\"判断但不生成长文\"的工作。配套提供一个 Codex Skill，让助手在合适的决策点主动调用它。",
     "jevDecisionPoint": "Jev 负责在多个候选意图、检索片段和批量记录上做选择、打分与分类判断并返回置信度。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把语义判断接进已有的数据查询流程。",
@@ -64472,7 +63088,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "优先保留投稿者与仓库原文，缺失语言自动补充；自动检查仅确认 Jev 集成证据，未经本站运行或性能复测。",
     "claimStatusEn": "Author and repository text is preserved where clear; missing languages are enriched automatically. Checks establish source-level Jev integration, not runtime, safety, or performance validation.",
-    "plainSummaryEn": "Sieve checks a folder of Markdown notes against itself.\nCrosscheck compares every note with every other, from both sides, and lists the pairs that contradict each other, the pairs that make the same point twice, and the notes that have gone stale.\nIt also ranks the whole folder by any plain-English question, and lints notes against plain-English rules in CI.\nNo index, no embeddings, no generated text. Node, no dependencies.",
+    "plainSummaryEn": "Sieve checks a folder of Markdown notes against itself. Crosscheck compares every note with every other, from both sides, and lists the pairs that contradict each other, the pairs that make the same point twice, and the notes that have gone stale. It also ranks the whole folder by any plain-English question, and lints notes against plain-English rules in CI. No index, no embeddings, no generated text. Node, no dependencies.",
     "stars": 1,
     "forks": 0,
     "openIssues": 0,
@@ -64849,7 +63465,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "**New in 0.5.0:** [one line under each prompt](#in-the-conversation) names the rules Claude was given and Jev's score for each, and the [rules pane](#the-rules-pane) switches on with one answer: the first time Jev picks a rule, Claude asks whether you want it.",
+    "plainSummaryEn": "New in 0.5.0: [one line under each prompt](#in-the-conversation) names the rules Claude was given and Jev's score for each, and the [rules pane](#the-rules-pane) switches on with one answer: the first time Jev picks a rule, Claude asks whether you want it.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -65169,7 +63785,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Every latency number here is **wall-clock duration of one API call** measured in the client: a timestamp before\nthe request, another after the full response body is read\n([`code/run_b1.py:32`](code/run_b1.py), [`code/common.py:50`](code/common.py)). Non-streaming on both sides, so\nthese are completion times, not time-to-first-token.",
+    "plainSummaryEn": "Every latency number here is wall-clock duration of one API call measured in the client: a timestamp before the request, another after the full response body is read ([`code/run_b1.py:32`](code/run_b1.py), [`code/common.py:50`](code/common.py)). Non-streaming on both sides, so these are completion times, not time-to-first-token.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -65317,7 +63933,7 @@
     "author": "kiler398",
     "url": "https://github.com/kiler398/jev-demo",
     "category": "CLI & Pipelines",
-    "plainSummary": "模拟对话，实时看 **Jev**（TypeSafe AI 的 System One 模型）怎么判、怎么路由、怎么拦。",
+    "plainSummary": "模拟对话，实时看 Jev（TypeSafe AI 的 System One 模型）怎么判、怎么路由、怎么拦。",
     "jevDecisionPoint": "对输入文本做分类或打分，交给本地规则继续处理。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把语义判断接到已有的命令行工作流。",
@@ -65395,7 +64011,7 @@
     "author": "aifabrice",
     "url": "https://github.com/aifabrice/jev-rag",
     "category": "Data & Search",
-    "plainSummary": "**Jev RAG 是一个开源的本地知识库检索工具，提供七种可切换路径：默认 BM25 + Jev、无向量 Agentic Search、Embedding 混合检索、多轮 Agentic Hybrid、知识分类树路由、统一 Jev Passage Gate，以及两级 Jev Line Search。**",
+    "plainSummary": "Jev RAG 是一个开源的本地知识库检索工具，提供七种可切换路径：默认 BM25 + Jev、无向量 Agentic Search、Embedding 混合检索、多轮 Agentic Hybrid、知识分类树路由、统一 Jev Passage Gate，以及两级 Jev Line Search。",
     "jevDecisionPoint": "给候选记录判断相关性或打分，再由本地程序筛选和排序。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把语义判断接进已有的数据查询流程。",
@@ -65471,7 +64087,7 @@
     "author": "AstonyCat",
     "url": "https://github.com/AstonyCat/jev-tab-grouper",
     "category": "Domain & Vertical Tools",
-    "plainSummary": "**不会真的有人手动整理 Chrome 标签页吧？**",
+    "plainSummary": "不会真的有人手动整理 Chrome 标签页吧？",
     "jevDecisionPoint": "评估业务状态，给出供本地规则参考的分类或风险分数。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "增加一组可记录、可对照的判断信号。",
@@ -65627,7 +64243,7 @@
     "author": "ZTRRTUO",
     "url": "https://github.com/ZTRRTUO/Jev-PhoneControl",
     "category": "SDK & Decision Frameworks",
-    "plainSummary": "**v0.0.1 · 源码可见的 Android 视觉控制原型。** 输入任务指令后，系统观察手机截图、规划下一步，再通过 JEV 从候选动作中做判断，最后由 ADB 执行。项目包含本地网页和后台 API。",
+    "plainSummary": "v0.0.1 · 源码可见的 Android 视觉控制原型。 输入任务指令后，系统观察手机截图、规划下一步，再通过 JEV 从候选动作中做判断，最后由 ADB 执行。项目包含本地网页和后台 API。",
     "jevDecisionPoint": "由业务代码定义问题，客户端负责提交 Jev 请求并解析结构化结果。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "在现有程序中复用接入代码，减少重复处理接口细节。",
@@ -66114,7 +64730,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Demos for the video \"Jev explained for testers\": TypeSafe AI's System One model,\ncalled through **Vercel AI Gateway** with the AI SDK's `experimental_evaluate`.",
+    "plainSummaryEn": "Demos for the video \"Jev explained for testers\": TypeSafe AI's System One model, called through Vercel AI Gateway with the AI SDK's `experimental_evaluate`.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -66272,7 +64888,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "The flagship experiment in this workspace is **`jev-reviews`**: an automated pipeline that ingests Google Maps restaurant reviews from **Apify Storage**, stores and deduplicates them in **Supabase PostgreSQL**, and classifies them using **Jev (TypeSafe System One)** or traditional generative LLMs across 5 operational pillars, extracting dishes, customer highlights, and owner recommendations.",
+    "plainSummaryEn": "The flagship experiment in this workspace is `jev-reviews`: an automated pipeline that ingests Google Maps restaurant reviews from Apify Storage, stores and deduplicates them in Supabase PostgreSQL, and classifies them using Jev (TypeSafe System One) or traditional generative LLMs across 5 operational pillars, extracting dishes, customer highlights, and owner recommendations.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -66810,87 +65426,6 @@
     "licenseStatus": "unconfirmed"
   },
   {
-    "id": "flam1ngfir3ball:jev-claude-router",
-    "name": "jev-claude-router",
-    "repoId": 1382459879,
-    "author": "Flam1ngFir3ball",
-    "url": "https://github.com/Flam1ngFir3ball/jev-claude-router",
-    "category": "Routing & Cost Optimization",
-    "plainSummary": "jev-claude-router：给任务分类或评估难度，由本地策略决定模型与处理路径。",
-    "jevDecisionPoint": "给任务分类或评估难度，由本地策略决定模型与处理路径。",
-    "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
-    "highlightBenefit": "按任务分配模型资源；具体成本收益需看项目测试。",
-    "highlightBenefitEn": "Adds structured choices or scores to the workflow; performance and cost benefits have not been independently verified.",
-    "tags": [
-      "llm-routing-cost",
-      "typed-decisions"
-    ],
-    "summarySource": "readme-extractive",
-    "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
-    "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Model router for Claude Code using Jev",
-    "enrichment": {
-      "issueTextTrusted": true,
-      "ai": {
-        "attempted": false,
-        "status": "circuit-open",
-        "requestedFields": [
-          "plainSummary"
-        ],
-        "circuitReason": "http-error",
-        "httpStatus": 404
-      },
-      "plainSummary": {
-        "source": "rules"
-      },
-      "plainSummaryEn": {
-        "source": "repo-description"
-      }
-    },
-    "stars": 3,
-    "forks": 1,
-    "openIssues": 0,
-    "license": {
-      "status": "identified",
-      "spdx": "MIT",
-      "name": "MIT License",
-      "url": "https://api.github.com/licenses/mit"
-    },
-    "createdAt": "2026-09-22T23:20:52Z",
-    "lastCommitAt": "2026-09-29T10:52:55Z",
-    "headSha": "70e07f0173fdbabceaba81d0a09692d7fec97b1d",
-    "metadataFetchedAt": "2026-12-29T01:45:10.223Z",
-    "metadataStatus": "unavailable",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/55162562?v=4",
-    "verificationStatus": "integration-detected",
-    "runtimeVerified": false,
-    "discoveredAt": "2026-09-28T04:41:05.643Z",
-    "evidence": [
-      {
-        "url": "https://github.com/Flam1ngFir3ball/jev-claude-router/blob/2900c3325ff13d525640c3114d1f8438232b5055/hooks/compaction/request.ts",
-        "note": "自动发现的 Jev 集成证据"
-      }
-    ],
-    "sourceVerification": {
-      "method": "bounded-source-heuristic",
-      "sha": "2900c3325ff13d525640c3114d1f8438232b5055",
-      "files": [
-        {
-          "path": "hooks/compaction/request.ts",
-          "url": "https://github.com/Flam1ngFir3ball/jev-claude-router/blob/2900c3325ff13d525640c3114d1f8438232b5055/hooks/compaction/request.ts",
-          "hash": "537dff9f85190280f1178c2308b7269b3a61fb84725f56697ee0f6162b34d6a7"
-        }
-      ]
-    },
-    "sourceHash": "537dff9f85190280f1178c2308b7269b3a61fb84725f56697ee0f6162b34d6a7",
-    "updatedAt": "2026-10-20T15:38:12Z",
-    "pushedAt": "2026-09-29T11:01:59Z",
-    "lastSyncedAt": "2026-12-29T01:45:10.223Z",
-    "archived": false,
-    "licenseStatus": "declared",
-    "metadataError": "GitHub 404: Not Found"
-  },
-  {
     "id": "aarzhaev:jevtok-ts",
     "name": "jevtok-ts",
     "repoId": 1391122124,
@@ -66909,7 +65444,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "**No Python, network calls, API keys, native extensions, or runtime dependencies.** Vocabulary and lookup tables ship inside the package. Ordinary `o200k_base` tokenization is not interchangeable with Jev: `evidence` is three tokens and `2024` is four.",
+    "plainSummaryEn": "No Python, network calls, API keys, native extensions, or runtime dependencies. Vocabulary and lookup tables ship inside the package. Ordinary `o200k_base` tokenization is not interchangeable with Jev: `evidence` is three tokens and `2024` is four.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -67481,7 +66016,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Benchmarks for **Jev** on **480 authored general Persian questions** and a\n**24-excerpt classical Persian poetry pilot** (48 main questions plus 48 controls).\nRelated general questions are batched; poetry questions run individually. Raw\nresponses are saved and answers are scored locally, without a runtime model judge.\nThe general benchmark's historical Laya comparison is retained below.",
+    "plainSummaryEn": "Benchmarks for Jev on 480 authored general Persian questions and a 24-excerpt classical Persian poetry pilot (48 main questions plus 48 controls). Related general questions are batched; poetry questions run individually. Raw responses are saved and answers are scored locally, without a runtime model judge. The general benchmark's historical Laya comparison is retained below.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -67619,81 +66154,6 @@
     "lastSyncedAt": "2027-01-01T06:07:59.735Z",
     "archived": false,
     "licenseStatus": "declared"
-  },
-  {
-    "id": "rajmeet:jev-phone",
-    "name": "jev-phone",
-    "repoId": 1382914583,
-    "author": "Rajmeet",
-    "url": "https://github.com/Rajmeet/jev-phone",
-    "category": "SDK & Decision Frameworks",
-    "plainSummary": "jev-phone：由业务代码定义问题，客户端负责提交 Jev 请求并解析结构化结果。",
-    "jevDecisionPoint": "由业务代码定义问题，客户端负责提交 Jev 请求并解析结构化结果。",
-    "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
-    "highlightBenefit": "在现有程序中复用接入代码，减少重复处理接口细节。",
-    "highlightBenefitEn": "Adds structured choices or scores to the workflow; performance and cost benefits have not been independently verified.",
-    "tags": [
-      "multilanguage-sdk",
-      "typed-decisions"
-    ],
-    "summarySource": "readme-extractive",
-    "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
-    "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Drive a phone with a model that never writes a word. TypeSafe's Jev picks each action, phone-use runs it on iOS and Android.",
-    "enrichment": {
-      "issueTextTrusted": true,
-      "ai": {
-        "attempted": false,
-        "status": "circuit-open",
-        "requestedFields": [
-          "plainSummary"
-        ],
-        "circuitReason": "http-error",
-        "httpStatus": 404
-      },
-      "plainSummary": {
-        "source": "rules"
-      },
-      "plainSummaryEn": {
-        "source": "repo-description"
-      }
-    },
-    "stars": 4,
-    "forks": 0,
-    "openIssues": 0,
-    "license": "MIT",
-    "createdAt": "2026-09-23T06:51:31Z",
-    "lastCommitAt": "2026-09-24T18:43:31Z",
-    "headSha": "d0d67424ca004ae128f14bdb91a55b3420317e95",
-    "metadataFetchedAt": "2026-10-02T22:39:48.604Z",
-    "metadataStatus": "unavailable",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/44134824?v=4",
-    "verificationStatus": "integration-detected",
-    "runtimeVerified": false,
-    "discoveredAt": "2026-09-28T13:24:32.546Z",
-    "evidence": [
-      {
-        "url": "https://github.com/Rajmeet/jev-phone/blob/d0d67424ca004ae128f14bdb91a55b3420317e95/src/jev.ts",
-        "note": "自动发现的 Jev 集成证据"
-      }
-    ],
-    "sourceVerification": {
-      "method": "bounded-source-heuristic",
-      "sha": "d0d67424ca004ae128f14bdb91a55b3420317e95",
-      "files": [
-        {
-          "path": "src/jev.ts",
-          "url": "https://github.com/Rajmeet/jev-phone/blob/d0d67424ca004ae128f14bdb91a55b3420317e95/src/jev.ts",
-          "hash": "d95209652ca9bc5f0f497e394e932ea37f4282ea6de5861af1db921dda36e988"
-        }
-      ]
-    },
-    "sourceHash": "d95209652ca9bc5f0f497e394e932ea37f4282ea6de5861af1db921dda36e988",
-    "updatedAt": "2026-09-30T11:43:34Z",
-    "pushedAt": "2026-09-24T18:43:32Z",
-    "lastSyncedAt": "2026-10-02T22:39:48.604Z",
-    "archived": false,
-    "metadataError": "GitHub 404: Not Found"
   },
   {
     "id": "dirien:jev-router",
@@ -67870,7 +66330,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Unofficial Go client for TypeSafe's System One API  and its model, Jev.",
+    "plainSummaryEn": "Unofficial Go client for TypeSafe's System One API and its model, Jev.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -68349,7 +66809,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "The public site replays **17 real, recorded Jev evaluations** of fictional support cases. It starts with a false shipping guarantee that scored **15.1%**, alongside a correct control that scored **95.5%**. You can inspect raw requests and responses, adjust decision rules, and see why a five-pair candidate fails a release gate.",
+    "plainSummaryEn": "The public site replays 17 real, recorded Jev evaluations of fictional support cases. It starts with a false shipping guarantee that scored 15.1%, alongside a correct control that scored 95.5%. You can inspect raw requests and responses, adjust decision rules, and see why a five-pair candidate fails a release gate.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -68657,7 +67117,7 @@
     "author": "lookski",
     "url": "https://github.com/lookski/openjev",
     "category": "CLI & Pipelines",
-    "plainSummary": "Jev (TypeSafe AI, 2026 年 9 月) 让 \"决策模型\" 一词刷屏: 发送一段状态 (state) + 若干类型化问题, 返回**带校准概率的类型安全答案** —— 不生成文本, 没有幻觉, 70–500 ms 延迟.",
+    "plainSummary": "Jev (TypeSafe AI, 2026 年 9 月) 让 \"决策模型\" 一词刷屏: 发送一段状态 (state) + 若干类型化问题, 返回带校准概率的类型安全答案 —— 不生成文本, 没有幻觉, 70–500 ms 延迟.",
     "jevDecisionPoint": "对输入文本做分类或打分，交给本地规则继续处理。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把语义判断接到已有的命令行工作流。",
@@ -68733,7 +67193,7 @@
     "author": "laihenyi",
     "url": "https://github.com/laihenyi/pi-Jev-browser",
     "category": "Browser & OS Action",
-    "plainSummary": "八個工具裡有七個驅動一個隔離的 Playwright Chromium。第八個 `jev_desktop` 透過\n輔助使用樹（accessibility tree）驅動一個 macOS 應用程式，用的是同一個迴圈與\n同一組守衛。迴圈不知道自己正在驅動哪一種表面：`src/loop.ts` 只依賴 `Driver`\n介面，不 import Playwright，所以瀏覽器、桌面與一個 in-memory 測試驅動可以互換。",
+    "plainSummary": "八個工具裡有七個驅動一個隔離的 Playwright Chromium。第八個 `jev_desktop` 透過 輔助使用樹（accessibility tree）驅動一個 macOS 應用程式，用的是同一個迴圈與 同一組守衛。迴圈不知道自己正在驅動哪一種表面：`src/loop.ts` 只依賴 `Driver` 介面，不 import Playwright，所以瀏覽器、桌面與一個 in-memory 測試驅動可以互換。",
     "jevDecisionPoint": "根据界面状态选择下一步动作或目标；本地执行器负责操作。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "让界面选择与执行分开，便于检查每一步。",
@@ -68968,7 +67428,7 @@
     "author": "punkcanyang",
     "url": "https://github.com/punkcanyang/hermes-jev-router",
     "category": "Routing & Cost Optimization",
-    "plainSummary": "1. **模型路由**：每轮调用前用 TypeSafe **Jev** 选模型（简单走便宜、复杂／工具重／长上下文走更强），失败或低置信回退主模型。\n2. **先裁再压**：上下文引擎 `trim_compress` 强制 **trim → compress**，禁止不裁直接压。",
+    "plainSummary": "1. 模型路由：每轮调用前用 TypeSafe Jev 选模型（简单走便宜、复杂／工具重／长上下文走更强），失败或低置信回退主模型。 2. 先裁再压：上下文引擎 `trim_compress` 强制 trim → compress，禁止不裁直接压。",
     "jevDecisionPoint": "给任务分类或评估难度，由本地策略决定模型与处理路径。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "按任务分配模型资源；具体成本收益需看项目测试。",
@@ -69056,7 +67516,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Prototype: AI-assisted NZQA marking from rubric criteria alone, using TypeSafe Jev for guardrails, criterion scores and confidence-based triage.  NOT ENDORSED BY NZQA - CONCEPT ONLY",
+    "plainSummaryEn": "Prototype: AI-assisted NZQA marking from rubric criteria alone, using TypeSafe Jev for guardrails, criterion scores and confidence-based triage. NOT ENDORSED BY NZQA - CONCEPT ONLY",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -69376,7 +67836,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "`glob` accepts one pattern or a newline-separated list. All matched files are\nreviewed together by default; `per-file: true` reviews each file independently.\nMissing inputs, malformed questions and ambiguous combinations fail before calls.",
+    "plainSummaryEn": "`glob` accepts one pattern or a newline-separated list. All matched files are reviewed together by default; `per-file: true` reviews each file independently. Missing inputs, malformed questions and ambiguous combinations fail before calls.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -70722,7 +69182,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Every demo lives in its own folder with its own README, dependencies and instructions. Most run\nwithout an API key in a clearly labelled `SIMULATED` mode; put `TYPESAFE_API_KEY=...` in the\ndemo folder's `.env` for live results.",
+    "plainSummaryEn": "Every demo lives in its own folder with its own README, dependencies and instructions. Most run without an API key in a clearly labelled `SIMULATED` mode; put `TYPESAFE_API_KEY=...` in the demo folder's `.env` for live results.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -70882,7 +69342,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "**An AI model drives a car through a real city, and you can watch every decision it makes.**",
+    "plainSummaryEn": "An AI model drives a car through a real city, and you can watch every decision it makes.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -71122,7 +69582,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Constructors build reusable questions locally. `Ask` calls Jev; `Resolve` applies\nyour confidence threshold locally. Choose thresholds using your own evaluation data.",
+    "plainSummaryEn": "Constructors build reusable questions locally. `Ask` calls Jev; `Resolve` applies your confidence threshold locally. Choose thresholds using your own evaluation data.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -71669,7 +70129,7 @@
     "author": "Eliot5566",
     "url": "https://github.com/Eliot5566/jev-arena",
     "category": "CLI & Pipelines",
-    "plainSummary": "**用白話英文寫一個格鬥機器人，讓 System One 模型每秒幫它做好幾次決定。**",
+    "plainSummary": "用白話英文寫一個格鬥機器人，讓 System One 模型每秒幫它做好幾次決定。",
     "jevDecisionPoint": "对输入文本做分类或打分，交给本地规则继续处理。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把语义判断接到已有的命令行工作流。",
@@ -71837,7 +70297,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Moderation for communities and apps: every message gets a probability for **spam, scam, harassment, nsfw,\noff-topic, self-harm, doxxing, sexual content involving minors**, and for **rules you write in plain English**.\nYou set the thresholds and the actions. Every decision is logged with its numbers.",
+    "plainSummaryEn": "Moderation for communities and apps: every message gets a probability for spam, scam, harassment, nsfw, off-topic, self-harm, doxxing, sexual content involving minors, and for rules you write in plain English. You set the thresholds and the actions. Every decision is logged with its numbers.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -72066,7 +70526,7 @@
     "author": "Afloat16",
     "url": "https://github.com/Afloat16/jev-mcp",
     "category": "MCP & Integrations",
-    "plainSummary": "`jev-mcp` 将 TypeSafe AI 的 Jev 决策模型暴露为 4 个保守、只读的 MCP 工具，\n用于**边界明确的概率决策**。",
+    "plainSummary": "`jev-mcp` 将 TypeSafe AI 的 Jev 决策模型暴露为 4 个保守、只读的 MCP 工具， 用于边界明确的概率决策。",
     "jevDecisionPoint": "通过工具接口提供选择、评分或概率判断。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "让现有 Agent 通过通用接口使用 Jev。",
@@ -72078,7 +70538,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "`jev-mcp` exposes TypeSafe AI's Jev decision model as four conservative,\nread-only MCP tools for **bounded probabilistic decisions**.",
+    "plainSummaryEn": "`jev-mcp` exposes TypeSafe AI's Jev decision model as four conservative, read-only MCP tools for bounded probabilistic decisions.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -72222,7 +70682,7 @@
     "author": "selmakcby",
     "url": "https://github.com/selmakcby/jev-kiyafet-bul",
     "category": "CLI & Pipelines",
-    "plainSummary": "jev-kiyafet-bul：对输入文本做分类或打分，交给本地规则继续处理。",
+    "plainSummary": "基于 TypeSafe Jev 的土耳其语自然语言服饰检索应用：Jev 负责意图与条件判断，本地代码负责过滤与排序。",
     "jevDecisionPoint": "对输入文本做分类或打分，交给本地规则继续处理。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把语义判断接到已有的命令行工作流。",
@@ -72234,7 +70694,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Kod yerleri: `lib/filtre.ts` (Adım 1), `lib/regex.ts`, `lib/daralt.ts`, `lib/sirala.ts` (Adım 2 + sıralama), `lib/ara.ts` (hat),\n`lib/jev.ts` (istemci), `lib/kota.ts`, `app/api/ara/route.ts`, `components/` (arayüz).",
+    "plainSummaryEn": "Natural-language clothing search app in Turkish using TypeSafe Jev for structured decisions alongside deterministic local filtering and ranking.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -73406,7 +71866,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "pijev turns Jev's option-order variations into a single averaged prediction, with\nBrier score and log loss guaranteed no worse than the average across the included\norderings. All permutations run in one `system_one` request. Keep the same calls\nand official response types; pijev handles the rest.",
+    "plainSummaryEn": "pijev turns Jev's option-order variations into a single averaged prediction, with Brier score and log loss guaranteed no worse than the average across the included orderings. All permutations run in one `system_one` request. Keep the same calls and official response types; pijev handles the rest.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -73887,7 +72347,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Jev answers typed multiple-choice questions with calibrated probabilities, but it never returns entity spans on its own. **JevSpan turns it into an entity recognizer.** It cuts text at punctuation, offers every candidate window to Jev as an option, verifies what Jev nominates, and then lets Jev settle the exact boundaries and type. Every entity comes back with a probability and a trace of the questions that produced it.",
+    "plainSummaryEn": "Jev answers typed multiple-choice questions with calibrated probabilities, but it never returns entity spans on its own. JevSpan turns it into an entity recognizer. It cuts text at punctuation, offers every candidate window to Jev as an option, verifies what Jev nominates, and then lets Jev settle the exact boundaries and type. Every entity comes back with a probability and a trace of the questions that produced it.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -74269,7 +72729,7 @@
     "author": "f-lombardo",
     "url": "https://github.com/f-lombardo/jev-php",
     "category": "CLI & Pipelines",
-    "plainSummary": "jev-php：对输入文本做分类或打分，交给本地规则继续处理。",
+    "plainSummary": "用于接入 TypeSafe JEV API 的开源 PHP 客户端库。",
     "jevDecisionPoint": "对输入文本做分类或打分，交给本地规则继续处理。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把语义判断接到已有的命令行工作流。",
@@ -74281,7 +72741,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "`ScoreAnswer::score` is a probability-weighted numeric score across the provided levels.",
+    "plainSummaryEn": "PHP client library for connecting to TypeSafe JEV APIs.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -74759,7 +73219,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Jev System one AI model, very fast decision making engine.  Jev AI will use input tokens but no output tokens",
+    "plainSummaryEn": "Jev System one AI model, very fast decision making engine. Jev AI will use input tokens but no output tokens",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -74897,87 +73357,6 @@
     "lastSyncedAt": "2027-01-01T19:43:25.899Z",
     "licenseStatus": "declared",
     "archived": false
-  },
-  {
-    "id": "satiricalguru:hinge-jev",
-    "name": "Hinge-Jev",
-    "repoId": 1381656069,
-    "author": "satiricalguru",
-    "url": "https://github.com/satiricalguru/Hinge-Jev",
-    "category": "Domain & Vertical Tools",
-    "plainSummary": "Hinge-Jev：评估业务状态，给出供本地规则参考的分类或风险分数。",
-    "jevDecisionPoint": "评估业务状态，给出供本地规则参考的分类或风险分数。",
-    "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
-    "highlightBenefit": "增加一组可记录、可对照的判断信号。",
-    "highlightBenefitEn": "Adds structured choices or scores to the workflow; performance and cost benefits have not been independently verified.",
-    "tags": [
-      "domain-workflows",
-      "typed-decisions"
-    ],
-    "summarySource": "readme-extractive",
-    "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
-    "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "🎯 A Jev-powered decision engine and visual studio that prices uncertainty and asks the question that matters.",
-    "enrichment": {
-      "issueTextTrusted": true,
-      "ai": {
-        "attempted": false,
-        "status": "circuit-open",
-        "requestedFields": [
-          "plainSummary"
-        ],
-        "circuitReason": "http-error",
-        "httpStatus": 404
-      },
-      "plainSummary": {
-        "source": "rules"
-      },
-      "plainSummaryEn": {
-        "source": "repo-description"
-      }
-    },
-    "stars": 3,
-    "forks": 0,
-    "openIssues": 0,
-    "license": {
-      "status": "identified",
-      "spdx": "MIT",
-      "name": "MIT License",
-      "url": "https://api.github.com/licenses/mit"
-    },
-    "createdAt": "2026-09-22T13:59:57Z",
-    "lastCommitAt": "2026-09-28T05:54:56Z",
-    "headSha": "9ba8870c658c76b94690efa614cf17a54f012d43",
-    "metadataFetchedAt": "2026-11-15T22:46:02.131Z",
-    "metadataStatus": "unavailable",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/227462757?v=4",
-    "verificationStatus": "integration-detected",
-    "runtimeVerified": false,
-    "discoveredAt": "2026-10-02T22:00:17.487Z",
-    "evidence": [
-      {
-        "url": "https://github.com/satiricalguru/Hinge-Jev/blob/9ba8870c658c76b94690efa614cf17a54f012d43/server/provider.ts",
-        "note": "自动发现的 Jev 集成证据"
-      }
-    ],
-    "sourceVerification": {
-      "method": "bounded-source-heuristic",
-      "sha": "9ba8870c658c76b94690efa614cf17a54f012d43",
-      "files": [
-        {
-          "path": "server/provider.ts",
-          "url": "https://github.com/satiricalguru/Hinge-Jev/blob/9ba8870c658c76b94690efa614cf17a54f012d43/server/provider.ts",
-          "hash": "ef3a665c01a022f97a7ccee3db418397ad80ed3d09d93528d18651030fc2bf88"
-        }
-      ]
-    },
-    "sourceHash": "ef3a665c01a022f97a7ccee3db418397ad80ed3d09d93528d18651030fc2bf88",
-    "updatedAt": "2026-10-08T06:13:18Z",
-    "pushedAt": "2026-09-28T05:54:56Z",
-    "lastSyncedAt": "2026-11-15T22:46:02.131Z",
-    "licenseStatus": "declared",
-    "archived": false,
-    "metadataError": "GitHub 404: Not Found"
   },
   {
     "id": "just-betr:jevtest",
@@ -75860,7 +74239,7 @@
     "author": "FlyPig23",
     "url": "https://github.com/FlyPig23/Codex_ChatGPT_JEV_Switch",
     "category": "CLI & Pipelines",
-    "plainSummary": "[智能切换设计文档](docs/routing.md) · [安全模型](docs/security.md)",
+    "plainSummary": "基于 codex-with-chatgpt 的分支，结合 TypeSafe Jev 与确定性规则决定 Codex 何时切换到网页版 ChatGPT 进行规划、调试或审查。",
     "jevDecisionPoint": "对输入文本做分类或打分，交给本地规则继续处理。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把语义判断接到已有的命令行工作流。",
@@ -75872,7 +74251,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "This project integrates Jev to provide structured decisions for its workflow. See the repository for implementation details.",
+    "plainSummaryEn": "Fork of codex-with-chatgpt using TypeSafe Jev and deterministic rules to decide when Codex hands off work to ChatGPT web and when it switches back.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -76099,7 +74478,7 @@
     "author": "FZ2000",
     "url": "https://github.com/FZ2000/android-jev",
     "category": "MCP & Integrations",
-    "plainSummary": "android-jev：通过工具接口提供选择、评分或概率判断。",
+    "plainSummary": "结合 MCP 服务器与 Skill，让 Agent 通过 ADB 借助 Jev 决策自然操控 Android 手机。",
     "jevDecisionPoint": "通过工具接口提供选择、评分或概率判断。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "让现有 Agent 通过通用接口使用 Jev。",
@@ -76111,7 +74490,7 @@
     "summarySource": "readme-extractive",
     "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
     "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "Whichever way it reaches the server, the key never appears in a state, a log, a run\nfolder or a transcript.",
+    "plainSummaryEn": "MCP server and skill enabling an agent to drive an Android phone over ADB using Jev decisions.",
     "enrichment": {
       "issueTextTrusted": true,
       "ai": {
@@ -76729,7 +75108,7 @@
     "author": "adamwdff",
     "url": "https://github.com/adamwdff/jev-gate",
     "category": "CLI & Pipelines",
-    "plainSummary": "在 **WorkBuddy / Hermes Agent** 里，**模型读你的提示词之前**，先让 Jev（TypeSafe System One 判定模型）花 ~1 秒对这次请求做一次结构化判定，把结论注入给主模型当路由提示。",
+    "plainSummary": "在 WorkBuddy / Hermes Agent 里，模型读你的提示词之前，先让 Jev（TypeSafe System One 判定模型）花 ~1 秒对这次请求做一次结构化判定，把结论注入给主模型当路由提示。",
     "jevDecisionPoint": "对输入文本做分类或打分，交给本地规则继续处理。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把语义判断接到已有的命令行工作流。",
@@ -76889,7 +75268,7 @@
     "author": "pochang6",
     "url": "https://github.com/pochang6/jev-buzzword-rush",
     "category": "CLI & Pipelines",
-    "plainSummary": "返しの文章を LLM に生成させると、体感速度は LLM の応答待ちで決まってしまいます。\nこのゲームでは、文章を一切生成しません。",
+    "plainSummary": "一款 25 秒 IT 热词小游戏，纯代码加 TypeSafe System One（Jev）判定驱动，不调用生成式 LLM。",
     "jevDecisionPoint": "对输入文本做分类或打分，交给本地规则继续处理。",
     "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
     "highlightBenefit": "把语义判断接到已有的命令行工作流。",
@@ -77037,83 +75416,6 @@
     "lastSyncedAt": "2027-01-01T19:44:46.850Z",
     "licenseStatus": "declared",
     "archived": false
-  },
-  {
-    "id": "charlie-wang-03:jev-testbench",
-    "name": "jev-testbench",
-    "repoId": 1381169944,
-    "author": "Charlie-Wang-03",
-    "url": "https://github.com/Charlie-Wang-03/jev-testbench",
-    "category": "Domain & Vertical Tools",
-    "plainSummary": "`jev-testbench` 是一个基于 Agentic Engineering 搭建的 Jev 模型简易实验台。",
-    "jevDecisionPoint": "评估业务状态，给出供本地规则参考的分类或风险分数。",
-    "jevDecisionPointEn": "Jev returns a structured decision for the local program; consult the source for the exact decision policy.",
-    "highlightBenefit": "增加一组可记录、可对照的判断信号。",
-    "highlightBenefitEn": "Adds structured choices or scores to the workflow; performance and cost benefits have not been independently verified.",
-    "tags": [
-      "domain-workflows",
-      "typed-decisions"
-    ],
-    "summarySource": "readme-extractive",
-    "claimStatus": "根据仓库简介与 README 自动提炼；决策机制为规则归类，待人工复核，未独立测试性能。",
-    "claimStatusEn": "Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.",
-    "plainSummaryEn": "`jev-testbench` is a lightweight Jev testbench built through **Agentic Engineering**.",
-    "enrichment": {
-      "issueTextTrusted": true,
-      "ai": {
-        "attempted": false,
-        "status": "not-needed",
-        "requestedFields": []
-      },
-      "plainSummary": {
-        "source": "readme"
-      },
-      "plainSummaryEn": {
-        "source": "readme"
-      }
-    },
-    "stars": 1,
-    "forks": 0,
-    "openIssues": 0,
-    "license": {
-      "status": "identified",
-      "spdx": "MIT",
-      "name": "MIT License",
-      "url": "https://api.github.com/licenses/mit"
-    },
-    "createdAt": "2026-09-22T09:05:41Z",
-    "lastCommitAt": "2026-10-12T03:19:19Z",
-    "headSha": "44463f065f3cfb4ec4ae3001707385d24e09733d",
-    "metadataFetchedAt": "2026-11-16T05:47:11.616Z",
-    "metadataStatus": "unavailable",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/133667618?v=4",
-    "verificationStatus": "integration-detected",
-    "runtimeVerified": false,
-    "discoveredAt": "2026-10-02T22:00:17.487Z",
-    "evidence": [
-      {
-        "url": "https://github.com/Charlie-Wang-03/jev-testbench/blob/dfaa856507e88091e3f00c5328f78dbacc1922e2/src/jev_lab/client.py",
-        "note": "自动发现的 Jev 集成证据"
-      }
-    ],
-    "sourceVerification": {
-      "method": "bounded-source-heuristic",
-      "sha": "dfaa856507e88091e3f00c5328f78dbacc1922e2",
-      "files": [
-        {
-          "path": "src/jev_lab/client.py",
-          "url": "https://github.com/Charlie-Wang-03/jev-testbench/blob/dfaa856507e88091e3f00c5328f78dbacc1922e2/src/jev_lab/client.py",
-          "hash": "1f81080c2b044a2f35564e781d7fab40c9ca24ab51ad7f84e21745129154ef3c"
-        }
-      ]
-    },
-    "sourceHash": "1f81080c2b044a2f35564e781d7fab40c9ca24ab51ad7f84e21745129154ef3c",
-    "updatedAt": "2026-10-12T03:19:23Z",
-    "pushedAt": "2026-10-12T03:19:21Z",
-    "lastSyncedAt": "2026-11-16T05:47:11.616Z",
-    "licenseStatus": "declared",
-    "archived": false,
-    "metadataError": "GitHub 404: Not Found"
   },
   {
     "id": "samratduttaofficial:watersheep",
@@ -77581,97 +75883,6 @@
         }
       ]
     }
-  },
-  {
-    "id": "bojansandhaus:jev-home-assistant-sentinel",
-    "pinned": false,
-    "name": "jev-home-assistant-sentinel",
-    "author": "bojansandhaus",
-    "url": "https://github.com/bojansandhaus/jev-home-assistant-sentinel",
-    "repo": "bojansandhaus/jev-home-assistant-sentinel",
-    "repoId": 1377448413,
-    "category": "Security & Guardrails",
-    "plainSummary": "面向 Home Assistant 智能家居系统的安全哨兵，以 Jev 链式适配器对自动化动作进行策略审查与状态确定性校验。",
-    "plainSummaryEn": "A safety boundary for AI-assisted Home Assistant decisions, pairing explicit policy checks with chained Jev decision adapters.",
-    "plainSummaryJa": "Home Assistant 向けの安全ガードレール。Jev アダプターチェーンを用いて自動化アクションのポリシー審査と決定論的検証を行う。",
-    "plainSummaryKo": "Home Assistant 스마트홈을 위한 안전 경계로, Jev 어댑터 체인을 통해 자동화 작업에 대한 정책 검토와 결정론적 상태 검증을 수행합니다.",
-    "jevDecisionPoint": "在执行高危家居动作前，由 Jev 对当前设备状态、指令危险度及策略符合性给出类型化二元准入（Noul）与评分判定。",
-    "jevDecisionPointEn": "Evaluates device states, command risks, and policy conformance with Jev Noul decisions and scores before executing sensitive actions.",
-    "jevDecisionPointJa": "危険な家電操作を実行する前に、Jev が機器状態とリスクを評価して型付き Noul 判定およびスコア判定を行う。",
-    "jevDecisionPointKo": "민감한 기기 제어 동작 전 Jev가 장치 상태, 위험도 및 정책 적합성을 평가하여 형식화 Noul 및 점수 판정을 내립니다.",
-    "highlightBenefit": "为可能造成物理危险的智能家居控制提供低延迟、防越狱的确定性安全屏障。",
-    "highlightBenefitEn": "Provides a low-latency, tamper-resistant safety boundary for smart home actions that could cause physical real-world hazards.",
-    "highlightBenefitJa": "物理的な事故につながりかねないスマートホーム操作に対し、低遅延で堅牢な決定論的セーフティネットを提供する。",
-    "highlightBenefitKo": "물리적 위험을 유발할 수 있는 스마트홈 제어 동작에 대해 저지연의 견고한 안전 방벽을 제공합니다.",
-    "tags": [
-      "security-guardrails",
-      "domain-workflows",
-      "typed-decisions"
-    ],
-    "stars": 1,
-    "forks": 0,
-    "openIssues": 0,
-    "license": {
-      "status": "identified",
-      "spdx": "MIT",
-      "name": "MIT License",
-      "url": "https://api.github.com/licenses/mit"
-    },
-    "licenseStatus": "confirmed",
-    "createdAt": "2026-09-19T17:38:41Z",
-    "updatedAt": "2026-10-09T16:01:24Z",
-    "pushedAt": "2026-10-09T16:02:29Z",
-    "lastCommitAt": "2026-10-09T16:01:18Z",
-    "lastSyncedAt": "2026-11-05T14:34:18.938Z",
-    "metadataFetchedAt": "2026-11-05T14:34:18.938Z",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/114113320?v=4",
-    "language": "Python",
-    "topics": [
-      "custom-integration",
-      "decision-model",
-      "home-assistant",
-      "jev",
-      "safety"
-    ],
-    "archived": false,
-    "headSha": "b9de920be05360c6fac0db3e7186c7148cdb74d6",
-    "sourceUrl": "https://github.com/bojansandhaus/jev-home-assistant-sentinel/blob/49a7eb63ac2a1713c5ce01e7df34171dca102e97/sentinel/jev.py",
-    "sourcePath": "sentinel/jev.py",
-    "evidenceLines": [
-      1,
-      30
-    ],
-    "verificationStatus": "source-verified",
-    "runtimeVerified": false,
-    "metadataStatus": "unavailable",
-    "summarySource": "human-reviewed",
-    "claimStatus": "已核对 sentinel/jev.py 中对 Jev API 的多后端适配器与链式回退实现；本站未连接实际 Home Assistant 实例。",
-    "claimStatusEn": "Chained Jev adapters and policy verification reviewed in sentinel/jev.py; live Home Assistant instances were not connected.",
-    "claimStatusJa": "sentinel/jev.py における Jev アダプター群およびチェーン実装を確認済み。実機連携テストは行っていません。",
-    "claimStatusKo": "sentinel/jev.py의 Jev 어댑터 체인 및 정책 검증 구현을 확인했습니다. 실제 Home Assistant 연동 테스트는 수행하지 않았습니다.",
-    "evidence": [
-      {
-        "url": "https://github.com/bojansandhaus/jev-home-assistant-sentinel/blob/49a7eb63ac2a1713c5ce01e7df34171dca102e97/sentinel/jev.py",
-        "note": "固定版本源码：多适配器 Jev 决策层（OpenRouterJev, ClefJev, LayaJev, ChainedJev）"
-      },
-      {
-        "url": "https://github.com/bojansandhaus/jev-home-assistant-sentinel/blob/49a7eb63ac2a1713c5ce01e7df34171dca102e97/README.md",
-        "note": "固定版本 README：智能家居 Home Assistant 的确定性安全防护网"
-      }
-    ],
-    "sourceReviewedAt": "2026-10-09T08:29:56.750Z",
-    "sourceVerification": {
-      "method": "source-review",
-      "sha": "49a7eb63ac2a1713c5ce01e7df34171dca102e97",
-      "reviewedAt": "2026-10-09T08:29:56.750Z",
-      "files": [
-        {
-          "path": "sentinel/jev.py",
-          "url": "https://github.com/bojansandhaus/jev-home-assistant-sentinel/blob/49a7eb63ac2a1713c5ce01e7df34171dca102e97/sentinel/jev.py"
-        }
-      ]
-    },
-    "metadataError": "GitHub 404: Not Found"
   },
   {
     "id": "kyaulabs:kairos",
