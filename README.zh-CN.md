@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Mentioned in Awesome" /></a>
   <a href="https://logicrw.github.io/awesome-jev-projects/"><img src="https://img.shields.io/badge/Live%20Radar-logicrw.github.io-d7fa91?style=flat-square&labelColor=1a201a&logo=safari" alt="Live Radar" /></a>
-  <a href="#分类"><img src="https://img.shields.io/badge/Curated%20Projects-873%2B-2563eb?style=flat-square" alt="Projects Count" /></a>
+  <a href="#分类"><img src="https://img.shields.io/badge/Curated%20Projects-877%2B-2563eb?style=flat-square" alt="Projects Count" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-d97706.svg?style=flat-square" alt="License: MIT" /></a>
   <a href="https://github.com/logicrw/awesome-jev-projects/issues/new?template=project.yml"><img src="https://img.shields.io/badge/Submissions-via%20Issue-16a34a.svg?style=flat-square" alt="Submissions via Issue" /></a>
 </p>
@@ -32,7 +32,7 @@
 **TypeSafe Jev（System 1）** 是专门针对离散选择、连续打分与概率优化的百毫秒级决策模型：
 - ⚡ **百毫秒内极速返回**：50–100ms 快速完成判定，保障 Agent 主循环高频敏捷。
 - 🎯 **原生确定性输出**：原生支持 `Choice`（多选一）、`Score`（打分）与 `Noul`（二元逻辑与概率），免去易碎的正则提取。
-- 🛡️ **严格拒绝概念炒作**：按材料收录 **873+** 个项目与资源，覆盖 17 个用途分类，并区分材料说明与实现证据。
+- 🛡️ **严格拒绝概念炒作**：按材料收录 **877+** 个项目与资源，覆盖 17 个用途分类，并区分材料说明与实现证据。
 
 ### 📊 架构分工对比：System 1 (Jev) vs System 2 (大推理模型)
 
@@ -50,7 +50,7 @@
 - ⚡ **毫秒级吸顶搜索与浮动过滤**：即便页面下滑，也可随时唤出浮动分类面板，支持多标签一键点选过滤。
 - 🔍 **固定版本材料**：查看条目关联的源码、SQL、文档或示例，并按条目标注的审查依据理解结论。
 
-> **[搜索与筛选 ↗](https://logicrw.github.io/awesome-jev-projects/)** · **873 个精选项目**
+> **[搜索与筛选 ↗](https://logicrw.github.io/awesome-jev-projects/)** · **877 个精选项目**
 
 由社区维护的 Jev 项目与资源目录，收录集成、基准测试、开发工具、研究与学习材料，并逐条展示关系、审查依据和许可事实。
 
@@ -86,9 +86,9 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
 - [上下文与记忆 (43)](https://logicrw.github.io/awesome-jev-projects/categories/context-gc-filter/)
 - [音乐与界面创作 (26)](https://logicrw.github.io/awesome-jev-projects/categories/creative-tools/)
 - [数据与搜索 (52)](https://logicrw.github.io/awesome-jev-projects/categories/data-search/)
-- [决策工具 (42)](https://logicrw.github.io/awesome-jev-projects/categories/decision-tools/)
-- [行业应用 (98)](https://logicrw.github.io/awesome-jev-projects/categories/domain-vertical-tools/)
-- [评测与观测 (32)](https://logicrw.github.io/awesome-jev-projects/categories/evaluation-observability/)
+- [决策工具 (43)](https://logicrw.github.io/awesome-jev-projects/categories/decision-tools/)
+- [行业应用 (99)](https://logicrw.github.io/awesome-jev-projects/categories/domain-vertical-tools/)
+- [评测与观测 (34)](https://logicrw.github.io/awesome-jev-projects/categories/evaluation-observability/)
 - [游戏与实时决策 (57)](https://logicrw.github.io/awesome-jev-projects/categories/high-frequency-simulation/)
 - [MCP 与集成 (56)](https://logicrw.github.io/awesome-jev-projects/categories/mcp-integrations/)
 - [模型路由与降本 (70)](https://logicrw.github.io/awesome-jev-projects/categories/routing-cost-optimization/)
@@ -192,15 +192,15 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
   - **这个项目的用途**: 让界面选择与执行分开，便于检查每一步。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/jiangkoumo/ego-jev/) · 许可证: MIT
 
-- [**CUA-JEV**](https://github.com/ZJU-REAL/CUA-JEV) — CUA-JEV是一个开源参考框架，任务适配器把浏览器、桌面UI、办公应用、终端或文件系统的结构化状态转为合法、可执行、可验证的候选动作，由Jev选择具体动作及其执行通道，再由框架守卫执行、验证结果状态并继续观察，首版包含四个经Windows验证的工作流示例。
-  - **Jev 在此条目的作用**: Jev 在每一步根据结构化观察从合法的 意图×执行通道 候选动作中选择一个最优动作ID及其执行路由。
-  - **这个项目的用途**: 让界面选择与执行分开，便于检查每一步。
-  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/zju-real/cua-jev/) · 许可证: 自定义许可
-
 - [**jev-macos-loop**](https://github.com/jcpsimmons/jev-macos-loop) — 在 Mac 本地识别屏幕文字和控件，把文字选项交给 Jev，再点击它选中的元素。
   - **Jev 在此条目的作用**: Jev 从本地视觉、OCR 与无障碍标签组成的有限元素列表中选择；坐标和输入执行留在 Mac。
   - **这个项目的用途**: 让原生界面点击使用可枚举目标，并在执行前复核焦点与元素状态。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/jcpsimmons/jev-macos-loop/) · 许可证: AGPL-3.0
+
+- [**CUA-JEV**](https://github.com/ZJU-REAL/CUA-JEV) — CUA-JEV是一个开源参考框架，任务适配器把浏览器、桌面UI、办公应用、终端或文件系统的结构化状态转为合法、可执行、可验证的候选动作，由Jev选择具体动作及其执行通道，再由框架守卫执行、验证结果状态并继续观察，首版包含四个经Windows验证的工作流示例。
+  - **Jev 在此条目的作用**: Jev 在每一步根据结构化观察从合法的 意图×执行通道 候选动作中选择一个最优动作ID及其执行路由。
+  - **这个项目的用途**: 让界面选择与执行分开，便于检查每一步。
+  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/zju-real/cua-jev/) · 许可证: 自定义许可
 
 - [**jev-ego**](https://github.com/romaluev/jev-ego) — 面向 ego lite 的浏览器 Agent，把页面可操作元素编号后交给 Jev 选择下一步。
   - **Jev 在此条目的作用**: Jev 在一次请求中选择操作及目标；需要自由文本时使用单独的文字辅助模型。
@@ -698,6 +698,11 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
   - **这个项目的用途**: 把语义判断接到已有的命令行工作流。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/dsaad68/fuzzy-jev/) · 许可证: MIT
 
+- [**jev-browser-skill**](https://github.com/wanghai673/jev-browser-skill) — ⚡ 快速浏览器 Skill：Jev 驱动，Codex 即用。连续执行、预置输入，一句话启动浏览器任务。
+  - **Jev 在此条目的作用**: 对输入文本做分类或打分，交给本地规则继续处理。
+  - **这个项目的用途**: 把语义判断接到已有的命令行工作流。
+  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/wanghai673/jev-browser-skill/) · 许可证: MIT
+
 - [**jev-cli**](https://github.com/jtsang4/jev-cli) — 在终端里问 Jev 判断题。输入文本或 JSON，再给出分类、是非或评分问题，拿回脚本能直接读取的 JSON。
   - **Jev 在此条目的作用**: 针对同一份输入做分类、真假判断和分级评分，返回选项及其概率。
   - **这个项目的用途**: 能接收标准输入，把语义校验接进已有脚本和 CI；支持直连 TypeSafe 或走 Vercel 网关。
@@ -757,11 +762,6 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
   - **Jev 在此条目的作用**: 对输入文本做分类或打分，交给本地规则继续处理。
   - **这个项目的用途**: 把语义判断接到已有的命令行工作流。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/wellkilo/codex-jev-preflight/) · 许可证: MIT
-
-- [**jev-browser-skill**](https://github.com/wanghai673/jev-browser-skill) — ⚡ 快速浏览器 Skill：Jev 驱动，Codex 即用。连续执行、预置输入，一句话启动浏览器任务。
-  - **Jev 在此条目的作用**: 对输入文本做分类或打分，交给本地规则继续处理。
-  - **这个项目的用途**: 把语义判断接到已有的命令行工作流。
-  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/wanghai673/jev-browser-skill/) · 许可证: MIT
 
 - [**jev-for-splunk**](https://github.com/sispehar/jev-for-splunk) — jev-for-splunk：对输入文本做分类或打分，交给本地规则继续处理。
   - **Jev 在此条目的作用**: 对输入文本做分类或打分，交给本地规则继续处理。
@@ -960,15 +960,15 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
   - **这个项目的用途**: 把自然语言目标对应到可以查看的图谱路径。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/neo4jev/) · 许可证: MIT
 
-- [**jev-code**](https://github.com/devagrawal09/jev-code) — 给编程 Agent 提供代码定位、改动意图检查、测试失败整理和审查意见分流。
-  - **Jev 在此条目的作用**: 在固定工作流中选择任务，对有限的 diff、代码或日志片段做结构化判断。
-  - **这个项目的用途**: 返回下一步可检查的线索，同时说明未检查的范围。
-  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/devagrawal09/jev-code/) · 许可证: MIT
-
 - [**jevgrep**](https://github.com/nassim-arifette/jevgrep) — JevGrep 是一个基于 Jev 的语义代码搜索工具，可通过 CLI 或 MCP 按行为描述查找代码，并返回带文件路径和行号的原文片段。
   - **Jev 在此条目的作用**: Jev 对每个代码片段是否语义匹配自然语言查询进行 Noul 评分排序，以决定返回哪些源码摘录。
   - **这个项目的用途**: 让现有 Agent 通过通用接口使用 Jev。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/nassim-arifette/jevgrep/) · 许可证: MIT
+
+- [**jev-code**](https://github.com/devagrawal09/jev-code) — 给编程 Agent 提供代码定位、改动意图检查、测试失败整理和审查意见分流。
+  - **Jev 在此条目的作用**: 在固定工作流中选择任务，对有限的 diff、代码或日志片段做结构化判断。
+  - **这个项目的用途**: 返回下一步可检查的线索，同时说明未检查的范围。
+  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/devagrawal09/jev-code/) · 许可证: MIT
 
 - [**Blink**](https://github.com/ellipsis-dev/blink) — 用自然语言查找文件：多个 walker 沿目录树逐层搜索。
   - **Jev 在此条目的作用**: Jev 评估文件和目录名的相关概率，程序据此分配 walker。
@@ -1652,6 +1652,14 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
   - **这个项目的用途**: 把接入想法、问题设计与验证方法放在一起。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/altryne/jevify/) · 许可证: MIT
 
+- [**jevalt**](https://github.com/mertkayacs/jevalt) — 独立开源的 Jev /v1/systemone 兼容本地推理服务，面向英、土、德三语 4B 开源决策模型，源码实证支持 llama.cpp（GGUF）与 transformers 后端并输出各选项概率。
+  - **条目类型**: 开发工具
+  - **Jev 关系**: 含 Jev 实现
+  - **审查依据**: 实现材料
+  - **Jev 在此条目的作用**: 在 src/jevalt/server.py 与 engine.py 中实现兼容 TypeSafe /v1/systemone 契约的 HTTP 服务，并通过 llama.cpp 或 transformers 后端读取决策标记 logit 计算选项概率。
+  - **这个项目的用途**: 材料已绑定固定版本；收录不代表独立运行或性能验证。
+  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/mertkayacs/jevalt/) · 许可证: Apache-2.0
+
 - [**jev-belay**](https://github.com/valentynkit/jev-belay) — Claude Code 的 Stop 钩子：本地先看本轮是否改过文件、是否已有通过的检查，只有这时才问 Jev 结束语是不是未经核实的完成声明。
   - **Jev 在此条目的作用**: 四个问题：结束语是否声称完成、是否声称检查已通过、该任务是否值得跑检查，以及 complete / partial / blocked / other。
   - **这个项目的用途**: 有通过的检查就不发请求；出错则放行，避免钩子把会话卡死。
@@ -1695,7 +1703,7 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
 - [**Jev-chat-assistant**](https://github.com/QCJLchina/Jev-chat-assistant) — Jev辅助判断的对话聊天助手
   - **Jev 在此条目的作用**: 把任务状态交给 Jev，返回供本地程序使用的结构化判断；具体策略请查看来源。
   - **这个项目的用途**: 把选择和打分接进现有程序；暂无可核验的性能对照。
-  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/qcjlchina/jev-chat-assistant/) · 许可证: MIT
+  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/qcjlchina/jev-chat-assistant/) · 许可证: 自定义许可
 
 - [**Jev-in-the-Loop**](https://github.com/Tongyun1/Jev-in-the-Loop) — \*\*Jev-in-the-Loop 致力于研究如何用 Jev 加速各类需要 LLM 做决策的任务。\*\* 从选择下一步操作，到推进一段工作流，我们探索把 Jev 引入决策循环，让智能体从理解意图更快地走向完成任务。
   - **Jev 在此条目的作用**: 把任务状态交给 Jev，返回供本地程序使用的结构化判断；具体策略请查看来源。
@@ -1915,15 +1923,15 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
   - **这个项目的用途**: 增加一组可记录、可对照的判断信号。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/tomerglick57/jevstiller/) · 许可证: Apache-2.0
 
-- [**Jev-Trades**](https://github.com/zadescoxp/Jev-Trades) — 用实时加密货币行情练习模拟交易。Jev 给出交易判断，面板展示虚拟仓位和技术指标，不连真实下单接口。
-  - **Jev 在此条目的作用**: 读取已完成的分钟 K 线与技术指标，对启用的资产返回结构化交易判断；Python 按置信度和仓位限制更新模拟账户。
-  - **这个项目的用途**: 把行情、模型信号和模拟持仓放在一起观察，便于检查决策过程。
-  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/zadescoxp/jev-trades/) · 许可证: Apache-2.0
-
 - [**HA-Jev**](https://github.com/AboveColin/HA-Jev) — 把 Jev 的判断变成 Home Assistant 传感器，例如检查衣服是否洗完后一直没取。
   - **Jev 在此条目的作用**: 读取选定设备与实体状态，返回概率、选项或分数，再由配置阈值触发自动化。
   - **这个项目的用途**: 把自然语言条件接入已有的传感器、通知和场景。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/abovecolin/ha-jev/) · 许可证: MIT
+
+- [**Jev-Trades**](https://github.com/zadescoxp/Jev-Trades) — 用实时加密货币行情练习模拟交易。Jev 给出交易判断，面板展示虚拟仓位和技术指标，不连真实下单接口。
+  - **Jev 在此条目的作用**: 读取已完成的分钟 K 线与技术指标，对启用的资产返回结构化交易判断；Python 按置信度和仓位限制更新模拟账户。
+  - **这个项目的用途**: 把行情、模型信号和模拟持仓放在一起观察，便于检查决策过程。
+  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/zadescoxp/jev-trades/) · 许可证: Apache-2.0
 
 - [**Working-Memory-Jev**](https://github.com/AustinAWay/Working-Memory-Jev) — 这是一个在本地运行的教学辅助工具，它使用 Jev API 分析英语教学文本在各阅读步骤中的主动分组、来源连接和需求变化，并与1–5槽位预算进行比较。
   - **Jev 在此条目的作用**: Jev 对文本熟悉度、激活/背景状态、分组和关系归属做出有界选择，以估计每一步的记忆负荷。
@@ -1982,6 +1990,14 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
   - **Jev 在此条目的作用**: 海龟汤推理游戏，代码中实现 JevClient 调用 Jev 判定玩家提问与还原结果，含真实端到端测试。
   - **这个项目的用途**: 材料已绑定固定版本；收录不代表独立运行或性能验证。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/zerotang05/situation-puzzle/) · 许可证: 自定义许可
+
+- [**VerdictAD-Jev-AD**](https://github.com/sgstq0811/VerdictAD-Jev-AD) — 基于本地 Clef-Flash 9B 视觉决策模型的免训练少样本工业异常检测优化框架，利用 Noul 二元判决细化图像与像素级异常分数（不使用托管 TypeSafe Jev API）。
+  - **条目类型**: 研究
+  - **Jev 关系**: 含 Jev 实现
+  - **审查依据**: 实现材料
+  - **Jev 在此条目的作用**: 在 verdictad/decider.py 中构造 type 为 noul 的结构化视觉问题，直接提取缺陷 true/false logit，通过 GVR 与 LVR 融合进工业异常检测器。
+  - **这个项目的用途**: 材料已绑定固定版本；收录不代表独立运行或性能验证。
+  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/sgstq0811/verdictad-jev-ad/) · 许可证: Apache-2.0
 
 - [**jev-bot**](https://github.com/bl888m/jev-bot) — 该项目把股票、加密货币和迷因币的市场状态输入 Jev，输出 BUY/SELL/HOLD/AVOID 决策并默认用纸面交易执行。
   - **Jev 在此条目的作用**: JEV根据市场状态在BUY/SELL/HOLD/AVOID四个固定选项中选择当前应执行的交易动作并返回校准概率。
@@ -2416,6 +2432,14 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
   - **这个项目的用途**: 提供原始响应、评分代码和分数据集结果，便于检查比较条件。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/anessbelbati/jev-rerank-bench/) · 许可证: MIT
 
+- [**jevoss**](https://github.com/mertkayacs/jevoss) — 面向任意 Jev 兼容 /v1/systemone 服务的开源评测与鲁棒性探针工具集，覆盖多套基准、选项重排与注入探针、温度/共形校准及配对 bootstrap 对比。
+  - **条目类型**: 基准测试
+  - **Jev 关系**: 含 Jev 实现
+  - **审查依据**: 实现材料
+  - **Jev 在此条目的作用**: 在 src/jevoss/runner.py 与 probes.py 中向任意 /v1/systemone 端点发送 Choice、Score 与 Noul 请求，量化准确率、校准误差及抗扰动稳定性。
+  - **这个项目的用途**: 材料已绑定固定版本；收录不代表独立运行或性能验证。
+  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/mertkayacs/jevoss/) · 许可证: Apache-2.0
+
 - [**jev-benchmark**](https://github.com/wondertwins/jev-benchmark) — 通过国际象棋和游戏 NPC 对话对象识别，测试 Jev 的选择与判断边界。
   - **Jev 在此条目的作用**: 在合法棋步中选择，或分别判断玩家话语是否在对某个 NPC 说。
   - **这个项目的用途**: 公开标注数据、原始请求响应与评测代码。
@@ -2475,6 +2499,14 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
   - **Jev 在此条目的作用**: 把选定记录交给 Jev，判断执行结论和证据是否充分，输出概率。
   - **这个项目的用途**: 显式触发才读取并发送记录；判断供参考，不替代实际测试。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/omni-/ask-jev/) · 许可证: MIT
+
+- [**decision-model-leaderboard**](https://github.com/huytieu/decision-model-leaderboard) — 作者自测的决策模型横向评测与选型工具，对比 TypeSafe Jev 1.14 与多个决策模型在公开数据集上的准确率与校准指标，并提供 CLI 与 MCP 服务。
+  - **条目类型**: 基准测试
+  - **Jev 关系**: 含 Jev 实现
+  - **审查依据**: 实现材料
+  - **Jev 在此条目的作用**: 在 bench/clients.py 与 bench/bench.py 中通过 OpenRouter /api/alpha/decisions 调用 typesafe/jev-1.14 执行 Noul、Choice 与 Score 评测任务。
+  - **这个项目的用途**: 材料已绑定固定版本；收录不代表独立运行或性能验证。
+  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/huytieu/decision-model-leaderboard/) · 许可证: MIT
 
 - [**foreman-jev**](https://github.com/Shifty-Eye-Games/foreman-jev) — 给 Codex 工人配一个 Jev 监督员。它评估进展，但完成前还必须跑程序员指定的验收命令。
   - **Jev 在此条目的作用**: 对工作状态和证据做进展与完成判断，本地运行验收命令并检查源码在验证期间是否变化。
@@ -2600,15 +2632,15 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
   - **这个项目的用途**: 同一条种子路线可比较两种控制器；紧急制动另有本地逻辑。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/vinilana/live-jev/) · 许可证: 未声明许可
 
-- [**jevscape**](https://github.com/Skyvern-AI/jevscape) — RuneBench 的 Jev 扩展，使用 rs-sdk 的有界动作目录驱动 RuneScape 游戏任务。
-  - **Jev 在此条目的作用**: 按游戏状态选择目标动作、当前 tick 干预与下一次询问间隔。
-  - **这个项目的用途**: 提供动作分布面板、运行记录和 burst/tick 两种控制方式。
-  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/skyvern-ai/jevscape/) · 许可证: 未声明许可
-
 - [**jev\_fsd**](https://github.com/BrendanH18/jev_fsd) — jev\_fsd：读取当前状态，在可用动作中做选择。
   - **Jev 在此条目的作用**: 读取当前状态，在可用动作中做选择。
   - **这个项目的用途**: 在连续交互中观察决策效果；频率依实际运行而定。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/brendanh18/jev_fsd/) · 许可证: MIT
+
+- [**jevscape**](https://github.com/Skyvern-AI/jevscape) — RuneBench 的 Jev 扩展，使用 rs-sdk 的有界动作目录驱动 RuneScape 游戏任务。
+  - **Jev 在此条目的作用**: 按游戏状态选择目标动作、当前 tick 干预与下一次询问间隔。
+  - **这个项目的用途**: 提供动作分布面板、运行记录和 burst/tick 两种控制方式。
+  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/skyvern-ai/jevscape/) · 许可证: 未声明许可
 
 - [**jevtown**](https://github.com/gaborishka/jevtown) — 把 Jev 的结构化判断接进程序；具体用途与决策流程请查看项目源码。
   - **Jev 在此条目的作用**: Jev 为每个 AI 人格决定对帖子的具体反应（滑过、点赞、转发、屏蔽、购买等）及曝光与追问的概率。
@@ -2690,6 +2722,11 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
   - **这个项目的用途**: 在高保真动力学模拟环境中对比 Jev、LLM 与经典控制器在连续动作决策上的表现。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/alperkartkaya/flightbench/) · 许可证: MIT
 
+- [**jev-claim-vs-measured**](https://github.com/Siim/jev-claim-vs-measured) — jev-claim-vs-measured：Jev根据市场状态特征对下一秒及15-60分钟价格涨跌给出买入/卖出方向概率决策。
+  - **Jev 在此条目的作用**: Jev根据市场状态特征对下一秒及15-60分钟价格涨跌给出买入/卖出方向概率决策。
+  - **这个项目的用途**: 增加一组可记录、可对照的判断信号。
+  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/siim/jev-claim-vs-measured/) · 许可证: 自定义许可
+
 - [**jev-factorio-agent**](https://github.com/CompleteDotTech/jev-factorio-agent) — 这是一个由 Jev 驱动的 Factorio Agent，Jev 负责目标和下一步行动等快速宏观决策，确定性代码负责游戏规则、选项过滤与执行。
   - **Jev 在此条目的作用**: Jev 负责快速宏观决策，包括目标选择、下一步行动和卡住检测。
   - **这个项目的用途**: 在连续交互中观察决策效果；频率依实际运行而定。
@@ -2704,11 +2741,6 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
   - **Jev 在此条目的作用**: Jev 负责将自然语言走棋意图解析为合法走法，并对走法的锐度、战略主题、王翼攻击风险和棋风人格维度进行打分与选择。
   - **这个项目的用途**: 把语义判断接到已有的命令行工作流。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/hemanth/jev-chess/) · 许可证: 未声明许可
-
-- [**jev-claim-vs-measured**](https://github.com/Siim/jev-claim-vs-measured) — jev-claim-vs-measured：Jev根据市场状态特征对下一秒及15-60分钟价格涨跌给出买入/卖出方向概率决策。
-  - **Jev 在此条目的作用**: Jev根据市场状态特征对下一秒及15-60分钟价格涨跌给出买入/卖出方向概率决策。
-  - **这个项目的用途**: 增加一组可记录、可对照的判断信号。
-  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/siim/jev-claim-vs-measured/) · 许可证: 自定义许可
 
 - [**jevTrader**](https://github.com/Nachom3/jevTrader) — 这是一个用 Rust 编写的高频交易程序，使用 Jev 作为决策模块。
   - **Jev 在此条目的作用**: Jev 根据实时市场状态对候选买单做出是否执行及如何交易的交易决策。
@@ -3018,6 +3050,11 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
   - **这个项目的用途**: 让现有 Agent 通过通用接口使用 Jev。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/demircigoksu/jev-netlify-mcp/) · 许可证: MIT
 
+- [**jevmod**](https://github.com/ohernandezdev/jevmod) — jevmod：通过工具接口提供选择、评分或概率判断。
+  - **Jev 在此条目的作用**: 通过工具接口提供选择、评分或概率判断。
+  - **这个项目的用途**: 让现有 Agent 通过通用接口使用 Jev。
+  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/ohernandezdev/jevmod/) · 许可证: MIT
+
 - [**mcp-server-jev**](https://github.com/MattiooFR/mcp-server-jev) — 该项目为 Codex、Claude 等 MCP 客户端提供 jev\_evaluate 工具，使用 Jev 对提供的文本进行分类、判断和打分。
   - **Jev 在此条目的作用**: 对调用方提供的 state 内容执行 noul 二值判断、choice 分类选择和 score 等级评分的类型化决策。
   - **这个项目的用途**: 让现有 Agent 通过通用接口使用 Jev。
@@ -3067,11 +3104,6 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
   - **Jev 在此条目的作用**: Jev 根据调用方提供的状态对 choice/score/noul 问题作出结构化判断，以支撑 ask、rank 与 verify 三类工具决策。
   - **这个项目的用途**: 让现有 Agent 通过通用接口使用 Jev。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/jbt95/jev-toolkit/) · 许可证: MIT
-
-- [**jevmod**](https://github.com/ohernandezdev/jevmod) — jevmod：通过工具接口提供选择、评分或概率判断。
-  - **Jev 在此条目的作用**: 通过工具接口提供选择、评分或概率判断。
-  - **这个项目的用途**: 让现有 Agent 通过通用接口使用 Jev。
-  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/ohernandezdev/jevmod/) · 许可证: MIT
 
 - [**mcp-router**](https://github.com/Amantux/mcp-router) — 基于 Jev System One 原语的开源 MCP 工具路由器，对海量 MCP 工具做去重与动态子集路由，支持边缘端或云端 Jev 端点决策。
   - **Jev 在此条目的作用**: 通过 Jev 的 Choice / Score / Noul 类型化问答与校准概率，在单次前向传播中从候选工具池中选择最匹配当前意图的工具。
@@ -3665,6 +3697,11 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
   - **这个项目的用途**: 可按应用选择同步或异步调用，同时保留可检查的错误信息。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/twister915/typesafe-ai/) · 许可证: Apache-2.0
 
+- [**hermes-jev-plugin**](https://github.com/ajensenwaud/hermes-jev-plugin) — 该插件为 Hermes Agent 提供四个基于 TypeSafe Jev 的决策工具，分别用于二元判断、选项路由、评分和批量评估。
+  - **Jev 在此条目的作用**: Jev 根据错误文本、代码 diff 或任务描述，对是否可重试、归属子系统、严重度等类型化问题返回带概率的结构化判定。
+  - **这个项目的用途**: 把选择和打分接进现有程序；暂无可核验的性能对照。
+  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/ajensenwaud/hermes-jev-plugin/) · 许可证: MIT
+
 - [**usejev**](https://github.com/ali-master/usejev) — usejev：由业务代码定义问题，客户端负责提交 Jev 请求并解析结构化结果。
   - **Jev 在此条目的作用**: 由业务代码定义问题，客户端负责提交 Jev 请求并解析结构化结果。
   - **这个项目的用途**: 在现有程序中复用接入代码，减少重复处理接口细节。
@@ -3674,11 +3711,6 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
   - **Jev 在此条目的作用**: 本地提供兼容 Jev 的 /v1/systemone 接口，为 Noul、Choice、Score 等结构化问题计算置信度概率。
   - **这个项目的用途**: 在本地运行兼容 Jev 接口的高性能决策服务，无需依赖闭源云端 API。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/samratduttaofficial/watersheep/) · 许可证: Apache-2.0
-
-- [**hermes-jev-plugin**](https://github.com/ajensenwaud/hermes-jev-plugin) — 该插件为 Hermes Agent 提供四个基于 TypeSafe Jev 的决策工具，分别用于二元判断、选项路由、评分和批量评估。
-  - **Jev 在此条目的作用**: Jev 根据错误文本、代码 diff 或任务描述，对是否可重试、归属子系统、严重度等类型化问题返回带概率的结构化判定。
-  - **这个项目的用途**: 把选择和打分接进现有程序；暂无可核验的性能对照。
-  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/ajensenwaud/hermes-jev-plugin/) · 许可证: MIT
 
 - [**jev-numeric**](https://github.com/Bring-AI/jev-numeric) — \*\*本质都是多叉决策树，十进制逐位解码是其中的十叉形式。\*\* 在对齐的十进制网格上，两种表示可以对应完全相同的分支与叶节点，只是提示词不同。数字是 \*\*Choice 选项\*\*，不是词表 token；选项概率由 Jev 直接返回。
   - **Jev 在此条目的作用**: Jev 在每层分支上做 Choice 选择，决定数值落在哪个子区间或下一位十进制数字是 0-9 中的哪一个。
@@ -3699,6 +3731,11 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
   - **Jev 在此条目的作用**: Jev 针对同一结构化 state 对每个 choice/noul/score 问题直接输出选项概率分布与最优答案。
   - **这个项目的用途**: 保留可编辑的组成部分与决策过程。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/getainode/jebadiah/) · 许可证: Apache-2.0
+
+- [**jev**](https://github.com/kataras/jev) — jev：由业务代码定义问题，客户端负责提交 Jev 请求并解析结构化结果。
+  - **Jev 在此条目的作用**: 由业务代码定义问题，客户端负责提交 Jev 请求并解析结构化结果。
+  - **这个项目的用途**: 在现有程序中复用接入代码，减少重复处理接口细节。
+  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/kataras/jev/) · 许可证: MIT
 
 - [**jev-android**](https://github.com/dougsong/jev-android) — 这是一个 Kotlin Android UI 自动化 SDK，由 TypeSafe Jev 或 DeepSeek 从当前屏幕控件中选择操作并通过无障碍服务执行，并附带示例应用。
   - **Jev 在此条目的作用**: Jev根据当前屏幕可操作控件、历史动作效果和进度上下文选择下一步操作及其目标控件。
@@ -3739,11 +3776,6 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
   - **Jev 在此条目的作用**: 校验请求后调用 System One，将响应解码为类型化答案。
   - **这个项目的用途**: 把鉴权、请求和错误处理封装进可复用的 Go 客户端。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/tangerg/typesafe-sdk-go/) · 许可证: MIT
-
-- [**jev**](https://github.com/kataras/jev) — jev：由业务代码定义问题，客户端负责提交 Jev 请求并解析结构化结果。
-  - **Jev 在此条目的作用**: 由业务代码定义问题，客户端负责提交 Jev 请求并解析结构化结果。
-  - **这个项目的用途**: 在现有程序中复用接入代码，减少重复处理接口细节。
-  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/kataras/jev/) · 许可证: MIT
 
 - [**jev\_jsonschema**](https://github.com/Kiln-AI/jev_jsonschema) — 该库将 JSON Schema 转换为 Jev 问题集，调用 SystemOne API 后再将答案解码为符合原 Schema 的 JSON。
   - **Jev 在此条目的作用**: Jev 针对输入 state 回答由 Schema 属性转换而来的每个问题（枚举选择、布尔判断、整数打分），决定各字段的取值与概率分布。
@@ -4455,6 +4487,11 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
   - **这个项目的用途**: 在现有程序中复用接入代码，减少重复处理接口细节。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/brianluby/momus-review/) · 许可证: MIT
 
+- [**profanity-checker**](https://github.com/4rays/profanity-checker) — profanity-checker：Jev 判断输入文本是否含亵渎语言，以及用户名是否含字面或伪装（谐音/形近）的亵渎内容。
+  - **Jev 在此条目的作用**: Jev 判断输入文本是否含亵渎语言，以及用户名是否含字面或伪装（谐音/形近）的亵渎内容。
+  - **这个项目的用途**: 减少后续处理的冗余信息。
+  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/4rays/profanity-checker/) · 许可证: MIT
+
 - [**claude-jev-warden**](https://github.com/connectedGraph/claude-jev-warden) — 该项目为 Claude Code 提供 PreToolUse 钩子，在 Write 与 Edit 落盘前用 TypeSafe Jev 评估草稿并拦截未达标的写入，同时附带命令行审计工具和 SVG 对比示例。
   - **Jev 在此条目的作用**: Jev 判定 SVG 是否为精美且包含车轮转动、脚踏和猴体动态的连续动画，并给出质量分与驳回/通过裁决。
   - **这个项目的用途**: 把语义判断接到已有的命令行工作流。
@@ -4494,11 +4531,6 @@ npx skills add https://logicrw.github.io/awesome-jev-projects/
   - **Jev 在此条目的作用**: 评估内容是否满足安全或证据要求，由本地策略放行或拦截。
   - **这个项目的用途**: 给现有流程增加可检查的判断环节。
   - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/bismawy/pi-jev-eye/) · 许可证: MIT
-
-- [**profanity-checker**](https://github.com/4rays/profanity-checker) — profanity-checker：Jev 判断输入文本是否含亵渎语言，以及用户名是否含字面或伪装（谐音/形近）的亵渎内容。
-  - **Jev 在此条目的作用**: Jev 判断输入文本是否含亵渎语言，以及用户名是否含字面或伪装（谐音/形近）的亵渎内容。
-  - **这个项目的用途**: 减少后续处理的冗余信息。
-  - [条目详情与固定版本材料](https://logicrw.github.io/awesome-jev-projects/projects/4rays/profanity-checker/) · 许可证: MIT
 
 - [**traffic-guard**](https://github.com/hemanth/traffic-guard) — 该项目是为传入 HTTP 请求提供流量分类与拦截判断的网关，提供 Node.js 与 Python 实现，并可选用 TypeSafe System One 通过 Noul、Choice 和 Score 进行语义评估。
   - **Jev 在此条目的作用**: Jev 并行回答 is\_bot/is\_attack/is\_spoofed 是否拦截、traffic\_type 分类多选一、risk\_level 风险打分，以决定放行/挑战/限速/拦截。

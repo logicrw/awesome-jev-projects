@@ -4,7 +4,7 @@ A community catalog for TypeSafe Jev and System-1 Agent architectures, including
 
 Website: https://logicrw.github.io/awesome-jev-projects/
 Repository: https://github.com/logicrw/awesome-jev-projects
-Catalog entries: 873
+Catalog entries: 877
 
 ## Install the Agent Skill
 
@@ -10799,7 +10799,7 @@ This project integrates Jev to provide structured decisions for its workflow. Se
 - Jev decision: Jev returns a structured decision for the local program; consult the source for the exact decision policy.
 - Purpose: Adds structured choices or scores to the workflow; performance and cost benefits have not been independently verified.
 - Review scope: Based on repository metadata and README with rule-based classification; pending human review, with no independent runtime or performance verification.
-- License: MIT
+- License: Custom license
 - Details: https://logicrw.github.io/awesome-jev-projects/en/projects/qcjlchina/jev-chat-assistant/
 - Source evidence: https://github.com/QCJLchina/Jev-chat-assistant/blob/96c2128c6b68c0f70ebc9b5d62fcb5e767dfaa10/windows/jev_windows/jev_api.py
 
@@ -12304,3 +12304,76 @@ JDD is a Jev/Noul-powered doc-testing tool that asserts Markdown meaning via pyt
 - Source evidence: https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/src/jdd/__init__.py
 - Source evidence: https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/src/jdd/cli.py
 - Source evidence: https://github.com/anteloc/jdd/blob/27f30bb423e61c49e3157955c88438326604c81d/src/jdd/parts.py
+
+## VerdictAD-Jev-AD
+
+Training-free few-shot industrial anomaly detection refinement framework using local Clef-Flash 9B Noul visual decisions for global and local anomaly scores (runs locally, not on the hosted TypeSafe Jev API).
+
+- Repository: https://github.com/sgstq0811/VerdictAD-Jev-AD
+- Category: Domain & Vertical Tools
+- Jev decision: Constructs typed noul visual questions in verdictad/decider.py to extract defect true/false logits without text generation and fuses them via GVR and LVR.
+- Purpose: References are pinned to a fixed revision; inclusion is not independent runtime or performance verification.
+- Review scope: Ecosystem role and Jev relationship were reviewed from pinned materials; runtime, security and performance are not independently verified.
+- License: Apache-2.0
+- Entry type: Research
+- Jev relationship: Jev implementation
+- Review basis: Implementation material
+- Details: https://logicrw.github.io/awesome-jev-projects/en/projects/sgstq0811/verdictad-jev-ad/
+- Source evidence: https://github.com/sgstq0811/VerdictAD-Jev-AD/blob/a0687b862a93512b53d1c547bfa01318a79201db/verdictad/decider.py
+- Source evidence: https://github.com/sgstq0811/VerdictAD-Jev-AD/blob/a0687b862a93512b53d1c547bfa01318a79201db/verdictad/fuse.py
+- Source evidence: https://github.com/sgstq0811/VerdictAD-Jev-AD/blob/a0687b862a93512b53d1c547bfa01318a79201db/README.md
+
+## decision-model-leaderboard
+
+Author-run decision model benchmark, CLI, and MCP server comparing TypeSafe Jev 1.14 against other hosted decision models on public datasets for accuracy and calibration.
+
+- Repository: https://github.com/huytieu/decision-model-leaderboard
+- Category: Evaluation & Observability
+- Jev decision: Calls typesafe/jev-1.14 via OpenRouter POST /api/alpha/decisions in bench/clients.py and bench/bench.py across Noul, Choice, and Score benchmark tasks.
+- Purpose: References are pinned to a fixed revision; inclusion is not independent runtime or performance verification.
+- Review scope: Ecosystem role and Jev relationship were reviewed from pinned materials; benchmark results are author-run and not independently verified.
+- License: MIT
+- Entry type: Benchmark
+- Jev relationship: Jev implementation
+- Review basis: Implementation material
+- Details: https://logicrw.github.io/awesome-jev-projects/en/projects/huytieu/decision-model-leaderboard/
+- Source evidence: https://github.com/huytieu/decision-model-leaderboard/blob/7f5c0691f0c7a5dc3b8d93cc6fd5c7bdc87ec907/bench/clients.py
+- Source evidence: https://github.com/huytieu/decision-model-leaderboard/blob/7f5c0691f0c7a5dc3b8d93cc6fd5c7bdc87ec907/bench/bench.py
+- Source evidence: https://github.com/huytieu/decision-model-leaderboard/blob/7f5c0691f0c7a5dc3b8d93cc6fd5c7bdc87ec907/README.md
+
+## jevalt
+
+Independent Jev-compatible POST /v1/systemone local server for English, Turkish, and German 4B open-weight decision models, with llama.cpp (GGUF) and transformers backends evidenced in source.
+
+- Repository: https://github.com/mertkayacs/jevalt
+- Category: Decision Tools
+- Jev decision: Implements a TypeSafe /v1/systemone-compatible FastAPI server in src/jevalt/server.py and computes per-option probabilities from decision-token logits via llama.cpp or transformers backends.
+- Purpose: References are pinned to a fixed revision; inclusion is not independent runtime or performance verification.
+- Review scope: Ecosystem role and Jev relationship were reviewed from pinned materials; runtime, security and performance are not independently verified.
+- License: Apache-2.0
+- Entry type: Developer tool
+- Jev relationship: Jev implementation
+- Review basis: Implementation material
+- Details: https://logicrw.github.io/awesome-jev-projects/en/projects/mertkayacs/jevalt/
+- Source evidence: https://github.com/mertkayacs/jevalt/blob/ec091d25de12e93f74c39f935267fa9bc426ac07/src/jevalt/server.py
+- Source evidence: https://github.com/mertkayacs/jevalt/blob/ec091d25de12e93f74c39f935267fa9bc426ac07/src/jevalt/engine.py
+- Source evidence: https://github.com/mertkayacs/jevalt/blob/ec091d25de12e93f74c39f935267fa9bc426ac07/src/jevalt/backends/llamacpp.py
+- Source evidence: https://github.com/mertkayacs/jevalt/blob/ec091d25de12e93f74c39f935267fa9bc426ac07/src/jevalt/backends/hf.py
+
+## jevoss
+
+Open-source evaluation and robustness-probe toolkit for any Jev-compatible /v1/systemone server, covering accuracy, calibration, invariance probes, and paired bootstrap comparisons.
+
+- Repository: https://github.com/mertkayacs/jevoss
+- Category: Evaluation & Observability
+- Jev decision: Sends Choice, Score, and Noul requests to any /v1/systemone endpoint in src/jevoss/runner.py and runs option-order, injection, and consistency probes in src/jevoss/probes.py.
+- Purpose: References are pinned to a fixed revision; inclusion is not independent runtime or performance verification.
+- Review scope: Ecosystem role and Jev relationship were reviewed from pinned materials; runtime, security and performance are not independently verified.
+- License: Apache-2.0
+- Entry type: Benchmark
+- Jev relationship: Jev implementation
+- Review basis: Implementation material
+- Details: https://logicrw.github.io/awesome-jev-projects/en/projects/mertkayacs/jevoss/
+- Source evidence: https://github.com/mertkayacs/jevoss/blob/c1a617f2d05b88e5fcf5ee020244fc58bd59e025/src/jevoss/runner.py
+- Source evidence: https://github.com/mertkayacs/jevoss/blob/c1a617f2d05b88e5fcf5ee020244fc58bd59e025/src/jevoss/probes.py
+- Source evidence: https://github.com/mertkayacs/jevoss/blob/c1a617f2d05b88e5fcf5ee020244fc58bd59e025/README.md

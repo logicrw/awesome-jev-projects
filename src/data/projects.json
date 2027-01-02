@@ -80945,5 +80945,278 @@
       "reviewRevision": "4f567912dc3385d04ff73d0f3205de3e82d8b3689334a141cb91810d9c04fa0b",
       "issueUrl": "https://github.com/logicrw/awesome-jev-projects/issues/143"
     }
+  },
+  {
+    "id": "sgstq0811:verdictad-jev-ad",
+    "name": "VerdictAD-Jev-AD",
+    "author": "sgstq0811",
+    "url": "https://github.com/sgstq0811/VerdictAD-Jev-AD",
+    "repoId": 1442588420,
+    "category": "Domain & Vertical Tools",
+    "catalogKind": "research",
+    "jevRelation": "implemented",
+    "reviewBasis": "implementation-material",
+    "plainSummary": "基于本地 Clef-Flash 9B 视觉决策模型的免训练少样本工业异常检测优化框架，利用 Noul 二元判决细化图像与像素级异常分数（不使用托管 TypeSafe Jev API）。",
+    "plainSummaryEn": "Training-free few-shot industrial anomaly detection refinement framework using local Clef-Flash 9B Noul visual decisions for global and local anomaly scores (runs locally, not on the hosted TypeSafe Jev API).",
+    "plainSummaryJa": "ローカルの Clef-Flash 9B による Noul 視覚判定を用い、既存検出器の画像・画素レベルの異常スコアを洗練する学習不要の少数ショット工業異常検知フレームワーク（ホスト版 TypeSafe Jev API は不使用）。",
+    "plainSummaryKo": "로컬 Clef-Flash 9B의 Noul 시각 판정을 활용해 기존 탐지기의 이미지 및 픽셀 단위 이상 점수를 정교화하는 학습 불필요 퓨샷 산업 이상 탐지 프레임워크입니다(호스팅 TypeSafe Jev API 미사용).",
+    "jevDecisionPoint": "在 verdictad/decider.py 中构造 type 为 noul 的结构化视觉问题，直接提取缺陷 true/false logit，通过 GVR 与 LVR 融合进工业异常检测器。",
+    "jevDecisionPointEn": "Constructs typed noul visual questions in verdictad/decider.py to extract defect true/false logits without text generation and fuses them via GVR and LVR.",
+    "highlightBenefit": "材料已绑定固定版本；收录不代表独立运行或性能验证。",
+    "highlightBenefitEn": "References are pinned to a fixed revision; inclusion is not independent runtime or performance verification.",
+    "tags": [
+      "domain-workflows",
+      "typed-decisions"
+    ],
+    "summarySource": "ai-material-review",
+    "stars": 24,
+    "forks": 3,
+    "openIssues": 0,
+    "license": {
+      "status": "identified",
+      "spdx": "Apache-2.0",
+      "name": "Apache License 2.0",
+      "url": "https://api.github.com/licenses/apache-2.0"
+    },
+    "licenseStatus": "declared",
+    "createdAt": "2026-11-02T06:22:43Z",
+    "lastCommitAt": "2026-11-18T10:58:04Z",
+    "headSha": "a0687b862a93512b53d1c547bfa01318a79201db",
+    "metadataFetchedAt": "2027-01-02T08:47:34.908Z",
+    "metadataStatus": "ok",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/109146567?v=4",
+    "verificationStatus": "material-reviewed",
+    "runtimeVerified": false,
+    "discoveredAt": "2027-01-02T08:47:34.908Z",
+    "claimStatus": "依据固定版本材料人工与模型复核生态类型及 Jev 关联；未经本站独立运行、安全或性能验证。",
+    "claimStatusEn": "Ecosystem role and Jev relationship were reviewed from pinned materials; runtime, security and performance are not independently verified.",
+    "evidence": [
+      {
+        "url": "https://github.com/sgstq0811/VerdictAD-Jev-AD/blob/a0687b862a93512b53d1c547bfa01318a79201db/verdictad/decider.py",
+        "note": "构造 noul 结构化视觉决策并提取 true/false logit 的实现代码"
+      },
+      {
+        "url": "https://github.com/sgstq0811/VerdictAD-Jev-AD/blob/a0687b862a93512b53d1c547bfa01318a79201db/verdictad/fuse.py",
+        "note": "全局与局部决策概率融合（GVR/LVR）代码"
+      },
+      {
+        "url": "https://github.com/sgstq0811/VerdictAD-Jev-AD/blob/a0687b862a93512b53d1c547bfa01318a79201db/README.md",
+        "note": "固定版本项目说明与论文链接（arXiv:2611.02654）"
+      }
+    ],
+    "ingestion": {
+      "repository": "logicrw/awesome-jev-projects",
+      "issueNumber": 133,
+      "issueBodySha256": "05f7272f840d0d65d8fb6e00c7a821c28e258bbc3c80cbb65fa28c5e8785a5f6",
+      "issueTitleSha256": "1f2d55b2501bd20bad513e3b86eaa83f1814561fdf673e019508a91f9088d2c3",
+      "reviewRevision": "4f567912dc3385d04ff73d0f3205de3e82d8b3689334a141cb91810d9c04fa0b",
+      "issueUrl": "https://github.com/logicrw/awesome-jev-projects/issues/133"
+    }
+  },
+  {
+    "id": "huytieu:decision-model-leaderboard",
+    "name": "decision-model-leaderboard",
+    "author": "huytieu",
+    "url": "https://github.com/huytieu/decision-model-leaderboard",
+    "repoId": 1491059943,
+    "category": "Evaluation & Observability",
+    "catalogKind": "benchmark",
+    "jevRelation": "implemented",
+    "reviewBasis": "implementation-material",
+    "plainSummary": "作者自测的决策模型横向评测与选型工具，对比 TypeSafe Jev 1.14 与多个决策模型在公开数据集上的准确率与校准指标，并提供 CLI 与 MCP 服务。",
+    "plainSummaryEn": "Author-run decision model benchmark, CLI, and MCP server comparing TypeSafe Jev 1.14 against other hosted decision models on public datasets for accuracy and calibration.",
+    "plainSummaryJa": "公開データセット上で TypeSafe Jev 1.14 と他の判断モデルの精度・較正を比較し、用途別モデル選定用 CLI と MCP サーバーを提供する作者実施のベンチマークです。",
+    "plainSummaryKo": "공개 데이터셋에서 TypeSafe Jev 1.14와 다른 의사결정 모델의 정확도와 보정 지표를 비교하고 작업별 모델 선택용 CLI와 MCP 서버를 제공하는 작성자 자체 벤치마크입니다.",
+    "jevDecisionPoint": "在 bench/clients.py 与 bench/bench.py 中通过 OpenRouter /api/alpha/decisions 调用 typesafe/jev-1.14 执行 Noul、Choice 与 Score 评测任务。",
+    "jevDecisionPointEn": "Calls typesafe/jev-1.14 via OpenRouter POST /api/alpha/decisions in bench/clients.py and bench/bench.py across Noul, Choice, and Score benchmark tasks.",
+    "highlightBenefit": "材料已绑定固定版本；收录不代表独立运行或性能验证。",
+    "highlightBenefitEn": "References are pinned to a fixed revision; inclusion is not independent runtime or performance verification.",
+    "tags": [
+      "evaluation-benchmarks",
+      "llm-routing-cost",
+      "mcp-integrations"
+    ],
+    "summarySource": "ai-material-review",
+    "stars": 1,
+    "forks": 1,
+    "openIssues": 20,
+    "license": {
+      "status": "identified",
+      "spdx": "MIT",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "licenseStatus": "declared",
+    "createdAt": "2026-12-10T09:09:02Z",
+    "lastCommitAt": "2026-12-28T15:18:45Z",
+    "headSha": "7f5c0691f0c7a5dc3b8d93cc6fd5c7bdc87ec907",
+    "metadataFetchedAt": "2027-01-02T08:47:34.908Z",
+    "metadataStatus": "ok",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/10217502?v=4",
+    "verificationStatus": "material-reviewed",
+    "runtimeVerified": false,
+    "discoveredAt": "2027-01-02T08:47:34.908Z",
+    "claimStatus": "依据固定版本材料人工与模型复核生态类型及 Jev 关联；结果为作者自测，未经本站独立运行、安全或性能验证。",
+    "claimStatusEn": "Ecosystem role and Jev relationship were reviewed from pinned materials; benchmark results are author-run and not independently verified.",
+    "evidence": [
+      {
+        "url": "https://github.com/huytieu/decision-model-leaderboard/blob/7f5c0691f0c7a5dc3b8d93cc6fd5c7bdc87ec907/bench/clients.py",
+        "note": "调用 OpenRouter /api/alpha/decisions 与 SubQ /v1/systemone 的客户端实现"
+      },
+      {
+        "url": "https://github.com/huytieu/decision-model-leaderboard/blob/7f5c0691f0c7a5dc3b8d93cc6fd5c7bdc87ec907/bench/bench.py",
+        "note": "包含 typesafe/jev-1.14 在 Noul、Choice、Score 任务上的评测脚本"
+      },
+      {
+        "url": "https://github.com/huytieu/decision-model-leaderboard/blob/7f5c0691f0c7a5dc3b8d93cc6fd5c7bdc87ec907/README.md",
+        "note": "固定版本项目说明、CLI 与 MCP Server 用法"
+      }
+    ],
+    "ingestion": {
+      "repository": "logicrw/awesome-jev-projects",
+      "issueNumber": 137,
+      "issueBodySha256": "b117b2088d4767194482e30c0003367ebd5ff69974960479aa57053e7e3d9b75",
+      "issueTitleSha256": "be186ed931d19e32f644377395e38e027355417897003c3e2b76eca886bdb138",
+      "reviewRevision": "4f567912dc3385d04ff73d0f3205de3e82d8b3689334a141cb91810d9c04fa0b",
+      "issueUrl": "https://github.com/logicrw/awesome-jev-projects/issues/137"
+    }
+  },
+  {
+    "id": "mertkayacs:jevalt",
+    "name": "jevalt",
+    "author": "mertkayacs",
+    "url": "https://github.com/mertkayacs/jevalt",
+    "repoId": 1399243662,
+    "category": "Decision Tools",
+    "catalogKind": "developer-tool",
+    "jevRelation": "implemented",
+    "reviewBasis": "implementation-material",
+    "plainSummary": "独立开源的 Jev /v1/systemone 兼容本地推理服务，面向英、土、德三语 4B 开源决策模型，源码实证支持 llama.cpp（GGUF）与 transformers 后端并输出各选项概率。",
+    "plainSummaryEn": "Independent Jev-compatible POST /v1/systemone local server for English, Turkish, and German 4B open-weight decision models, with llama.cpp (GGUF) and transformers backends evidenced in source.",
+    "plainSummaryJa": "英語・トルコ語・ドイツ語向け 4B オープン判断モデルを Jev 互換の POST /v1/systemone で提供する独立サーバー。ソース上で llama.cpp (GGUF) と transformers バックエンドを実装。",
+    "plainSummaryKo": "영어·터키어·독일어 4B 오픈 가중치 의사결정 모델을 Jev 호환 POST /v1/systemone API로 제공하는 독립 로컬 서버로, 소스에서 llama.cpp(GGUF)와 transformers 백엔드를 구현합니다.",
+    "jevDecisionPoint": "在 src/jevalt/server.py 与 engine.py 中实现兼容 TypeSafe /v1/systemone 契约的 HTTP 服务，并通过 llama.cpp 或 transformers 后端读取决策标记 logit 计算选项概率。",
+    "jevDecisionPointEn": "Implements a TypeSafe /v1/systemone-compatible FastAPI server in src/jevalt/server.py and computes per-option probabilities from decision-token logits via llama.cpp or transformers backends.",
+    "highlightBenefit": "材料已绑定固定版本；收录不代表独立运行或性能验证。",
+    "highlightBenefitEn": "References are pinned to a fixed revision; inclusion is not independent runtime or performance verification.",
+    "tags": [
+      "typed-decisions",
+      "classification-ranking"
+    ],
+    "summarySource": "ai-material-review",
+    "stars": 47,
+    "forks": 28,
+    "openIssues": 6,
+    "license": {
+      "status": "identified",
+      "spdx": "Apache-2.0",
+      "name": "Apache License 2.0",
+      "url": "https://api.github.com/licenses/apache-2.0"
+    },
+    "licenseStatus": "declared",
+    "createdAt": "2026-10-01T05:54:11Z",
+    "lastCommitAt": "2026-12-31T10:43:30Z",
+    "headSha": "ec091d25de12e93f74c39f935267fa9bc426ac07",
+    "metadataFetchedAt": "2027-01-02T08:47:34.908Z",
+    "metadataStatus": "ok",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/47145541?v=4",
+    "verificationStatus": "material-reviewed",
+    "runtimeVerified": false,
+    "discoveredAt": "2027-01-02T08:47:34.908Z",
+    "claimStatus": "依据固定版本材料人工与模型复核生态类型及 Jev 关联；未经本站独立运行、安全或性能验证。",
+    "claimStatusEn": "Ecosystem role and Jev relationship were reviewed from pinned materials; runtime, security and performance are not independently verified.",
+    "evidence": [
+      {
+        "url": "https://github.com/mertkayacs/jevalt/blob/ec091d25de12e93f74c39f935267fa9bc426ac07/src/jevalt/server.py",
+        "note": "兼容 TypeSafe /v1/systemone 契约的 FastAPI 服务端实现"
+      },
+      {
+        "url": "https://github.com/mertkayacs/jevalt/blob/ec091d25de12e93f74c39f935267fa9bc426ac07/src/jevalt/engine.py",
+        "note": "后端无关的决策引擎与选项概率计算逻辑"
+      },
+      {
+        "url": "https://github.com/mertkayacs/jevalt/blob/ec091d25de12e93f74c39f935267fa9bc426ac07/src/jevalt/backends/llamacpp.py",
+        "note": "llama.cpp GGUF 本地推理后端实现"
+      },
+      {
+        "url": "https://github.com/mertkayacs/jevalt/blob/ec091d25de12e93f74c39f935267fa9bc426ac07/src/jevalt/backends/hf.py",
+        "note": "Hugging Face transformers 推理后端实现"
+      }
+    ],
+    "ingestion": {
+      "repository": "logicrw/awesome-jev-projects",
+      "issueNumber": 140,
+      "issueBodySha256": "b7d1e04b4d8df6b2cca597481889a30a663fc7cdc38bf563ee3cbb3c22bb1633",
+      "issueTitleSha256": "cbc9eb518d5818d8d491624efbb4a08f87d22b08bd2369053ce209394ba750ae",
+      "reviewRevision": "4f567912dc3385d04ff73d0f3205de3e82d8b3689334a141cb91810d9c04fa0b",
+      "issueUrl": "https://github.com/logicrw/awesome-jev-projects/issues/140"
+    }
+  },
+  {
+    "id": "mertkayacs:jevoss",
+    "name": "jevoss",
+    "author": "mertkayacs",
+    "url": "https://github.com/mertkayacs/jevoss",
+    "repoId": 1399092374,
+    "category": "Evaluation & Observability",
+    "catalogKind": "benchmark",
+    "jevRelation": "implemented",
+    "reviewBasis": "implementation-material",
+    "plainSummary": "面向任意 Jev 兼容 /v1/systemone 服务的开源评测与鲁棒性探针工具集，覆盖多套基准、选项重排与注入探针、温度/共形校准及配对 bootstrap 对比。",
+    "plainSummaryEn": "Open-source evaluation and robustness-probe toolkit for any Jev-compatible /v1/systemone server, covering accuracy, calibration, invariance probes, and paired bootstrap comparisons.",
+    "plainSummaryJa": "任意の Jev 互換 /v1/systemone サーバー向けに、精度・較正評価、選択肢並替えやプロンプト注入などの堅牢性プローブ、ブートストラップ比較を提供するオープンソース評価ツールです。",
+    "plainSummaryKo": "모든 Jev 호환 /v1/systemone 서버를 대상으로 정확도와 보정 평가, 선택지 순서 변경·프롬프트 주입 등 강건성 프로브, 부트스트랩 비교를 제공하는 오픈소스 평가 도구입니다.",
+    "jevDecisionPoint": "在 src/jevoss/runner.py 与 probes.py 中向任意 /v1/systemone 端点发送 Choice、Score 与 Noul 请求，量化准确率、校准误差及抗扰动稳定性。",
+    "jevDecisionPointEn": "Sends Choice, Score, and Noul requests to any /v1/systemone endpoint in src/jevoss/runner.py and runs option-order, injection, and consistency probes in src/jevoss/probes.py.",
+    "highlightBenefit": "材料已绑定固定版本；收录不代表独立运行或性能验证。",
+    "highlightBenefitEn": "References are pinned to a fixed revision; inclusion is not independent runtime or performance verification.",
+    "tags": [
+      "evaluation-benchmarks",
+      "typed-decisions"
+    ],
+    "summarySource": "ai-material-review",
+    "stars": 9,
+    "forks": 30,
+    "openIssues": 2,
+    "license": {
+      "status": "identified",
+      "spdx": "Apache-2.0",
+      "name": "Apache License 2.0",
+      "url": "https://api.github.com/licenses/apache-2.0"
+    },
+    "licenseStatus": "declared",
+    "createdAt": "2026-10-01T04:27:17Z",
+    "lastCommitAt": "2026-12-31T10:48:20Z",
+    "headSha": "c1a617f2d05b88e5fcf5ee020244fc58bd59e025",
+    "metadataFetchedAt": "2027-01-02T08:47:34.908Z",
+    "metadataStatus": "ok",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/47145541?v=4",
+    "verificationStatus": "material-reviewed",
+    "runtimeVerified": false,
+    "discoveredAt": "2027-01-02T08:47:34.908Z",
+    "claimStatus": "依据固定版本材料人工与模型复核生态类型及 Jev 关联；未经本站独立运行、安全或性能验证。",
+    "claimStatusEn": "Ecosystem role and Jev relationship were reviewed from pinned materials; runtime, security and performance are not independently verified.",
+    "evidence": [
+      {
+        "url": "https://github.com/mertkayacs/jevoss/blob/c1a617f2d05b88e5fcf5ee020244fc58bd59e025/src/jevoss/runner.py",
+        "note": "面向 /v1/systemone 端点的 HTTP 评测执行器与概率解析代码"
+      },
+      {
+        "url": "https://github.com/mertkayacs/jevoss/blob/c1a617f2d05b88e5fcf5ee020244fc58bd59e025/src/jevoss/probes.py",
+        "note": "选项重排、隐藏指令注入等鲁棒性探针实现"
+      },
+      {
+        "url": "https://github.com/mertkayacs/jevoss/blob/c1a617f2d05b88e5fcf5ee020244fc58bd59e025/README.md",
+        "note": "固定版本项目说明与 16 套评测套件概览"
+      }
+    ],
+    "ingestion": {
+      "repository": "logicrw/awesome-jev-projects",
+      "issueNumber": 141,
+      "issueBodySha256": "12463782a17e01396c589476a5fb5585f4fdf33163582e0b0e933a9b77566b52",
+      "issueTitleSha256": "8c1973878efb9c77230ed768980fa6b6b9b6d3533e32a1170c84533fa8ed2466",
+      "reviewRevision": "4f567912dc3385d04ff73d0f3205de3e82d8b3689334a141cb91810d9c04fa0b",
+      "issueUrl": "https://github.com/logicrw/awesome-jev-projects/issues/141"
+    }
   }
 ]
